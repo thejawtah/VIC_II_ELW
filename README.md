@@ -181,4 +181,4 @@ mechanics, Partisans, and maybe a 1900 start date</label>
 </div>
 
 <h3>For you Testing:</h3>
-<label>Just another thanks for anyone testing out this project, hope you get as much fun as I did doing it, if you have anything to say to me about it, send me a message on ModDb, I'll be adding it over there as well, see you!</label>
+<label>Just another thanks for anyone testing out this project, hope you get as much fun as I did doing it, if you have anything to say to me about it, send me a message on ModDb:https://www.moddb.com/messages/compose?to=Jawtah, I'll be adding it over there as well, see you!</label>
