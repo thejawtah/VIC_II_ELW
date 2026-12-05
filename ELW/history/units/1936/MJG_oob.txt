@@ -1,0 +1,37 @@
+army = {
+    name = "Mengjiang Border Army"
+    leader = {
+        name = "Sheng Shicai"
+        date = "1936.1.1"
+        type = land
+        personality = cautious
+        background = corrupt
+        prestige = 0.1
+    }
+    location = "1616" #Peking
+    regiment = {
+        name = "Mengjiang 1st Infantry Brigade"
+        type = "infantry"
+        home = "1616"
+    }
+    regiment = {
+        name = "Mengjiang 2nd Infantry Brigade"
+        type = "infantry"
+        home = "1616"
+    }
+    regiment = {
+        name = "Mengjiang 3rd Infantry Brigade"
+        type = "infantry"
+        home = "1616"
+    }
+    regiment = {
+        name = "Mengjiang 1st Cavalry Brigade"
+        type = "cavalry"
+        home = "1616"
+    }
+    regiment = {
+        name = "Mengjiang 2nd Cavalry Brigade"
+        type = "cavalry"
+        home = "1616"
+    }
+}

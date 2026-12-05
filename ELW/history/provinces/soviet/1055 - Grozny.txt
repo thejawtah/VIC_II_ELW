@@ -1,0 +1,8 @@
+owner = RUS
+controller = RUS
+add_core = CHY
+add_core = RUS
+trade_goods = wool
+life_rating = 35
+1883.1.1 = { trade_goods = oil } 
+1936.1.1 = { railroad = 4 state_building = { level = 2 building = fuel_refinery upgrade = yes } } 

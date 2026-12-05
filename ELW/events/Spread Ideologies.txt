@@ -1,0 +1,131 @@
+#Political and ideological implications of sphere of influence - conservative
+country_event = {
+	id = 610100
+	title = "EVTNAME610100"
+	desc = "EVTDESC610100"
+	picture = "Revolution"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Ok."
+		any_pop = {
+			ideology = {
+				value = conservative
+				factor = 0.1
+			}
+		}
+		ai_chance = { factor = 1 }
+  	}
+
+}
+
+#Political and ideological implications of sphere of influence - liberal
+country_event = {
+	id = 610101
+	title = "EVTNAME610100"
+	desc = "EVTDESC610100"
+	picture = "Revolution"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Ok."
+		any_pop = {
+			ideology = {
+				value = liberal
+				factor = 0.1
+			}
+		}
+		ai_chance = { factor = 1 }
+  	}
+
+}
+
+#Political and ideological implications of sphere of influence - socialist
+country_event = {
+	id = 610102
+	title = "EVTNAME610100"
+	desc = "EVTDESC610100"
+	picture = "Revolution"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Ok."
+		any_pop = {
+			ideology = {
+				value = socialist
+				factor = 0.1
+			}
+		}
+		ai_chance = { factor = 1 }
+  	}
+
+}
+
+#Political and ideological implications of sphere of influence - fascist
+country_event = {
+	id = 610103
+	title = "EVTNAME610100"
+	desc = "EVTDESC610100"
+	picture = "Revolution"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Ok."
+		any_pop = {
+			ideology = {
+				value = fascist
+				factor = 0.1
+			}
+		}
+		ai_chance = { factor = 1 }
+  	}
+
+}
+
+#Political and ideological implications of sphere of influence - nationalist
+country_event = {
+	id = 610104
+	title = "EVTNAME610100"
+	desc = "EVTDESC610100"
+	picture = "Revolution"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Ok."
+		any_pop = {
+			ideology = {
+				value = reactionary
+				factor = 0.1
+			}
+		}
+		ai_chance = { factor = 1 }
+  	}
+
+}
+
+#Political and ideological implications of sphere of influence - communist
+country_event = {
+	id = 610105
+	title = "EVTNAME610100"
+	desc = "EVTDESC610100"
+	picture = "Revolution"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Ok."
+		any_pop = {
+			ideology = {
+				value = communist
+				factor = 0.1
+			}
+		}
+		ai_chance = { factor = 1 }
+  	}
+
+}

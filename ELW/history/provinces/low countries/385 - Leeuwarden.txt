@@ -1,0 +1,28 @@
+owner = NET
+controller = NET
+add_core = NET
+trade_goods = cattle
+life_rating = 35
+#state_building = {
+#	level = 1
+#	building = glass_factory
+#	upgrade = yes
+#}
+1912.1.1 = {
+        railroad = 3
+	fort = 3
+}
+
+
+1920.5.5 = {
+state_building = {
+	level = 1
+	building = glass_factory
+	upgrade = yes
+}
+state_building = {
+	level = 1
+	building = steel_factory
+	upgrade = yes
+}
+}

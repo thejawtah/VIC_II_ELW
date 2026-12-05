@@ -1,0 +1,9 @@
+owner = ENG
+controller = ENG
+add_core = NEW
+add_core = CAN
+trade_goods = fish
+life_rating = 35
+1907.12.26 = { controller = NEW owner = NEW }
+1934.10.7 = { controller = ENG owner = ENG colonial = 2 } 
+1936.1.1 = { state_building = { level = 1 building = canned_food_factory upgrade = yes } } 

@@ -1,0 +1,18 @@
+owner = TUR
+controller = TUR
+add_core = TUR
+add_core = SER
+add_core = YUG
+trade_goods = timber
+life_rating = 35
+1912.10.7 = {
+	owner = SER
+        remove_core = TUR
+	controller = SER
+        railroad = 2
+	fort = 1
+}
+1920.5.5 = {
+	owner = YUG
+	controller = YUG
+}

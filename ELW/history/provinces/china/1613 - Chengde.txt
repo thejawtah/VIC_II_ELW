@@ -1,0 +1,23 @@
+owner = CHI
+controller = CHI
+add_core = CHI
+trade_goods = iron
+life_rating = 32
+1920.1.1 = {
+	owner = CHI
+	controller = CHI
+	add_core = MCK
+	add_core = KMT
+}
+1932.2.18 = {
+	fort = 1
+	owner = MCK
+	controller = MCK
+	add_core = PRC
+	add_core = MCK
+	remove_core = CHI
+}
+1947.1.1 = {
+	owner = PRC
+	controller = CHI
+}

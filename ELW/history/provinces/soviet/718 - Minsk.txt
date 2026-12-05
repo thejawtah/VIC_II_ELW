@@ -1,0 +1,18 @@
+owner = RUS
+controller = RUS
+add_core = RUS
+add_core = BYE
+trade_goods = timber
+life_rating = 35
+terrain = urban_minsk
+################################################################################
+# state_building = {
+# level = 1
+# building = liquor_distillery
+# upgrade = yes
+# }
+################################################################################
+1912.10.7 = { railroad = 2 fort = 2 } 
+1920.5.5 = { controller = POL } 
+1921.3.1 = { owner = RUS controller = RUS } 
+1936.1.1 = { railroad = 5 }

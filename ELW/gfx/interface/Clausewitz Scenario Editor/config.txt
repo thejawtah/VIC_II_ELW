@@ -1,0 +1,2 @@
+game = ahd
+paths = { ahd = { main = "C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs" recent = "" lastmod = "Barbarossa Patch" } }

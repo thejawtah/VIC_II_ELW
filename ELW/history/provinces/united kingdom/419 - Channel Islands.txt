@@ -1,0 +1,9 @@
+owner = ENG
+controller = ENG
+add_core = ENG
+trade_goods = fish
+life_rating = 35
+1912.1.1 = {
+	fort = 3
+}
+

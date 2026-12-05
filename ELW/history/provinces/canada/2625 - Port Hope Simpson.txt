@@ -1,0 +1,8 @@
+owner = ENG
+controller = ENG
+add_core = CAN
+add_core = NEW
+trade_goods = fish
+life_rating = 35
+1907.12.26 = { controller = NEW owner = NEW }
+1934.10.7 = { controller = ENG owner = ENG colonial = 2 } 

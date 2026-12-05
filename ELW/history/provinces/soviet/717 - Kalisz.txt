@@ -1,0 +1,17 @@
+owner = RUS
+controller = RUS
+add_core = RUS
+add_core = POL
+trade_goods = grain
+life_rating = 35
+1912.10.7 = {
+        railroad = 2
+	fort = 3
+}
+1920.5.5 = {
+	owner = POL
+	controller = POL
+	remove_core = RUS
+        railroad = 2
+	fort = 3
+}

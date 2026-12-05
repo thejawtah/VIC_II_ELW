@@ -1,0 +1,141 @@
+#Treaty of Saadabad 1937
+country_event = {
+	id = 51100
+	title = "Treaty of Saadabad 1937"
+	desc = "EVTDESC51100"
+	picture = "treaty_of_saadabad_1937"
+
+	fire_only_once = yes
+
+	trigger = {
+		year = 1937
+		NOT = { year = 1938 }
+		tag = TUR
+		NOT = { has_country_flag = treaty_of_saadabad_1937 }
+	}
+
+	mean_time_to_happen = { months = 1 }
+
+	option = {
+		name = "Sign the Treaty."
+		prestige = 20
+	relation = { who = PER value = 50 }
+	relation = { who = IRQ value = 50 }
+	relation = { who = AFG value = 50 }
+	set_country_flag = treaty_of_saadabad_1937
+	PER = {  country_event = { id=51101 days=0 } }
+	IRQ = {  country_event = { id=51102 days=0 } }
+	AFG = {  country_event = { id=51103 days=0 } }
+
+	ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "Refuse the Treaty."
+		prestige = -20
+		relation = { who = PER value = -100 }
+		relation = { who = IRQ value = -100 }
+		relation = { who = AFG value = -100 }
+		ai_chance = { factor = 0 }
+	}
+
+}
+
+#Treaty of Saadabad 1937 - Persia
+country_event = {
+	id = 51101
+	title = "Treaty of Saadabad 1937"
+	desc = "EVTDESC51100"
+	picture = "treaty_of_saadabad_1937"
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Sign the Treaty."
+		prestige = 20
+		relation = { who = TUR value = 50 }
+		relation = { who = IRQ value = 50 }
+		relation = { who = AFG value = 50 }
+		set_country_flag = treaty_of_saadabad_1937
+
+	ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "Refuse the Treaty."
+		prestige = -20
+		relation = { who = TUR value = -100 }
+		relation = { who = IRQ value = -100 }
+		relation = { who = AFG value = -100 }
+		ai_chance = { factor = 0 }
+	}
+
+}
+
+#Treaty of Saadabad 1937 - Iraq
+country_event = {
+	id = 51102
+	title = "Treaty of Saadabad 1937"
+	desc = "EVTDESC51100"
+	picture = "treaty_of_saadabad_1937"
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Sign the Treaty."
+		prestige = 20
+		relation = { who = TUR value = 50 }
+		relation = { who = PER value = 50 }
+		relation = { who = AFG value = 50 }
+		set_country_flag = treaty_of_saadabad_1937
+
+	ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "Refuse the Treaty."
+		prestige = -20
+		relation = { who = TUR value = -100 }
+		relation = { who = PER value = -100 }
+		relation = { who = AFG value = -100 }
+		ai_chance = { factor = 0 }
+	}
+
+}
+
+#Treaty of Saadabad 1937 - Afghanistan
+country_event = {
+	id = 51103
+	title = "Treaty of Saadabad 1937"
+	desc = "EVTDESC51100"
+	picture = "treaty_of_saadabad_1937"
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Sign the Treaty."
+		prestige = 20
+		relation = { who = TUR value = 50 }
+		relation = { who = PER value = 50 }
+		relation = { who = IRQ value = 50 }
+		set_country_flag = treaty_of_saadabad_1937
+
+	ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "Refuse the Treaty."
+		prestige = -20
+		relation = { who = TUR value = -100 }
+		relation = { who = PER value = -100 }
+		relation = { who = IRQ value = -100 }
+		ai_chance = { factor = 0 }
+	}
+
+}

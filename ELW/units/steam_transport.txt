@@ -1,0 +1,47 @@
+#Cruiser
+steam_transport = {
+	icon = 7
+	naval_icon = 4
+	
+	type = naval
+	sprite = Cruiser
+	active = no
+	unit_type = light_ship
+	move_sound = steam_move
+	select_sound = steam_selected
+	floating_flag = yes
+
+	#Core Abilities
+	priority = 10
+	max_strength = 100
+	default_organisation = 30
+	maximum_speed = 20
+	weighted_value = 4.0
+	can_build_overseas = yes
+
+	#Building Costs
+	build_time = 90
+	build_cost = {
+		steamer_convoy = 5
+		artillery = 5
+		regular_clothes = 4
+		canned_food = 6
+	}
+	min_port_level = 1
+	limit_per_port = -1
+	supply_consumption_score = 2
+	
+	supply_consumption = 1.0
+	supply_cost = {
+		steamer_convoy = 0.10
+		fuel = 0.5
+	}
+	
+	#Naval Abilties
+	hull = 20
+	gun_power = 10
+	fire_range = 0.45
+	evasion = 0.5
+	torpedo_attack = 2
+}
+

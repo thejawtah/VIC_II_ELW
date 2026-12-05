@@ -1,0 +1,69 @@
+owner = BAV
+controller = BAV
+add_core = BAV
+add_core = GER
+trade_goods = cattle
+life_rating = 40
+terrain = urban_munich
+#state_building = {
+#	level = 1
+#	building = glass_factory
+#	upgrade = yes
+#}
+#state_building = {
+#	level = 1
+#	building = winery
+#	upgrade = yes
+#}
+1861.1.1 = { railroad = 2 }
+1861.1.1 = {
+	state_building = {
+		level = 1
+		building = fabric_factory
+		upgrade = yes
+	}
+	state_building = {
+		level = 1
+		building = glass_factory
+		upgrade = yes
+	}
+	state_building = {
+		level = 1
+		building = liquor_distillery
+		upgrade = yes
+	}
+}
+1871.1.18 = {
+	owner = GER
+	controller = GER
+	remove_core = BAV
+        railroad = 5
+	fort = 5
+}
+
+1936.1.1 = {
+	state_building = {
+		level = 4
+		building = small_arms_factory
+		upgrade = yes
+	}
+	state_building = {
+		level = 3
+		building = ammunition_factory
+		upgrade = yes
+	}
+	state_building = {
+		level = 3
+		building = artillery_factory
+		upgrade = yes
+	}
+	state_building = {
+		level = 3
+		building = lumber_mill
+		upgrade = yes
+	}
+}
+1946.1.1 = {
+	owner = USA
+	controller = USA
+}

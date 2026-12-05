@@ -1,0 +1,433 @@
+#Bayrut Region (52000)  #see Lebanon.txt for balance of region
+#under the rule of Egypt in 1836
+#Acre (52000/13000 POPS) #now part of Israel-Palestine  mashriqi-animist = druze 
+#Bayrut Region (52000) - Under the rule of Egypt in 1836
+916 = {
+    capitalists = {
+        culture = sephardic
+        religion = jewish
+        size = 336
+    }
+    capitalists = {
+        culture = mizrahi
+        religion = jewish
+        size = 336
+    }
+    officers = {
+        culture = sephardic
+        religion = jewish
+        size = 202
+    }
+    officers = {
+        culture = mizrahi
+        religion = jewish
+        size = 201
+    }
+    soldiers = {
+        culture = sephardic
+        religion = jewish
+        size = 20010
+    }
+    soldiers = {
+        culture = mizrahi
+        religion = jewish
+        size = 20010
+    }
+    aristocrats = {
+        culture = sephardic
+        religion = jewish
+        size = 2695
+    }
+    aristocrats = {
+        culture = mizrahi
+        religion = jewish
+        size = 2694
+    }
+    bureaucrats = {
+        culture = sephardic
+        religion = jewish
+        size = 67
+    }
+    bureaucrats = {
+        culture = mizrahi
+        religion = jewish
+        size = 66
+    }
+    clergymen = {
+        culture = sephardic
+        religion = jewish
+        size = 673
+    }
+    clergymen = {
+        culture = mizrahi
+        religion = jewish
+        size = 673
+    }
+    farmers = {
+        culture = mashriqi
+        religion = druze
+        size = 1546
+    }
+    artisans = {
+        culture = mashriqi
+        religion = druze
+        size = 3492
+    }
+    farmers = {
+        culture = sephardic
+        religion = jewish
+        size = 14335
+    }
+    farmers = {
+        culture = mizrahi
+        religion = jewish
+        size = 14334
+    }
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 14821
+    }
+    farmers = {
+        culture = mashriqi
+        religion = sunni
+        size = 61879
+    }
+}
+#Palestine Region (236000)  #see Jordan.txt for balance of region
+#under the rule of Egypt in 1836
+#Jerusalem (68000/17000 POPS)
+917 = {
+    capitalists = {
+        culture = mizrahi
+        religion = jewish
+        size = 171
+    }
+    capitalists = {
+        culture = sephardic
+        religion = jewish
+        size = 171
+    }
+    officers = {
+        culture = mizrahi
+        religion = jewish
+        size = 103
+    }
+    officers = {
+        culture = sephardic
+        religion = jewish
+        size = 102
+    }
+    soldiers = {
+        culture = mizrahi
+        religion = jewish
+        size = 412
+    }
+    soldiers = {
+        culture = sephardic
+        religion = jewish
+        size = 412
+    }
+    aristocrats = {
+        culture = mizrahi
+        religion = jewish
+        size = 1375
+    }
+    aristocrats = {
+        culture = sephardic
+        religion = jewish
+        size = 1374
+    }
+    bureaucrats = {
+        culture = mizrahi
+        religion = jewish
+        size = 34
+    }
+    bureaucrats = {
+        culture = sephardic
+        religion = jewish
+        size = 33
+    }
+    clergymen = {
+        culture = mizrahi
+        religion = jewish
+        size = 343
+    }
+    clergymen = {
+        culture = sephardic
+        religion = jewish
+        size = 343
+    }
+    artisans = {
+        culture = mizrahi
+        religion = jewish
+        size = 902
+    }
+    artisans = {
+        culture = sephardic
+        religion = jewish
+        size = 902
+    }
+    farmers = {
+        culture = mizrahi
+        religion = jewish
+        size = 3533
+    }
+    farmers = {
+        culture = sephardic
+        religion = jewish
+        size = 3532
+    }
+    farmers = {
+        culture = mashriqi
+        religion = sunni
+        size = 28875
+    }
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 4068
+    }
+}
+
+#Nablus (44000/11000 POPS)
+918 = {
+    aristocrats = {
+        culture = mashriqi
+        religion = sunni
+        size = 3260
+    }
+    artisans = {
+        culture = mashriqi
+        religion = sunni
+        size = 2039
+    }
+    artisans = {
+        culture = mizrahi
+        religion = jewish
+        size = 100
+    }
+    farmers = {
+        culture = mashriqi
+        religion = sunni
+        size = 63631
+    }
+    farmers = {
+        culture = mizrahi
+        religion = jewish
+        size = 100
+    }
+}
+
+#Jaffa (48000/12000 POPS)
+919 = {
+    capitalists = {
+        culture = mizrahi
+        religion = jewish
+        size = 433
+    }
+    capitalists = {
+        culture = sephardic
+        religion = jewish
+        size = 432
+    }
+    officers = {
+        culture = mizrahi
+        religion = jewish
+        size = 259
+    }
+    officers = {
+        culture = sephardic
+        religion = jewish
+        size = 259
+    }
+    soldiers = {
+        culture = mizrahi
+        religion = jewish
+        size = 1039
+    }
+    soldiers = {
+        culture = sephardic
+        religion = jewish
+        size = 1039
+    }
+    aristocrats = {
+        culture = mizrahi
+        religion = jewish
+        size = 3465
+    }
+    aristocrats = {
+        culture = sephardic
+        religion = jewish
+        size = 3464
+    }
+    bureaucrats = {
+        culture = mizrahi
+        religion = jewish
+        size = 86
+    }
+    bureaucrats = {
+        culture = sephardic
+        religion = jewish
+        size = 86
+    }
+    clergymen = {
+        culture = mizrahi
+        religion = jewish
+        size = 866
+    }
+    clergymen = {
+        culture = sephardic
+        religion = jewish
+        size = 865
+    }
+    artisans = {
+        culture = mizrahi
+        religion = jewish
+        size = 2274
+    }
+    artisans = {
+        culture = sephardic
+        religion = jewish
+        size = 2273
+    }
+    farmers = {
+        culture = mizrahi
+        religion = jewish
+        size = 38354
+    }
+    farmers = {
+        culture = sephardic
+        religion = jewish
+        size = 38353
+    }
+    farmers = {
+        culture = mashriqi
+        religion = orthodox
+        size = 3464
+    }
+    craftsmen = {
+        culture = mashriqi
+        religion = sunni
+        size = 55305
+    }
+}
+
+#Gaza (44000/11000 POPS)
+920 = {
+    officers = {
+        culture = mashriqi
+        religion = sunni
+        size = 182
+    }
+    soldiers = {
+        culture = mashriqi
+        religion = sunni
+        size = 734
+    }
+    aristocrats = {
+        culture = mashriqi
+        religion = sunni
+        size = 2449
+    }
+    bureaucrats = {
+        culture = mashriqi
+        religion = sunni
+        size = 60
+    }
+    capitalists = {
+        culture = mashriqi
+        religion = sunni
+        size = 305
+    }
+    clergymen = {
+        culture = mashriqi
+        religion = sunni
+        size = 611
+    }
+    artisans = {
+        culture = mashriqi
+        religion = sunni
+        size = 1606
+    }
+    farmers = {
+        culture = mashriqi
+        religion = sunni
+        size = 47895
+    }
+}
+
+#Beersheba (36000/9000 POPS)
+921 = {
+    capitalists = {
+        culture = sephardic
+        religion = jewish
+        size = 5
+    }
+    capitalists = {
+        culture = mizrahi
+        religion = jewish
+        size = 5
+    }
+    officers = {
+        culture = sephardic
+        religion = jewish
+        size = 3
+    }
+    officers = {
+        culture = mizrahi
+        religion = jewish
+        size = 2
+    }
+    soldiers = {
+        culture = sephardic
+        religion = jewish
+        size = 13
+    }
+    soldiers = {
+        culture = mizrahi
+        religion = jewish
+        size = 13
+    }
+    aristocrats = {
+        culture = sephardic
+        religion = jewish
+        size = 45
+    }
+    aristocrats = {
+        culture = mizrahi
+        religion = jewish
+        size = 44
+    }
+    bureaucrats = {
+        culture = sephardic
+        religion = jewish
+        size = 1
+    }
+    clergymen = {
+        culture = sephardic
+        religion = jewish
+        size = 10
+    }
+    clergymen = {
+        culture = mizrahi
+        religion = jewish
+        size = 10
+    }
+    clergymen = {
+        culture = bedouin
+        religion = sunni
+        size = 1
+    }
+    artisans = {
+        culture = mashriqi
+        religion = sunni
+        size = 59
+    }
+    farmers = {
+        culture = mashriqi
+        religion = sunni
+        size = 36109
+    }
+}
+

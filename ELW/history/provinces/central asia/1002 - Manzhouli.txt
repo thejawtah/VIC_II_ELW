@@ -1,0 +1,33 @@
+owner = MCK
+controller = MCK
+add_core = CHI
+add_core = MCK
+trade_goods = cattle
+life_rating = 35
+1912.10.7 = {
+	owner = CHI
+	controller = CHI
+}
+1920.1.1 = {
+	owner = MCK
+	controller = MCK
+	add_core = KMT
+}
+1932.2.18 = {
+	owner = MCK
+	controller = MCK
+	add_core = PRC
+	add_core = KMT
+	remove_core = CHI
+}
+1936.1.1 = {
+	state_building = {
+		level = 15
+		building = lumber_mill
+		upgrade = yes
+	}
+}
+1947.1.1 = {
+	owner = PRC
+	controller = PRC
+}

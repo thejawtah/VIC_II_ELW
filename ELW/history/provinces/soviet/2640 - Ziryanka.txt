@@ -1,0 +1,11 @@
+owner = OMA
+controller = OMA
+add_core = PAK
+add_core = OMA
+add_core = BLC
+add_core = MAK
+trade_goods = fish
+terrain = mountain
+life_rating = 31
+1912.10.7 = { owner = HND controller = HND } 
+1936.1.1 = { owner = BRJ controller = BRJ add_core = BRJ }

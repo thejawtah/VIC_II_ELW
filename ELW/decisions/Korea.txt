@@ -1,0 +1,102 @@
+political_decisions = {
+	claim_tsushima = { 
+		picture = tsushima_japan
+		potential = {
+			tag = KOR
+			civilized = yes
+			NOT = {
+				owns = 2589
+			}
+			NOT = { has_country_flag = korean_tsushima }
+		}
+		
+		allow = {
+			war = no
+			is_disarmed = no
+			is_greater_power = yes
+			ideological_thought = 1
+			OR = {
+				war_policy = jingoism
+				war_policy = pro_military
+			}
+			OR = {
+				government = absolute_monarchy
+				government = prussian_constitutionalism
+				government = hms_government
+				government = fascist_dictatorship
+			}
+		}
+		
+		effect = {
+			prestige = 5
+			badboy = 2
+			2589 = {
+				add_core = KOR
+			}
+			set_country_flag = korean_tsushima
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	united_korea = {
+		picture = united_korea
+		potential = {
+			tag = NKO
+			exists = NKO
+			has_country_flag = korea_fall_of_communism
+			NOT = { tag = KOR }
+			NOT = { has_country_flag = unite_with_korea }
+		}
+
+		allow = {
+			war = no
+			is_vassal = no
+			OR = {
+				part_of_sphere = no
+				sphere_owner = { is_sphere_leader_of = KOR }
+			}
+			KOR = {
+				war = no
+				is_vassal = no
+			}
+		}
+
+		effect = {
+			set_country_flag = unite_with_korea
+			all_core = { remove_core = NKO	add_core = KOR }
+			random_country = {
+				limit = {
+					tag = KOR
+					ai = yes
+					THIS = { ai = yes }
+				}
+				inherit = THIS
+			}
+			random_country = {
+				limit = {
+					tag = KOR
+					ai = yes
+					THIS = { ai = no }
+				}
+				any_owned = { secede_province = THIS }
+				THIS = {
+					random_owned = {
+						limit = { province_id = 1624 }
+						owner = { capital = 1624 }
+					}
+					change_tag = KOR
+				}	
+			}
+			random_country = {
+				limit = {
+					tag = KOR
+					ai = no
+				}
+				country_event = 60130
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+}

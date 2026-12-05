@@ -1,0 +1,33 @@
+owner = ENG
+controller = ENG
+add_core = ENG
+add_core = IRE
+trade_goods = cattle
+naval_base = 1
+life_rating = 35
+terrain = urban_belfast
+1861.1.1 = {
+	state_building = {
+		level = 1
+		building = canned_food_factory
+		upgrade = yes
+	}
+	state_building = {
+		level = 1
+		building = liquor_distillery
+		upgrade = yes
+	}
+}
+1861.1.1 = { 
+	railroad = 3 
+}
+1919.1.1 = {
+        owner = IRE
+	controller = IRE
+	add_core = NIR
+}
+1922.12.6 = {
+        owner = ENG
+	controller = ENG
+	remove_core = IRE
+}

@@ -1,0 +1,69 @@
+#Referendum for Restoration of Monarchy
+country_event = {
+	id = 41100
+	title = "EVTNAME41100"
+	desc = "EVTDESC41100"
+	picture = "Administration"
+
+	trigger = {
+    		tag = PLC
+		government = democracy
+		is_vassal = no
+ 		war = no
+  	}
+
+	fire_only_once = yes
+
+  	mean_time_to_happen = { days = 1 }
+
+	option = {
+		name = "Referendum begins for Restoration of Monarchy."
+		add_country_modifier = {
+			name = recently_referendum
+			duration = 3650
+		}
+		country_event = 443042
+		ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "The government of the country will remain a republic."
+		any_pop = { militancy = -2 }
+		ai_chance = { factor = 0 }
+	}
+
+}
+
+#Postdam Agreeements
+country_event = {
+	id = 3400057
+	title = "EVTNAME3400057"
+	desc = "EVTDESC3400057"
+	picture = "postdam"
+
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+  	mean_time_to_happen = { days = 1 }
+
+	option = {
+		name = "Let the negotiations begin"
+		prestige = 10
+		all_core = {
+			limit = {
+				owned_by = RUS
+			}
+			remove_core = POL
+		}
+
+		ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "We won't handle our land to the Russians!"
+		any_pop = { militancy = 2 }
+		ai_chance = { factor = 0 }
+	}
+
+}

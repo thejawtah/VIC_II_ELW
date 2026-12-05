@@ -1,0 +1,278 @@
+# Rising discontentment in Iraq
+country_event = {
+
+	id = 3300200
+    title = "EVTNAME3300200"
+	desc = "EVTDESC3300200"
+    picture = "colonial_uprising"
+
+    fire_only_once = yes
+
+	trigger = {
+        tag = IRQ
+		NOT = { has_country_flag = iraq_axis_path }
+		year = 1940
+	}
+
+	mean_time_to_happen = {
+		months = 6
+	}
+
+	option = {
+		name = "EVT3300200OPTA" # Monitor the situation closely
+		set_country_flag = iraq_axis_path
+
+		ai_chance = {factor = 1}
+	}
+
+	option = {
+		name = "EVT3300200OPTB" # Purge the disloyal officers
+		relation = { who = GER value = -25 }
+        
+        officers = {
+			scaled_militancy = {
+				ideology = fascist
+				factor = 8
+			}
+            scaled_militancy = {
+				ideology = reactionary
+				factor = 5
+			}
+            scaled_militancy = {
+				ideology = conservative
+				factor = 3
+			}
+		}
+		ai_chance = {factor = 0}
+	}
+}
+
+# The Hashid Ali Coup
+country_event = {
+
+	id = 3300201
+    title = "EVTNAME3300201"
+	desc = "EVTDESC3300201"
+    picture = "1941_iraq_coup"
+
+    fire_only_once = yes
+
+	trigger = {
+        tag = IRQ
+		has_country_flag = iraq_axis_path
+	}
+
+    mean_time_to_happen = {
+		months = 12
+	}
+
+	option = {
+		name = "EVT3300201OPTA" # Long live free Iraq!
+		remove_country_flag = iraq_axis_path
+		set_global_flag = hashid_ali_coup
+        government = fascist_dictatorship
+		relation = { who = ENG value = -200 }
+		relation = { who = GER value = 100 }
+        any_pop = {
+            militancy = 2
+            consciousness  = 3
+
+            ENG = {
+                diplomatic_influence = {
+				    who = IRQ 
+                    value = -400
+                }
+            }
+
+            ideology = {
+				value = fascist
+				factor = 0.15
+			}
+        }
+		ai_chance = {factor = 1}
+	}
+
+	option = {
+		name = "EVT3300201OPTB" # We must maintain neutrality
+		remove_country_flag = iraq_axis_path
+
+		ai_chance = {factor = 0}
+	}
+}
+
+# German Mission to Iraq
+country_event = {
+    id = 3400001
+    title = EVTNAME3400001
+    desc = EVTDESC3400001
+    picture = "german_mission"
+
+    fire_only_once = yes
+
+    trigger = {
+        tag = IRQ
+        has_government = fascist_dictatorship
+		NOT = { has_country_flag = german_mission }
+        year = 1941
+    }
+    
+    mean_time_to_happen = {
+        days = 15
+    }
+
+    option = {
+        name = EVT3400001OPTA
+        add_prestige = 2
+        add_country_modifier = {
+            name = military_aid
+            duration = 365
+        }
+
+        relation = {
+            who = GER
+            value = 50
+        }
+		set_country_flag = german_mission
+        ai_chance = {factor = 1}
+    }
+}
+
+# The Golden Square's Ambitions
+country_event = {
+    id = 3400002
+    title = EVTNAME3400002
+    desc = EVTDESC3400002
+    picture = "iraq_flag"
+
+    fire_only_once = yes
+
+    trigger = {
+        has_country_modifier = military_aid
+		NOT = {has_country_flag = gs_ambitions }
+		year = 1941
+        tag = IRQ
+    }
+
+    mean_time_to_happen = {
+        days = 20
+    }
+
+    option = {
+        name = EVT3400002OPTA
+        prestige = 10
+        any_pop = {
+			consciousness = -2
+    	}
+        research_points = 10000
+		set_country_flag = gs_ambitions
+        ai_chance = {factor = 1}
+    }
+}
+
+# British Ultimatum to Iraq
+country_event = {
+    id = 3400003
+    title = EVTNAME3400003
+    desc = EVTDESC3400003
+    picture = "The_Ultimatum"
+
+    fire_only_once = yes
+
+    trigger = {
+        tag = IRQ
+        has_country_modifier = military_aid
+		NOT = {has_country_flag = british_ultimatum}
+        NOT = { alliance_with = ENG }
+    }
+
+    mean_time_to_happen = {
+        days = 30
+    }
+
+    option = {
+        name = EVT3400003OPTA  # Accept British demands
+        government = hms_government
+        prestige = -15
+        remove_country_modifier = military_aid
+        relation = {
+            who = GER
+            value = -75
+        }
+        ai_chance = {factor = 0}
+    }
+    option = {
+        name = EVT3400003OPTB  # Reject - War!
+        
+		ENG = {
+			casus_belli = {
+				target = IRQ
+				type = make_puppet
+				months = 20
+			}
+			war = {
+				target = IRQ
+				attacker_goal = {
+					casus_belli = make_puppet
+				}
+				
+				defender_goal = {
+					casus_belli = status_quo
+				}
+			}
+    	}
+		set_country_flag = british_ultimatum
+        ai_chance = {factor = 1}
+	}
+}
+
+# Rashid Ali in Exile
+country_event = {
+    id = 3400005
+    title = EVTNAME3400005
+    desc = EVTDESC3400005
+    picture = "anglo-iraqi_war"
+
+    fire_only_once = yes
+    
+    trigger = {
+        tag = IRQ
+        has_global_flag = hashid_ali_coup
+        NOT = {has_country_flag = hashid_exiled}
+        vassal_of = ENG
+        truce_with = ENG
+        war = no
+	}
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    option = {
+        name = EVT3400005OPTA
+
+        any_country = {
+            limit = { 
+                war_with = IRQ 
+            }
+        end_war = IRQ
+        }
+
+        ENG = {
+            release_vassal = IRQ
+
+            diplomatic_influence = {
+				    who = IRQ 
+                    value = 400
+                }
+        }
+
+        government = hms_government
+        prestige = -5
+        ruling_party_ideology = conservative
+        relation = {
+            who = ENG
+            value = 50
+        }
+		set_country_flag = hashid_exiled
+    }
+}

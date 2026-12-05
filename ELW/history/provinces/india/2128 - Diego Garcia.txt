@@ -1,0 +1,14 @@
+owner = ENG
+controller = ENG
+add_core = HND
+trade_goods = fish
+life_rating = 32
+1912.10.7 = {
+	owner = HND
+	controller = HND
+}
+
+1912.10.7 = {
+	owner = ENG
+	controller = ENG
+}

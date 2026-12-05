@@ -1,0 +1,12 @@
+owner = AUS
+controller = AUS
+add_core = VEN
+trade_goods = iron
+life_rating = 35
+
+1866.9.23 = {
+	controller = ITA
+	owner = ITA
+        railroad = 4
+        fort = 4
+}

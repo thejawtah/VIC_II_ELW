@@ -1,0 +1,7 @@
+owner = HND
+controller = HND
+add_core = HND
+colonial = 2
+trade_goods = fish
+life_rating = 35
+1936.1.1 = { owner = BRJ controller = BRJ add_core = BRJ }

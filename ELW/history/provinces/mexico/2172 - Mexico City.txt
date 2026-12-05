@@ -1,0 +1,30 @@
+owner = MEX
+controller = MEX
+add_core = MEX
+trade_goods = grain
+life_rating = 35terrain = urban_mexico_city
+fort = 1
+1920.5.5 = {
+state_building = {
+	level = 4
+	building = fabric_factory
+	upgrade = yes
+}
+state_building = {
+	level = 1
+	building = canned_food_factory
+	upgrade = yes
+}
+state_building = {
+	level = 4
+	building = cement_factory
+	upgrade = yes
+}
+}
+1936.1.1 = {
+state_building = {
+	level = 4
+	building = machine_parts_factory
+	upgrade = yes
+}
+}

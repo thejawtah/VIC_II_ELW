@@ -1,0 +1,52 @@
+#The Invasion was a sucess!
+country_event = {
+
+	id=3300075
+	title = "EVTNAME3300070" #Our armies had triumphed over Yuguslavia!
+	desc = "EVTDESC3300070"
+	picture = "1941_yuguslavia_coup"
+	
+	is_triggered_only = yes
+	
+	option = {
+	
+		name = "EVT3300070OPTA" #Who can opose the great reich?!
+		
+		#Bulgarian Serbia
+		799 = {
+			secede_province = BUL
+		}
+		806 = {
+			secede_province = BUL
+		}
+		807 = {
+			secede_province = BUL
+		}
+		
+		ai_chance = {factor = 1}
+	}
+}
+
+#The Invasion was a sucess! Greece
+country_event = {
+
+	id=3300078
+	title = "EVTNAME3300070" #Our armies had triumphed over Greece!
+	desc = "EVTDESC3300070"
+	picture = "greece_map"
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = { days = 1 }
+	
+	is_triggered_only = yes
+	
+	option = {
+		
+		823 = {secede_province = BUL}
+		829 = {secede_province = BUL}
+		830 = {secede_province = BUL}
+		
+		ai_chance = {factor = 1}
+	}	
+}

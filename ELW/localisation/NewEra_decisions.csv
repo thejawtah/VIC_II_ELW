@@ -1,0 +1,746 @@
+expel_turks_title;Expel the Turks;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+expel_turks_desc;Once more, as years and time go by, once more they are finally ours. After over half a millennium, Constantinople, and the Greek Lands in Anatolia, have finally been reclaimed from the Turks! The time has come to expel the Turks from our lands once and for all.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+bulgaria_rename_rumelia_title;Rename Eastern Rumelia;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+bulgaria_rename_rumelia_desc;Eastern Rumelia was a artificial name created to seperate the $COUNTRY_ADJ$ people! The use of its name shall be discontinued!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+greek_rename_rumelia_title;Rename Northern Thrace;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+greek_rename_rumelia_desc;Northern Thrace is rightfully $COUNTRY_ADJ$, and should use $COUNTRY_ADJ$ names.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+turkish_rename_rumelia_title;Rename Eastern Rumelia;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+turkish_rename_rumelia_desc;Eastern Rumelia is rightfully rightfully $COUNTRY_ADJ$, and should use $COUNTRY_ADJ$ names.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+greek_rename_epirus_title;Rename Epirus!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+greek_rename_epirus_desc;Epirus is rightfully rightfully $COUNTRY_ADJ$, and should use $COUNTRY_ADJ$ names.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+albanian_rename_epirus_title;Rename Epiri!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+albanian_rename_epirus_desc;Epiri is rightfully rightfully $COUNTRY_ADJ$, and should use $COUNTRY_ADJ$ names.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+bulgarian_rename_e_macedonia_title;Rename Eastern Macedonia;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+bulgarian_rename_e_macedonia_desc;Eastern Macedonia was a artificial name created to seperate the $COUNTRY_ADJ$ people! The use of its name shall be discontinued!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+turkish_rename_e_macedonia_title;Rename Eastern Macedonia;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+turkish_rename_e_macedonia_desc;Eastern Macedonia was a artificial name created to seperate the $COUNTRY_ADJ$ people! The use of its name shall be discontinued!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+greek_rename_n_macedonia_title;Rename Paionia;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+greek_rename_n_macedonia_desc;Paionia was a artificial name created to seperate the $COUNTRY_ADJ$ people! The use of its name shall be discontinued!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+bulgarian_rename_n_macedonia_title;Rename Vardar Macedonia;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+bulgarian_rename_n_macedonia_desc;Vardar Macedonia was a artificial name created to seperate the $COUNTRY_ADJ$ people! The use of its name shall be discontinued!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+serbian_rename_n_macedonia_title;Rename Vardar Macedonia;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+serbian_rename_n_macedonia_desc;Vardar Macedonia was a artificial name created to seperate the $COUNTRY_ADJ$ people! The use of its name shall be discontinued!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+greek_rename_aydin_title;Rename Ionia;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+greek_rename_aydin_desc;Ionia is rightfully rightfully $COUNTRY_ADJ$, and should use $COUNTRY_ADJ$ names!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+turkish_rename_aydin_title;Rename Aydin;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+turkish_rename_aydin_desc;Aydin is rightfully rightfully $COUNTRY_ADJ$, and should use $COUNTRY_ADJ$ names!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+greek_rename_hudavendigar_title;Rename Vithinia;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+greek_rename_hudavendigar_desc;Vithinia is rightfully rightfully $COUNTRY_ADJ$, and should use $COUNTRY_ADJ$ names!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+turkish_rename_hudavendigar_title;Rename Hudavendigar;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+turkish_rename_hudavendigar_desc;Hudavendigar is rightfully rightfully $COUNTRY_ADJ$, and should use $COUNTRY_ADJ$ names!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+greek_rename_e_thrace_title;Rename Eastern Thrace;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+greek_rename_e_thrace_desc;Eastern Thrace is rightfully rightfully $COUNTRY_ADJ$, and should use $COUNTRY_ADJ$ names!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+bulgarian_rename_e_thrace_title;Rename Eastern Thrace;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+bulgarian_rename_e_thrace_desc;Eastern Thrace was a artificial name created to seperate the $COUNTRY_ADJ$ people! The use of its name shall be discontinued!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+turkish_rename_e_thrace_title;Rename Thrace;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+turkish_rename_e_thrace_desc;Thrace is rightfully rightfully $COUNTRY_ADJ$, and should use $COUNTRY_ADJ$ names!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+greek_rename_konya_title;Rename Pisidia;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+greek_rename_konya_desc;Pisidia is rightfully rightfully $COUNTRY_ADJ$, and should use $COUNTRY_ADJ$ names!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+turkish_rename_konya_title;Rename Konya;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+turkish_rename_konya_desc;Konya is rightfully rightfully $COUNTRY_ADJ$, and should use $COUNTRY_ADJ$ names!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+greek_rename_kastamonu_title;Rename Paphlagonia;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+greek_rename_kastamonu_desc;Paphlagonia is rightfully rightfully $COUNTRY_ADJ$, and should use $COUNTRY_ADJ$ names!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+pontian_rename_kastamonu_title;Rename Kastamoni;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+pontian_rename_kastamonu_desc;Kastamoni was a artificial name created to seperate the $COUNTRY_ADJ$ people! The use of its name shall be discontinued!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+turkish_rename_kastamonu_title;Rename Kastamonu;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+turkish_rename_kastamonu_desc;Kastamonu is rightfully rightfully $COUNTRY_ADJ$, and should use $COUNTRY_ADJ$ names!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+pontian_rename_trabzon_title;Rename Trapezounta;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+pontian_rename_trabzon_desc;Trapezounda is rightfully rightfully $COUNTRY_ADJ$, and should use $COUNTRY_ADJ$ names!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+turkish_rename_trabzon_title;Rename Trebizond;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+turkish_rename_trabzon_desc;Trebizond is rightfully rightfully $COUNTRY_ADJ$, and should use $COUNTRY_ADJ$ names!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+join_communist_bloc_title;Join the Communist Bloc;;;;;;;;;;;;;x
+join_communist_bloc_desc;Join the Communist Bloc. Eastern Bloc was the name used by NATO-affiliated countries for the former communist states of Central and Eastern Europe, generally the Soviet Union and the countries of the Warsaw Pact. The terms Communist Bloc and Soviet Bloc were also used to denote groupings of states aligned with the Soviet Union, although these terms might include states outside Central and Eastern Europe.;;;;;;;;;;;;;x
+join_democratic_bloc_title;Join the Democratic Bloc;;;;;;;;;;;;;x
+join_democratic_bloc_desc;Join the Democratic Bloc. The Western Bloc or Democratic Bloc during the Cold War refers to the countries allied with the United States and NATO against the Soviet Union and its allies. The latter were referred to as the Eastern Bloc, a more common term in English than Western Bloc. The governments and press of the Western Bloc were more inclined to refer to themselves as the Free World or the Western world. ;;;;;;;;;;;;;x
+join_nam_bloc_title;Join the Non-Alignment Bloc;;;;;;;;;;;;;x
+join_nam_bloc_desc;The Non-Aligned Movement (NAM) is a group of states which are not formally aligned with or against any major power bloc. As of 2012, the movement has 120 members. The organization was founded in Belgrade in 1961, and was largely conceived by India's first prime minister, Jawaharlal Nehru, Indonesia's first president, Sukarno, Egypt's second president, Gamal Abdel Nasser, Ghana's first president, Kwame Nkrumah, and Yugoslavia's president, Josip Broz Tito. All five leaders were prominent advocates of a middle course for states in the Developing World between the Western and Eastern Blocs in the Cold War. The phrase itself was first used to represent the doctrine by Indian diplomat V. K. Krishna Menon in 1953, at the United Nations.;;;;;;;;;;;;;x
+join_axis_title;Join Axis;;;;;;;;;;;;;x
+join_axis_desc;The Axis powers, also known as "Rome�Berlin�Tokyo Axis" were the nations that fought in World War II against the Allies. The Axis powers agreed on their opposition to the Allies, but did not completely coordinate their activity.;;;;;;;;;;;;;x
+leave_communist_bloc_title;Leave the Communist Bloc;;;;;;;;;;;;;x
+leave_communist_bloc_desc;Leave the Communist Bloc. Eastern Bloc was the name used by NATO-affiliated countries for the former communist states of Central and Eastern Europe, generally the Soviet Union and the countries of the Warsaw Pact. The terms Communist Bloc and Soviet Bloc were also used to denote groupings of states aligned with the Soviet Union, although these terms might include states outside Central and Eastern Europe.;;;;;;;;;;;;;x
+leave_democratic_bloc_title;Leave the Democratic Bloc;;;;;;;;;;;;;x
+leave_democratic_bloc_desc;Leave the Democratic Bloc. The Western Bloc or Democratic Bloc during the Cold War refers to the countries allied with the United States and NATO against the Soviet Union and its allies. The latter were referred to as the Eastern Bloc, a more common term in English than Western Bloc. The governments and press of the Western Bloc were more inclined to refer to themselves as the Free World or the Western world. ;;;;;;;;;;;;;x
+leave_nam_bloc_title;Leave the Non-Alignment Bloc;;;;;;;;;;;;;x
+leave_nam_bloc_desc;The Non-Aligned Movement (NAM) is a group of states which are not formally aligned with or against any major power bloc. As of 2012, the movement has 120 members. The organization was founded in Belgrade in 1961, and was largely conceived by India's first prime minister, Jawaharlal Nehru, Indonesia's first president, Sukarno, Egypt's second president, Gamal Abdel Nasser, Ghana's first president, Kwame Nkrumah, and Yugoslavia's president, Josip Broz Tito. All five leaders were prominent advocates of a middle course for states in the Developing World between the Western and Eastern Blocs in the Cold War. The phrase itself was first used to represent the doctrine by Indian diplomat V. K. Krishna Menon in 1953, at the United Nations.;;;;;;;;;;;;;x
+leave_axis_title;Leave Axis;;;;;;;;;;;;;x
+leave_axis_desc;The Axis powers, also known as "Rome�Berlin�Tokyo Axis" were the nations that fought in World War II against the Allies. The Axis powers agreed on their opposition to the Allies, but did not completely coordinate their activity.
+alliance_nato_title;NATO;;;;;;;;;;;;x
+alliance_nato_desc;North Atlantic Alliance, is an intergovernmental military alliance based on the North Atlantic Treaty which was signed 1949. The organization constitutes a system of collective defence whereby its member states agree to mutual defense in response to an attack by any external party.;;;;;;;;;;;;x
+leave_alliance_nato_title;Leave NATO;;;;;;;;;;;;x
+leave_alliance_nato_desc;We shall foster an independent defence by removing our fleets from NATO command.All armed forces will be removed from NATO's integrated military command, and all NATO troops were asked to leave our country.;;;;;;;;;;;;x
+rio_pact_title;Inter-American Treaty of Reciprocal Assistance;;;;;;;;;;;;x
+rio_pact_desc;The Inter-American Treaty of Reciprocal Assistance (commonly known as the Rio Pact, or by the Spanish-language acronym TIAR from Tratado Interamericano de Asistencia Rec�proca) was an agreement signed on 1947 in Rio de Janeiro among many countries of the AmericasThe central principle contained in its articles is that an attack against one is to be considered an attack against them all; this was known as the "hemispheric defense" doctrine.;;;;;;;;;;;;x
+leave_rio_pact_title;Leave the Rio Pact;;;;;;;;;;;;x
+leave_rio_pact_desc;Our countries have made the decision to bury what deserves to be buried, or throw the trash bin that no longer serves. The Rio Treaty was created under conditions where it was assumed that could serve as an instrument of mutual protection of the countries of the Americas in the event of alleged attacks outside the continent;;;;;;;;;;;;x
+warsaw_pact_title;Warsaw Pact;;;;;;;;;;;;x
+warsaw_pact_desc;The Warsaw Pact was a collective defence treaty among eight communist states of Central and Eastern Europe in existence during the Cold War. The Warsaw Pact was the military complement to the Council for Mutual Economic Assistance (CoMEcon), the regional economic organization for the communist States of Central and Eastern Europe. ;;;;;;;;;;;;x
+leave_warsaw_pact_title;Leave the Warsaw Pact;;;;;;;;;;;;x
+leave_warsaw_pact_desc;The Warsaw Pact was a collective defence treaty to defend the Communist regimes of Europe. We no longer desire to be members of such oppressive organisation.;;;;;;;;;;;;x
+tripartite_pact_title;Tripartite Pact;;;;;;;;;;;;x
+tripartite_pact_desc;The Tripartite Pact, also known as the Berlin Pact, was an agreement between Germany, Italy and Japan signed in Berlin on 27 September 1940 by, respectively, Joachim von Ribbentrop, Galeazzo Ciano and Saburo Kurusu. The Tripartite Pact was directed primarily at the United States. Its practical effects were limited, since the Italo-German and Japanese operational theatres were on opposite sides of the world and the high contracting powers had disparate strategic interests. Some technical cooperation was carried out, and the Japanese declaration of war on the United States propelled, although it did not require, a similar declaration of war from all the other signatories of the Tripartite Pact. ;;;;;;;;;;;;x
+leave_tripartite_pact_title;Leave the Tripartite Pact;;;;;;;;;;;;x
+leave_tripartite_pact_desc;The Tripartite Pact, also known as the Berlin Pact, was an agreement between Germany, Italy and Japan signed in Berlin on 27 September 1940 by, respectively, Joachim von Ribbentrop, Galeazzo Ciano and Saburo Kurusu. The Tripartite Pact was directed primarily at the United States. Its practical effects were limited, since the Italo-German and Japanese operational theatres were on opposite sides of the world and the high contracting powers had disparate strategic interests. Some technical cooperation was carried out, and the Japanese declaration of war on the United States propelled, although it did not require, a similar declaration of war from all the other signatories of the Tripartite Pact.;;;;;;;;;;;;x
+xeu_ambition_founders_title;Sign European Economic Community treaty;;;;;;;x
+xeu_ambition_founders_desc;We are one of the founding members of the European Economic Community.;;;;;;;x
+xeu_ambition_title;Join European Economic Community;;;;;;;x
+xeu_ambition_desc;$COUNTRY$ should become a member of the European Economic Community. $COUNTRY$ is a European country, $COUNTRY$ is a democratic country and our ambition, and it is our political consensus, but it�s also our clear consensus in our society that $COUNTRY$ should become a member of the European Economic Community. ;;;;;;;x
+eu_ambition_title;Join European Union;;;;;;;x
+eu_ambition_desc;$COUNTRY$ should become a member of the European Union. $COUNTRY$ is a European country, $COUNTRY$ is a democratic country and our ambition, and it is our political consensus, but it�s also our clear consensus in our society that $COUNTRY$ should become a member of the European Union. ;;;;;;;x
+end_xeu_ambition_title;Euroscepticism;;;;;;;x
+end_xeu_ambition_desc;Free trade, but not political union, with our European neighbours. We are the EU�s largest export market: they depend on us for jobs - not the other way around.;;;;;;;x
+xeu_currency_union_title;Join the Eurozone;;;;;;;x
+xeu_currency_union_desc;The Eurozone, officially called the euro area, is an economic and monetary union (EMU) of the European Union member states that have adopted the euro (�) as their common currency and sole legal tender.;;;;;;;x
+eeu_ambition_title;Join Eurasian Economic Union;;;;;;;x
+eeu_ambition_desc;The Eurasian Economic Union is an economic union of states located in Eastern Europe, Central Asia and Western Asia. The Treaty on the Eurasian Economic Union was signed on 29 May 2014 by the leaders of Belarus, Kazakhstan and Russia, and came into force on 1 January 2015. Treaties aiming for Armenia's and Kyrgyzstan's accession to the Eurasian Economic Union were signed on 9 October and 23 December 2014, respectively. ;;;;;;;x
+end_eeu_ambition_title;Leave Eurasian Economic Union;;;;;;;x
+end_eeu_ambition_desc;Free trade, but not political union, with our Eurasian partners. Our interests go against the aspirations of the union, which is why we leave it immediately.;;;;;;;x
+recognize_greek_minority_title;Recognize Greek minority;;;;;;;x
+recognize_greek_minority_desc;During the communist government (1945�1991), Enver Hoxha, in order to establish control over the areas populated by the Greek minority, declared the so-called "minority zones", consisting of 99 villages in the southern districts of country.;;;;;;;x
+abolition_recognition_title;Abolish Recognition of Greek minority;;;;;;;x
+abolition_recognition_desc;Our nation must be nationally pure without minorities. government does not recognize any ethnic minority in the Albanian state.;;;;;;;x
+liberation_of_n_epirus_title;Liberation of Northern Epirus;;;;;;;x
+liberation_of_n_epirus_desc;Many of our nation living in northern Epirus. It is our duty to liberate them and integrate them into the glorious Greece.;;;;;;;x
+greek_cypriot_coup_title;Organize coup to overthrow Makarios in Cyprus;;;;;;;x
+greek_cypriot_coup_desc;The 1974 coup d'etat in Cyprus was a military coup d'etat by the Greek Army in Cyprus, the Cypriot National Guard and the Greek military junta of 1967�1974. On 15 July 1974 the coup plotters ousted President Makarios III and replaced him with pro-Enosis nationalist Nikos Sampson as replaced president, only for 2 days. The Sampson regime was described as a puppet state, whose ultimate aim was the annexation of the island by Greece in the short term, the coupists proclaimed the establishment of the "Hellenic Republic of Cyprus". The coup was viewed as illegal by the United Nations and violated human rights laws.;;;;;;;x
+war_propaganda_title;War Propaganda;;;;;;;x
+war_propaganda_desc;People of country, help the nation to cope the difficult conditions of this war.;;;;;;;x
+stop_war_propaganda_title;Stop War Propaganda;;;;;;;x
+stop_war_propaganda_desc;The war has finished. We can return to our home now.;;;;;;;x
+join_communist_government_title;Join Communist government;;;;;;;x
+join_communist_government_desc;The Marco Polo Bridge Incident in July 1937 led the Japanese to invade China, and Shanxi probably will be one of the first areas the Japanese will attack. We have to invite Communist military forces to re-enter Shanxi.;;;;;;;x
+establish_north_korea_title;Establish North Korea;;;;;;;x
+establish_north_korea_desc;North Korea, officially the Democratic People's Republic of Korea, is a country in East Asia constituting the northern part of the Korean Peninsula, with Pyongyang the capital and the largest city in the country. To the north and northwest, the country is bordered by China and by Russia along the Amnok and Tumen rivers and to the south it is bordered by South Korea, with the heavily fortified Korean Demilitarized Zone separating the two. Nevertheless, North Korea, like its southern counterpart, claims to be the legitimate government of the entire peninsula and adjacent islands.;;;;;;;x
+establish_mengjiang_title;Establish Mengjiang state;;;;;;;x
+establish_mengjiang_desc;Mengjiang, also known in English as Mongol Border Land or the Mongol United Autonomous Government, was an autonomous area in Inner Mongolia, existing initially as a puppet state of the Empire of Japan before being under nominal Chinese sovereignty of the Reorganized National Government of the Republic of China from 1940. Formed in 1939, it consisted of the then-Chinese provinces of Chahar and Suiyuan. corresponding to the central part of modern Inner Mongolia. It has also been called Mongukuo or Mengguguo or Mengkukuo in analogy to Manchukuo, another Japanese puppet state in Manchuria. The capital was Kalgan, from where it was ruled by the Mongol nobleman Prince Demchugdongrub. The territory returned to Chinese control after the defeat of the Japanese Empire in 1945.;;;;;;;x
+reclaim_south_sakhalin_title;Reclaim South Sakhalin;;;;;;;x
+reclaim_south_sakhalin_desc;During the Russo-Japanese War, we reclaim our rightful lands in Sakhalin.;;;;;;;x
+gov_propaganda_title;Government Propaganda;;;;;;;x
+gov_propaganda_desc;People of country, support the current government.;;;;;;;x
+stop_gov_propaganda_title;Stop Government Propaganda;;;;;;;x
+stop_gov_propaganda_desc;This situation is useless at the moment.;;;;;;;x
+project_cybersyn_title;Project Cybersyn;;;;;;;x
+project_cybersyn_desc;Project Cybersyn was a Chilean project from 1971 during the presidency of Salvador Allende aimed at constructing a distributed decision support system to aid in the management of the national economy. The project consisted of four modules: an economic simulator, custom software to check factory performance, an operations room, and a national network of telex machines that were linked to one mainframe computer.;;;;;;;x
+five_year_plan_title;Five-year plan;;;;;;;x
+five_year_plan_desc;The Five-year plan was a list of economic goals, created by Communist Party General Secretary Joseph Stalin, based on his policy of Socialism in One Country. The plan was implemented in 1928 and took effect until 1932. The Soviet Union entered a series of five-year plans which began in 1928 under the rule of Joseph Stalin. Stalin launched what would later be referred to as a "revolution from above" to improve the Soviet Union�s domestic policy. The policies were centered around rapid industrialization and the collectivization of agriculture. Stalin desired to remove and replace any policies created under the New Economic Policy. The plan, overall, was to transition the Soviet Union from a weak, poorly controlled, agriculture state, into an industrial powerhouse. While the vision was grand, its planning was ineffective and unrealistic given the short amount of time given to meet the desired goals.;;;;;;;x
+accept_armenians_title;Accept the Armenians;;;;;;;x
+accept_armenians_desc;Armenians are a significant minority of Pontus and they have many similarities with our culture, especially in religious tradition. We need to treat them differently from other minorities.;;;;;;;x
+jointheimf_title;Join the International Monetary Fund;;;;;;;x
+jointheimf_desc;The International Monetary Fund (IMF), also known as the Fund, is an international organization headquartered in Washington, D.C., consisting of 189 countries working to foster global monetary cooperation, secure financial stability, facilitate international trade, promote high employment and sustainable economic growth, and reduce poverty around the world while periodically depending on World Bank for its resources. Formed in 1944 at the Bretton Woods Conference primarily by the ideas of Harry Dexter White and John Maynard Keynes, it came into formal existence in 1945 with 29 member countries and the goal of reconstructing the international payment system. It now plays a central role in the management of balance of payments difficulties and international financial crises. Countries contribute funds to a pool through a quota system from which countries experiencing balance of payments problems can borrow money.;;;;;;;x
+leavetheimf_title;Leave the International Monetary Fund;;;;;;;x
+leavetheimf_desc;The International Monetary Fund (IMF), also known as the Fund, is an international organization headquartered in Washington, D.C., consisting of 189 countries working to foster global monetary cooperation, secure financial stability, facilitate international trade, promote high employment and sustainable economic growth, and reduce poverty around the world while periodically depending on World Bank for its resources. Formed in 1944 at the Bretton Woods Conference primarily by the ideas of Harry Dexter White and John Maynard Keynes, it came into formal existence in 1945 with 29 member countries and the goal of reconstructing the international payment system. It now plays a central role in the management of balance of payments difficulties and international financial crises. Countries contribute funds to a pool through a quota system from which countries experiencing balance of payments problems can borrow money.;;;;;;;x
+imf_loan_title;Request a Foreign Loan from The International Monetary Fund;;;;;;;x
+imf_loan_desc;A member country may request IMF financial assistance if it has an actual or potential balance of payments need�that is, if it lacks or potentially lacks sufficient financing on affordable terms to meet its net international payments (e.g., imports, external debt redemptions) while maintaining adequate reserve buffers going forward. IMF resources provide a cushion that eases the adjustment policies and reforms that a country must make to correct its balance of payments problem and help restore conditions for strong economic growth.;;;;;;;x
+jointheida_title;Join the International Development Association;;;;;;;;x
+jointheida_desc;The International Development Association (IDA) is an international financial institution which offers concessional loans and grants to the world's poorest developing countries. The IDA is a member of the World Bank Group and is headquartered in Washington, D.C., United States. It was established in 1960 to complement the existing International Bank for Reconstruction and Development by lending to developing countries which suffer from the lowest gross national income, from troubled creditworthiness, or from the lowest per capita income. Together, the International Development Association and International Bank for Reconstruction and Development are collectively generally known as the World Bank, as they follow the same executive leadership and operate with the same staff.;;;;;;;;x
+leavetheida_title;Leave the International Development Association;;;;;;;;x
+leavetheida_desc;The International Development Association (IDA) is an international financial institution which offers concessional loans and grants to the world's poorest developing countries. The IDA is a member of the World Bank Group and is headquartered in Washington, D.C., United States. It was established in 1960 to complement the existing International Bank for Reconstruction and Development by lending to developing countries which suffer from the lowest gross national income, from troubled creditworthiness, or from the lowest per capita income. Together, the International Development Association and International Bank for Reconstruction and Development are collectively generally known as the World Bank, as they follow the same executive leadership and operate with the same staff.;;;;;;;;x
+ida_loan_title;Request an International Development Association Loan;;;;;;;;x
+ida_loan_desc;The IDA lends to countries with the aim to finance projects that will develop infrastructure and improve education, healthcare, access to clean water and sanitation facilities, and environmental responsibility. It is considered to be the soft lending window of the World Bank, while the IBRD is considered to be the hard lending window. The association offers grants and loans with maturities ranging from 25 to 40 years, grace periods of 5 to 10 years, and interest rates of 2.8% or 1.25% depending on whether the borrower is a blend country and to which degree it is eligible. Regular IDA-eligible borrowers may take advantage of no-interest loans.;;;;;;;;x
+chi_civilized_title;Westernisation of China;;;;;;;;x
+chi_civilized_desc;Westernisation is a process whereby societies come under or adopt Western culture in areas such as industry, technology, politics, economics, lifestyle, law, norms, mores, customs, traditions, values, mentality, perceptions, diet, clothing, language, alphabet, religion, and philosophy. During colonialism it often involved spread of Christianity.;;;;;;;;x
+create_space_agency_title;Set up a National Space Agency;;;;;;;;x;;;;;;;;;;;;;
+create_space_agency_desc;Setting up a National Space Agency is a necessary requirement for the starting of space programs as it gives the required infrastructure and skills to successfully launch space programs.;;;;;;;;x;;;;;;;;;;;;;
+create_rocket_title;Develop a working Space Rocket;;;;;;;;x;;;;;;;;;;;;;
+create_rocket_desc;In spaceflight, a launch vehicle or carrier rocket is a rocket used to carry a payload from Earth's surface into outer space. A launch system includes the launch vehicle, the launch pad, and other infrastructure. Although a carrier rocket's payload is often an artificial satellite placed into orbit, some spaceflights, such as sounding rockets, are sub-orbital, while others enable spacecraft to escape Earth orbit entirely. Earth orbital launch vehicles typically have at least two stages, and sometimes as many as four or more.;;;;;;;;x;;;;;;;;;;;;;
+create_satellite_title;Develop a working Space Satellite;;;;;;;;x;;;;;;;;;;;;;
+create_satellite_desc;In the context of spaceflight, a satellite is an artificial object which has been intentionally placed into orbit. Such objects are sometimes called artificial satellites to distinguish them from natural satellites such as Earth's Moon. Approximately 500 operational satellites are in low-Earth orbit, 50 are in medium-Earth orbit (at 20,000 km), and the rest are in geostationary orbit (at 36,000 km). A few large satellites have been launched in parts and assembled in orbit. Over a dozen space probes have been placed into orbit around other bodies and become artificial satellites to the Moon, Mercury, Venus, Mars, Jupiter, Saturn, a few asteroids, and the Sun. Satellites are used for many purposes. Common types include military and civilian Earth observation satellites, communications satellites, navigation satellites, weather satellites, and space telescopes. Space stations and human spacecraft in orbit are also satellites. Satellite orbits vary greatly, depending on the purpose of the satellite, and are classified in a number of ways. Well-known (overlapping) classes include low Earth orbit, polar orbit, and geostationary orbit. Satellites are propelled by rockets to their orbits. Usually the launch vehicle itself is a rocket lifting off from a launch pad on land. Some satellites are launched at sea (from a submarine or a mobile maritime platform) or aboard a plane (see air launch to orbit). Satellites are usually semi-independent computer-controlled systems. Satellite subsystems attend many tasks, such as power generation, thermal control, telemetry, attitude control and orbit control.;;;;;;;;x;;;;;;;;;;;;;
+create_space_man_title;Start a send a man into space program;;;;;;;;x;;;;;;;;;;;;;
+create_space_man_desc;Human spaceflight (also referred to as manned spaceflight) is space travel with a crew or passengers aboard the spacecraft. Spacecraft carrying people may be operated directly, by human crew, or it may be either remotely operated from ground stations on Earth or be autonomous, able to carry out a specific mission with no human involvement.;;;;;;;;x;;;;;;;;;;;;;
+create_space_station_title;Create a working space station;;;;;;;;x;;;;;;;;;;;;;
+create_space_station_desc;A space station, also known as an orbital station or an orbital space station, is a spacecraft capable of supporting crewmembers, which is designed to remain in space (most commonly as an artificial satellite in low Earth orbit) for an extended period of time and for other spacecraft to dock. A space station is distinguished from other spacecraft used for human spaceflight by lack of major propulsion or landing systems. Instead, other vehicles transport people and cargo to and from the station.;;;;;;;;x;;;;;;;;;;;;;
+create_space_probe_title;Set up a space exploration program using space probes;;;;;;;;x;;;;;;;;;;;;;
+create_space_probe_desc;A robotic spacecraft is an uncrewed spacecraft, usually under telerobotic control. A robotic spacecraft designed to make scientific research measurements is often called a space probe. Many space missions are more suited to telerobotic rather than crewed operation, due to lower cost and lower risk factors. In addition, some planetary destinations such as Venus or the vicinity of Jupiter are too hostile for human survival, given current technology. Outer planets such as Saturn, Uranus, and Neptune are too distant to reach with current crewed spaceflight technology, so telerobotic probes are the only way to explore them.;;;;;;;;x;;;;;;;;;;;;;
+create_moon_mission_title;Set up a Manned Mission to the Moon;;;;;;;;x;;;;;;;;;;;;;
+create_moon_mission_desc;A total of twelve men have landed on the Moon. This was accomplished with two US pilot-astronauts flying a Lunar Module on each of six NASA missions across a 41-month period starting on 20 July 1969 UTC, with Neil Armstrong and Buzz Aldrin on Apollo 11, and ending on 14 December 1972 UTC with Gene Cernan and Jack Schmitt on Apollo 17. Cernan was the last to step off the lunar surface. All Apollo lunar missions had a third crew member who remained on board the Command Module. The last three missions had a rover for increased mobility.;;;;;;;;x;;;;;;;;;;;;;
+space_fundings_title;Government Funding of Space Mission Policy;;;;;;;;x;;;;;;;;;;;;;
+space_fundings_desc;In the early decades of the Space Age, the government space agencies of the Soviet Union and United States pioneered space technology in collaboration with affiliated design bureaus in the USSR and private companies in the US, entirely funding both the development of new spaceflight technologies and the operational costs of spaceflight. The European Space Agency was formed in 1975, largely following the same model of space technology development. Later on, large defense contractors began to develop and operate space launch systems, derived from government rockets. Private spaceflight in Earth orbit includes communications satellites, satellite television, satellite radio, astronaut transport and sub-orbital and orbital space tourism.;;;;;;;;x;;;;;;;;;;;;;
+space_rocket_attempt_public_title;Attempt a Rocket Launch;;;;;;;;x;;;;;;;;;;;;;
+space_rocket_attempt_public_desc;Our scientists and engineers have created a prototype rocket. We need to launch it to ensure that it works.;;;;;;;;x;;;;;;;;;;;;;
+space_satellite_attempt_public_title;Attempt to send a satellite into space;;;;;;;;x;;;;;;;;;;;;;
+space_satellite_attempt_public_desc;Our scientists and engineers have created a prototype satellite. We need to launch it to ensure that it works.;;;;;;;;x;;;;;;;;;;;;;
+space_probe_attempt_public_title;Attempt to send a probe into space;;;;;;;;x;;;;;;;;;;;;;
+space_probe_attempt_public_desc;Our scientists and engineers have created a prototype space exploration probe. We need to launch it to ensure that it works.;;;;;;;;x;;;;;;;;;;;;;
+space_man_attempt_public_title;Attempt to send an Astronaut into space;;;;;;;;x;;;;;;;;;;;;;
+space_man_attempt_public_desc;Our scientists and engineers have trained astronauts to be sent into space. We need to launch a rocket with the astronauts to send our men into space.;;;;;;;;x;;;;;;;;;;;;;
+space_station_attempt_public_title;Attempt to establish a Space Station in space;;;;;;;;x;;;;;;;;;;;;;
+space_station_attempt_public_desc;Our scientists and engineers have created a prototype Space Station to be sent into space. We need to launch a rocket with the Space Station to establish in orbit.;;;;;;;;x;;;;;;;;;;;;;
+moon_mission_attempt_public_title;Attempt to send a man to the Moon;;;;;;;;x;;;;;;;;;;;;;
+moon_mission_attempt_public_desc;Our Space Agency has formulated and set up a mission that can bring our astronaauts to the moon. All we need to do is to grant them a launch to send the astronauts on their way to the moon.;;;;;;;;x;;;;;;;;;;;;;
+referendum_title;Referendum on the Government;;;;;;;;x;;;;;;;;;;;;;
+referendum_desc;A referendum is a direct vote in which an entire electorate is invited to vote on a particular proposal. This may result in the adoption of a new law or new government type.;;;;;;;;x;;;;;;;;;;;;;
+request_military_aid_title;Request for Military Aid;;;;;;;;x;;;;;;;;;;;;;
+request_military_aid_desc;We are at war, but we do not have a great power on our side! For whatever audacious reason, the great power we have alligned ourselves to has not commited themselves to our cause. We must find some form of support from them with much haste, or our prospects in this war may be slim. Even if we choose to ask for some kind of military assistance, it will take some time before they arrive, we must hold our own until then.;;;;;;;;x;;;;;;;;;;;;;
+ayasofya_muzesi_title;Ayasofya Muzesi;;;;;;;;x;;;;;;;;;;;;;
+ayasofya_muzesi_desc;In 1935, the first Turkish President and founder of the Republic of Turkey, Mustafa Kemal Ataturk, transformed the building into a museum. The carpets were removed and marble floor decorations such as the Omphalion appeared for the first time in centuries, while the white plaster covering many of the mosaics was removed. Nevertheless, the condition of the structure deteriorated, and the World Monuments Fund placed Hagia Sophia on 1996 World Monuments Watch, and again in 1998.;;;;;;;;x;;;;;;;;;;;;;
+restore_hagia_sophia_title;Restore Hagia Sophia;;;;;;;;x;;;;;;;;;;;;;
+restore_hagia_sophia_desc;Hagia Sophia is the Greek Orthodox Christian patriarchal cathedral. Built in AD 360 at the beginning of the Middle Ages, it was famous in particular for its massive dome. It was the world's largest building and an engineering marvel of its time. It is considered the epitome of Byzantine architecture and is said to have "changed the history of architecture".;;;;;;;;x;;;;;;;;;;;;;
+join_soviet_union_title;Join Soviet Union;;;;;;;;x;;;;;;;;;;;;;
+join_soviet_union_desc;Our future is connected with USSR. It's necessary to continue as part of Soviet Union.;;;;;;;;x;;;;;;;;;;;;;
+hitlerjugend_title;Hitlerjugend;;;;;;;;x;;;;;;;;;;;;;
+hitlerjugend_desc;The young people of the country must nurture the ideals of their homeland and nation so that they are ready to face any enemy.;;;;;;;;x;;;;;;;;;;;;;
+opera_nazionale_balilla_title;Opera Nazionale Balilla;;;;;;;;x;;;;;;;;;;;;;
+opera_nazionale_balilla_desc;The young people of the country must nurture the ideals of their homeland and nation so that they are ready to face any enemy.;;;;;;;;x;;;;;;;;;;;;;
+leventeszervezetek_title;Leventeszervezetek;;;;;;;;x;;;;;;;;;;;;;
+leventeszervezetek_desc;The young people of the country must nurture the ideals of their homeland and nation so that they are ready to face any enemy.;;;;;;;;x;;;;;;;;;;;;;
+great_japan_youth_title;Great Japan Youth Party;;;;;;;;x;;;;;;;;;;;;;
+great_japan_youth_desc;The young people of the country must nurture the ideals of their homeland and nation so that they are ready to face any enemy.;;;;;;;;x;;;;;;;;;;;;;
+frente_de_juventudes_title;Frente De Juventudes;;;;;;;;x;;;;;;;;;;;;;
+frente_de_juventudes_desc;The young people of the country must nurture the ideals of their homeland and nation so that they are ready to face any enemy.;;;;;;;;x;;;;;;;;;;;;;
+nationale_jeugdstorm_title;Nationale Jeugdstorm;;;;;;;;x;;;;;;;;;;;;;
+nationale_jeugdstorm_desc;The young people of the country must nurture the ideals of their homeland and nation so that they are ready to face any enemy.;;;;;;;;x;;;;;;;;;;;;;
+national_youth_organisation_title;National Youth Organisation;;;;;;;;x;;;;;;;;;;;;;
+national_youth_organisation_desc;The young people of the country must nurture the ideals of their homeland and nation so that they are ready to face any enemy.;;;;;;;;x;;;;;;;;;;;;;
+establish_death_camp_title;Set up Concentration Camps;;;;;;;;x;;;;;;;;;;;;;
+establish_death_camp_desc;A labour Concentration Camp or work camp is a simplified detention facility where inmates are forced to engage in penal labor as a form of punishment under the criminal code. Labor camps have many common aspects with slavery and with prisons (especially prison farms). Conditions at labor camps vary widely depending on the operators. In the 20th century, a new category of labor camps developed for the imprisonment of virtual millions of people who were not criminals per se, but political opponents (real or imagined) and various so-called undesirables under the totalitarian, both communist and fascist regimes. Some of those camps were dubbed "reeducation facilities" for political coercion, but most others served as backbone of industry and agriculture for the benefit of the state especially in times of war.;;;;;;;;x;;;;;;;;;;;;;
+abolish_death_camp_title;Abolition of concentration camps;;;;;;;;x;;;;;;;;;;;;;
+abolish_death_camp_desc;These inhumane methods of killing people have no place in our country.;;;;;;;;x;;;;;;;;;;;;;
+amele_taburlari_title;Amele Taburlari;;;;;;;;x;;;;;;;;;;;;;
+amele_taburlari_desc;Amele Taburlari was a form of unfree labour in the late Ottoman Empire. The term is associated with disarmament and murder of Ottoman Armenian soldiers during World War I, of Ottoman Greeks during the 1913-1919 persecution of Greeks in the Ottoman Empire and also during the Turkish War of Independence.;;;;;;;;x;;;;;;;;;;;;;
+claim_pontus_title;Claim Pontus;;;;;;;;x;;;;;;;;;;;;;
+claim_pontus_desc;The region of Pontus has been settled by Greeks since antiquity, but the Pontic Greeks have been under Ottoman supression since the 17th Century, it is time to reunite the Pontic Greeks under a single flag.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+claim_pisidia_title;Claim Pisidia;;;;;;;;x;;;;;;;;;;;;;
+claim_pisidia_desc;The region of Pisidia has been settled by Greeks since antiquity, but the Greeks who lived there, they have been under Ottoman supression since the 15th Century, it is time to reunite the these Greeks under a single flag.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+integrate_pisidia_title;Integrate Pisidia;;;;;;;;x;;;;;;;;;;;;;
+integrate_pisidia_desc;The region of Pisidia has been settled by Greeks since antiquity, but the Greeks who lived there, they have been under Ottoman supression since the 15th Century, it is time to reunite the these Greeks under a single flag.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+westernization_title;Westernization;;;;;;;;x;;;;;;;;;;;;;
+westernization_desc;From 1400s onward, Europeanization and colonialism spread gradually over much of the world and controlled different regions during this five centuries long period, colonizing or subjecting the majority of the globe. Following World War II, Western leaders and academics sought to expand innate liberties and international equality. A period of decolonization began. At the end of the 1960s, most colonies were allowed autonomy. Those new states often adopted some aspects of Western politics such as a constitution, while frequently reacting against Western culture.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+request_durchgangslager_bozen_title;Request Durchgangslager Bozen;;;;;;;;x;;;;;;;;;;;;;
+request_durchgangslager_bozen_desc;The Bolzano transit camp was a Nazi concentration camp active in Bolzano between 1944 and the end of the Second World War. It was one of the largest Nazi Lager on Italian soil, along with those of Fossoli, Borgo San Dalmazzo and Trieste.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+state_pogrom_title;Organize a Pogrom;;;;;;;;x;;;;;;;;;;;;;
+state_pogrom_desc;A pogrom is a violent riot aimed at the massacre or persecution of an ethnic or religious group, particularly one aimed at Jews. The Slavic-languages term originally entered the English language in order to describe 19th and 20th century attacks on Jews in the Russian Empire (mostly within the Pale of Settlement). Similar attacks against Jews at other times and places also became retrospectively known as pogroms. The word is now also sometimes used to describe publicly sanctioned purgative attacks against non-Jewish ethnic or religious groups. The characteristics of a pogrom vary widely, depending on the specific incidents, at times leading to, or culminating in, massacres.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+modern_airbases_title;Establish Modern Air Bases;;;;;;;;x;;;;;;;;;;;;;
+modern_airbases_desc;An air base typically has some facilities similar to a civilian airport, for example air traffic control and firefighting. Some military aerodromes have passenger facilities; for example RAF Brize Norton in England has a terminal used by passengers for the Royal Air Force's flights. A number of military air bases also have a civil enclave for commercial passenger flights.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+modern_navalbases_title;Establish Modern Naval Bases;;;;;;;;x;;;;;;;;;;;;;
+modern_navalbases_desc;A naval base is a military base, where warships and naval ships are docked when they have no mission at sea or want to restock. Usually, ships may also perform some minor repairs. Some naval bases are temporary homes to aircraft that usually stay on the ships but are undergoing maintenance while the ship is in port.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+promote_ideology_in_sphere_title;Promote our Ideology in the $COUNTRY_ADJ$ Sphere;;;;;;;;x;;;;;;;;;;;;;
+promote_ideology_in_sphere_desc;This decision will apply a boost to our ideology in all countries that are part of the $COUNTRY_ADJ$ sphere. Do be warned that nationalist and populist ruling party nations will react negatively and will leave our sphere should we use this.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+stop_promote_ideology_in_sphere_title;Stop Promoting our Ideology in the $COUNTRY_ADJ$ Sphere;;;;;;;;;;X;;;;;;;
+stop_promote_ideology_in_sphere_desc;This decision will terminate the boost to our ideology in all countries that are part of the $COUNTRY_ADJ$ sphere. Do be warned that nationalist and populist ruling party nations will react negatively and will leave our sphere should we use this.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+ethnic_cleansing_title;Conduct Ethnic Cleansing;;;;;;;;;;X;;;;;;;
+ethnic_cleansing_desc;Ethnic cleansing is the systematic forced removal of ethnic, racial and/or religious groups from a given territory by a more powerful ethnic group, often with the intent of making it ethnically homogeneous. The forces which may be applied may be various forms of forced migration (deportation, population transfer), intimidation, as well as genocide and genocidal rape. Ethnic cleansing is usually accompanied by efforts to remove physical and cultural evidence of the targeted group in the territory through the destruction of homes, social centers, farms, and infrastructure, as well as through the desecration of monuments, cemeteries, and places of worship.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+end_ethnic_cleansing_title;Stop Ethnic Cleansing;;;;;;;;;;X;;;;;;;
+end_ethnic_cleansing_desc;This decision will terminate the ethnic cleansing in our country.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+abolish_the_monarchy_title;Abolition of Monarchy;;;;;;;;;;X;;;;;;;
+abolish_the_monarchy_desc;The abolition of monarchy involves the ending of monarchical elements in government. Abolition has been carried out in various ways, including via abdication leading to the extinction of the monarchy, legislative reform, revolution, coup d'etat, and decolonisation. With this decision, our government abolishes the monarchy and restores democracy in the country.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+form_family_cabinet_title;Form a Cabinet consisting of Family Associates;;;;;;;;;;X;;;;;;;
+form_family_cabinet_desc;A cabinet which consisted of family associates ensures the integrity of the government and creates easier conditions of trust among the members Also the members of the cabinet are linked by blood ties.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+form_close_friends_cabinet_title;Form a Cabinet consisting of Close Friends;;;;;;;;;;X;;;;;;;
+form_close_friends_cabinet_desc;A cabinet which consisted of close friends creates easier conditions of trust among the members and the foreign influence is very restricted.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+form_potent_partners_cabinet_title;Form a Cabinet consisting of Potent Partners;;;;;;;;;;X;;;;;;;
+form_potent_partners_cabinet_desc;A cabinet which consisted of potent partners makes the administration more effective and the organization of the state is done with method and plan.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+form_military_cabinet_title;Form a Cabinet consisting of Military Officers;;;;;;;;;;X;;;;;;;
+form_military_cabinet_desc;A cabinet which consisted of military officers means that the government is under the command of the armed forces. Commissioned military officers will rule the country and they will form a government based on the standards and ideology of the military.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+form_aristocratic_cabinet_title;Form a Cabinet consisting only of Aristocrats;;;;;;;;;;X;;;;;;;
+form_aristocratic_cabinet_desc;A cabinet which consisted only of Aristocrats means that the government is based to aristocracy of our country. Aristocrats will try to promote their interests and they will rule the country with their standards.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+form_plus_capitalists_cabinet_title;Form a Cabinet that also include the Businessmen;;;;;;;;;;X;;;;;;;
+form_plus_capitalists_cabinet_desc;A cabinet which consisted also by Businessmen gives more opportunity to investors to start new busnesses in the country. Although further capitalism will create more class inequalities government will earn more money from the new investors.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+form_intellectuals_cabinet_title;Form a Cabinet consisting of Intellectuals and Philosophers;;;;;;;;;;X;;;;;;;
+form_intellectuals_cabinet_desc;A cabinet which consisted of Intellectuals increase the education effeciency of country and creates more opportunities for new researches. Also, the consciousness and political awakening of the population will increase over the years.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+form_lawyers_cabinet_title;Form a Cabinet consisting mainly of Lawyers;;;;;;;;;;X;;;;;;;
+form_lawyers_cabinet_desc;A cabinet which consisted of Lawyers increase the administration effeciency of country and contributes to the better organization of the state mechanism.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+form_economists_cabinet_title;Form a Cabinet consisting mainly of Economists;;;;;;;;;;X;;;;;;;
+form_economists_cabinet_desc;A cabinet which consisted of Economists increase the tax effeciency of country and contributes to addressing the country's economic issues;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+form_diverse_minds_cabinet_title;Form a Cabinet consisting of Diverse Minds;;;;;;;;;;X;;;;;;;
+form_diverse_minds_cabinet_desc;Sometimes as a leader, it is necessary to hear negative feedback and receive opposition to one's view in order to formulate the most effective of policies. By surrounding oneself with diverse minds, one can ensure that the $MONARCHTITLE$ can get a broad range of perspectives to make his decisions. However this does come at a cost, which is that government unity is affected as major decision makers in the country often have a mind of their own and are not afraid to publicly criticise the leadership for mistakes in policy-making.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+form_local_representatives_cabinet_title;Form a Cabinet consisting of Local Representatives;;;;;;;;;;X;;;;;;;
+form_local_representatives_cabinet_desc;A cabinet which consisted of Local Representatives is a specific situation that means the Local Representatives will promote the local interests of each region through parliament.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+dismiss_cabinet_title;Dismiss the Current Cabinet;;;;;;;;;;X;;;;;;;
+dismiss_cabinet_desc;During the elections we have the chance to change the cabinet type of country's government.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+pick_up_a_gov_cabinet_title;Form a Cabinet according to our Government Agenda;;;;;;;;;;X;;;;;;;
+pick_up_a_gov_cabinet_desc;Choose the cabinet type of our government.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+close_pick_up_a_gov_cabinet_title;Hide the Cabinet types;;;;;;;;;;X;;;;;;;
+close_pick_up_a_gov_cabinet_desc;Hide the Cabinet type.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+support_rebels_title;Support rebels in Neighbouring Country;;;;;;;;;;X;;;;;;;
+support_rebels_desc;A proxy war is a conflict between two states or non-state actors where neither entity directly engages the other. While this can encompass a breadth of armed confrontation, its core definition hinges on two separate powers utilising external strife to somehow attack the interests or territorial holdings of the other. This frequently involves both countries fighting their opponent's allies, or assisting their allies in fighting their opponent.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+support_government_title;Support Government of Neighbouring Country Currently Facing Civil Strife;;;;;;;;;;X;;;;;;;
+support_government_desc;A proxy war is a conflict between two states or non-state actors where neither entity directly engages the other. While this can encompass a breadth of armed confrontation, its core definition hinges on two separate powers utilising external strife to somehow attack the interests or territorial holdings of the other. This frequently involves both countries fighting their opponent's allies, or assisting their allies in fighting their opponent.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+bunreachthead_title;Bunreacht nua na hEireann;;;;;;;;;;X;;;;;;;
+bunreachthead_desc;The Constitution of Ireland is the fundamental law of the Republic of Ireland. It asserts the national sovereignty of the Irish people. The constitution falls broadly within the tradition of liberal democracy, being based on a system of representative democracy. It guarantees certain fundamental rights, along with a popularly elected non-executive president, a bicameral parliament based on the Westminster system, a separation of powers and judicial review.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+integrate_fiume_title;Integrate Fiume;;;;;;;;;;X;;;;;;;
+integrate_fiume_desc;Fiume is under our control and will be fully annexed to our country.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+give_rights_to_afro_americans_title;Give Political Rights to Afro Americans;;;;;;;;;;X;;;;;;;
+give_rights_to_afro_americans_desc;Afro American people are citizens of the country and they are entitled to full political rights.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+abolish_rights_from_afro_americans_title;Abolish the Political Rights of Afro Americans;;;;;;;;;;X;;;;;;;
+abolish_rights_from_afro_americans_desc;Afro American people should not be included as citizens of our country and we will restrict their political rights.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+accept_afro_americans_title;Accept the Afro Americans;;;;;;;;;;X;;;;;;;
+accept_afro_americans_desc;For many years, African people were living in miserable conditions like slaves. We need to include them into accepted cultures of our country.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+dont_accept_afro_americans_title;Remove Afro Americans from Accepted Culture;;;;;;;;;;X;;;;;;;
+dont_accept_afro_americans_desc;Afro American people should not be included as citizens of our country and we will restrict their political rights.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+claim_greater_france_title;Natural borders of France;;;;;;;;;;X;;;;;;;
+claim_greater_france_desc;The natural borders of France are a political and geographic theory developed in France, notably during the French Revolution. They correspond to the Rhine, the Atlantic Ocean and Mediterranean Sea, the Pyrenees and the Alps, according to the revolutionaries. Most historians of France today reject the theory of France's natural borders.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+claim_greater_portugal_title;Claim Greater Portugal;;;;;;;;;;X;;;;;;;
+claim_greater_portugal_desc;Greater Portugal, also known as Portugalicia, is a proposed union of the Portuguese-speaking territories including the autonomous region of Galicia, the Eonavian region, the territory of Olivenca, and many villages along the Portugal-Spain border that speak any kind of Galician-Portuguese dialect, such as Fala and Eonavian. The concept of a Greater Portugal has its origins during the Portuguese Age of Discoveries, when Portuguese navigators and explorers discovered previously uninhabited lands such as the Madeira Islands, Savage Islands, Azores, and several other lands in the Atlantic Ocean.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+reconquista_title;Reconquista;;;;;;;;;;X;;;;;;;
+reconquista_desc;The Reconquista is a term that is used (not exclusively) to describe the vision by different individuals, groups, and/or nations that the Southwestern United States should be politically or culturally reconquered by Mexico. These opinions are often formed on the basis that those territories had been claimed by Spain for centuries and had been claimed by Mexico from 1821 until being ceded to the United States in the Texas annexation (1845) and the Mexican Cession (1848), as a consequence of the Mexican�American War.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+claim_bessarabia_title;Send ultimatum for Bessarabia;;;;;;;;;;X;;;;;;;
+claim_bessarabia_desc;Following the signing of the Molotov - Ribbentrop Pact, we have the right to annex Bessarabia to our country. With this ultimatum we demand the owner of Bessarabia to give us this region.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+enforce_romania_communist_title;Enforce Romania to establish communist regime;;;;;;;;;;X;;;;;;;
+enforce_romania_communist_desc;As World War II ended, Romania, a former Axis member, was occupied by the Soviet Union, the sole representative of the Allies. On 6 March 1945, after mass demonstrations by communist sympathizers and political pressure from the Soviet representative of the Allied Control Commission, a new pro-Soviet government that included members of the previously outlawed Romanian Workers' Party was installed. Gradually, more members of the Workers' Party and communist-aligned parties gained control of the administration and pre-war political leaders were steadily eliminated from political life. In December 1947, King Michael I was forced to abdicate and the People's Republic of Romania was declared.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+xal_ambition_title;Join the Arab League;;;;;;;;;;X;;;;;;;
+xal_ambition_desc;Pan-Arabism is an ideology espousing the unification of the countries of North Africa and West Asia from the Atlantic Ocean to the Arabian Sea, referred to as the Arab World. It is closely connected to Arab nationalism, which asserts that the Arabs constitute a single nation. Join the The Arab League is a regional organization of Arab countries. The League's main goal is to "draw closer the relations between member States and co-ordinate collaboration between them, to safeguard their independence and sovereignty, and to consider in a general way the affairs and interests of the Arab countries".;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+end_xal_ambition_title;Leave the Arab League;;;;;;;;;;X;;;;;;;
+end_xal_ambition_desc;Leave the Arab League. The Arab League is a regional organization of Arab countries. The League's main goal is to "draw closer the relations between member States and co-ordinate collaboration between them, to safeguard their independence and sovereignty, and to consider in a general way the affairs and interests of the Arab countries".;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+use_tv_propaganda_title;Use Television to promote our Agenda;;;;;;;;;;X;;;;;;;
+use_tv_propaganda_desc;Propaganda is a form of persuasion that is often used in media to further some sort of agenda, such as a personal, political, or business agenda, by evoking an emotional or obligable response from the audience. It includes the deliberate sharing of realities, views, and philosophies intended to alter behavior and stimulate people to act.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+coordinate_rearmament_title;Coordinate Rearmament;;;;;;;;;;X;;;;;;;
+coordinate_rearmament_desc;To match the unified development process of our opponents, we must also coordinate our efforts with our allies.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+extend_maginot_line_title;Extend the Maginot Line;;;;;;;;;;X;;;;;;;
+extend_maginot_line_desc;We cannot count on Belgium to hold their ground, if they let enemy armies through we might be in trouble. Extending the Maginot Line is crucial to keeping unwanted armies out of France!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+egalite_Liberte_solidarite_title;Egalite, Liberte, Solidarite;;;;;;;;;;X;;;;;;;
+egalite_Liberte_solidarite_desc;The first French Revolution swept away regimes that had lasted for a millennia, and changed the landscape of Europe forever. We will finish what they started.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+guarantee_the_constitution_title;Guarantee the Constitution;;;;;;;;;;X;;;;;;;
+guarantee_the_constitution_desc;Before the republican press can even launch its unfounded campaigns against the legitimacy of royal rule, we must erode their standing by giving iron-clad guarantees to respect the individual rights of the people.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+orleanist_restoration_title;Orleanist Restoration;;;;;;;;;;X;;;;;;;
+orleanist_restoration_desc;The House of Orleans commands considerable support amongst the royalists in France. While some detractors would prefer a different candidate for the throne, there can be little doubt that the Orleanist heir has the best chances to peacefully unite the country behind him.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+bonapartism_title;Bonapartism;;;;;;;;;;X;;;;;;;
+bonapartism_desc;Bonapartism is the political ideology supervening from Napoleon Bonaparte and his followers and successors. The term was later used to refer to people who hoped to restore the House of Bonaparte and its style of government. In this sense, a Bonapartiste was a person who either actively participated in or advocated for conservative, monarchist and imperial political factions in 19th-century France. After Napoleon, the term was applied to the French politicians who seized power in the Coup of 18 Brumaire, ruling in the French Consulate and subsequently in the First and Second French Empires. The Bonapartistes desired an empire under the House of Bonaparte, the Corsican family of Napoleon Bonaparte (Napoleon I of France) and his nephew Louis (Napoleon III of France).;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+proclaim_the_3rd_french_empire_title;Proclaim the Third French Empire;;;;;;;;;;X;;;;;;;
+proclaim_the_3rd_french_empire_desc;The Bonapartists may be considered the outsiders in the struggle for the throne, but they carry with them the dream of a time when all of Europe bowed to the Emperor of the French.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+rebuild_the_nation_title;Rebuild the Nation;;;;;;;;;;X;;;;;;;
+rebuild_the_nation_desc;After the ravages of the great war, we must look to rebuilding our nation. We will ask the people to set aside their personal comforts for a time, so that we may focus all our resources on attaining this goal.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+measures_for_great_depression_title;Measures for Great Depression;;;;;;;;;;X;;;;;;;
+measures_for_great_depression_desc;Hitler followed an autarky economic policy, creating a network of client states and economic allies in central Europe and Latin America. By cutting wages and taking control of labor unions, plus public works spending, unemployment fell significantly by 1935. Large-scale military spending played a major role in the recovery.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+fan_prussian_militarism_title;Fan Prussian Militarism;;;;;;;;;;X;;;;;;;
+fan_prussian_militarism_desc;To replace the losses of the great war, we must appeal to the Prussian sense of militarism to improve recruitment and training of new recruits.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+a_new_germany_title;A New and Better Germany;;;;;;;;;;X;;;;;;;
+a_new_germany_desc;While we are rebuilding our nation, we should aim to going above and beyond what is necessary, so that what we build now will stand the test of time.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+operation_weserubung_title;Operation Weserubung;;;;;;;;;;X;;;;;;;
+operation_weserubung_desc;Norway is a critical strategic point and would be an obvious point of attack for any enemy wanting to disrupt our steel trade with Sweden. We cannot risk our enemies setting up bases in this region. To obtain a good staging area for the invasion of Norway we need to move on Denmark first.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+triumphant_will_title;Triumphant Will;;;;;;;;;;X;;;;;;;
+triumphant_will_desc;Our first goals have been completed! Some of our neighbors have already recognized our strength. A new era begins for Germany!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+the_teutonic_spirit_title;The Teutonic Spirit;;;;;;;;;;X;;;;;;;
+the_teutonic_spirit_desc;The Teutonic Spirit leads our hearts to great victory. Our souls are given to the leader and the common goal of our nation to achieve the final victory!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+vittoria_mutilata_title;Vittoria mutilata;;;;;;;;;;X;;;;;;;
+vittoria_mutilata_desc;Vittoria mutilata was a term used by Italian nationalists to describe their dissatisfaction concerning territorial rewards in favor of Italy at the end of World War I. The rhetoric of vittoria mutilata was adopted by Benito Mussolini and led to the rise of Italian fascism, becoming a key point in the propaganda of Fascist Italy. Historians regard vittoria mutilata as a "political myth", used by fascists to fuel Italian imperialism and obscure the successes of liberal Italy in the aftermath of World War I.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+mare_nostrum_title;Mare Nostrum;;;;;;;;;;X;;;;;;;
+mare_nostrum_desc;Our resources are limited and we must make some painful choices but the British Empire has us caged in the Mediterranean. Breaking out will require a navy to rival even theirs...;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+italy_first_title;Italy First;;;;;;;;;;X;;;;;;;
+italy_first_desc;Mussolini and Italy will never play second fiddle to Hitler! We must heed the lessons of the Roman Empire. Teutonic interference in Italian affairs never ends well...;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+heir_of_rome_title;The Legitimate Heir of Rome;;;;;;;;;;X;;;;;;;
+heir_of_rome_desc;"After the Rome of the emperors, after the Rome of the Popes, there will come the Rome of the people." After the Italian unification into the Kingdom of Italy, the state was referred to as the Third Rome by some Italian figures. After unification, Rome was chosen as capital despite its relative backwardness as it evoked the prestige of the former Empire.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+greater_asian_sphere_title;Greater East-Asian Co-Prosperity Sphere;;;;;;;;;;X;;;;;;;
+greater_asian_sphere_desc;The time of Western imperialism has come to an end. The peoples of Asia must band together and stand as a strong, unified continent, under our leadership. Asia for the Asiatics.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+samurai_spirit_title;Sanurai Spirit;;;;;;;;;;X;;;;;;;
+samurai_spirit_desc;State Shinto allows us to instill in the people the need to sacrifice oneself for the good of the state and the Imperial family.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+modern_shogunate_title;Modern Shogunate;;;;;;;;;;X;;;;;;;
+modern_shogunate_desc;The Emperor must remain in a more ceremonial role, with strong middlemen who act in his name. This will certainly allow the Emperor's word to carry further and wider.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+stalin_constitution_title;Stalin Constitution;;;;;;;;;;X;;;;;;;
+stalin_constitution_desc;It is time to update our old constitution and impress the world with the rights enjoyed by the workers and peasants of the Soviet Union!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+women_in_aviation_title;Women in Aviation;;;;;;;;;;X;;;;;;;
+women_in_aviation_desc;Comrade Raskova, our heroic long distance aviator, should be allowed to form some all-female air regiments through her Aviation Group 122 program.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+military_reorganization_title;Military Reorganization;;;;;;;;;;X;;;;;;;
+military_reorganization_desc;The Purge has not left the military in a good state. The new leadership is green and ineffective, and no work has been done to develop our doctrines. We must rectify this situation immediately!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+smersh_title;Active the SMERSH;;;;;;;;;;X;;;;;;;
+smersh_desc;SMERSH, or 'Death to Spies', is a proposed counter-intelligence initiative that would serve a dual purpose; rooting out enemy spies and executing deserters and partisans within the ranks of the Red Army.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+permanent_revolution_title;Permanent Revolution;;;;;;;;;;X;;;;;;;
+permanent_revolution_desc;The oppressive demagogue is gone! True power has been restored to the people of our nation. All are now able to pursue their interests independently and without compromise. We are forever changing. The permanent revolution is a triumphant revolution.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+new_soviet_man_title;New Soviet Man;;;;;;;;;;X;;;;;;;
+new_soviet_man_desc;The New Soviet Man is selfless, learned, disciplined and healthy a living triumph over base instincts and false consciousness. Men will gladly lay down their lives for the good of all, and women will bear many children for the future of Soviet society.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+socialist_realism_title;Socialist Realism;;;;;;;;;;X;;;;;;;
+socialist_realism_desc;All works of art in the Soviet Union must strive to educate the people in the goals and meaning of Communism, depicting the proletariat in realistic and typical scenes of everyday life. Soviet artists are the engineers of souls!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+britannia_rules_the_waves_title;Britannia Rules the Waves;;;;;;;;;;X;;;;;;;
+britannia_rules_the_waves_desc;In the long shadow of the Royal Navy, other naval powers are forced to come up with innovative new doctrines to compensate. We must not grow complacent and rely solely on the quantity and quality of individual ships.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+reinforce_the_empire_title;Reinforce the Empire;;;;;;;;;;X;;;;;;;
+reinforce_the_empire_desc;Our Empire is vast, and despite our power, weakly defended. To combat this we need to encourage Imperial Patriotism throughout the realm.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+britons_duty_title;Every Man Will Do His Duty;;;;;;;;;;X;;;;;;;
+britons_duty_desc;In the spirit of Nelson's famous words we must instill a sense of duty in the people. Whether they like it or not, the nation requires their service in the face of the coming crisis.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+the_sun_never_sets_title;The Sun Never Sets;;;;;;;;;;X;;;;;;;
+the_sun_never_sets_desc;It is said that the British Empire is so vast, the sun never sets on it. Its strength is the Royal Navy, securing the trade- and supply routes that connect it and are so vital to our prosperity. This navy must learn to traverse these enormous distances with all due haste, so that we may react swiftly to any threat, anywhere.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+relations_with_the_anglosphere_title;Improving relations with the Anglosphere;;;;;;;;;;X;;;;;;;
+relations_with_the_anglosphere_desc;The former Dominions eye our ideological shift with suspicious eyes. It is not unlikely that they will reconsider their ties to Westminster if we let them... And so we must not. Acting swiftly, we may be able to forcibly affect a change in government before diplomatic relations become too strained.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+guarantee_the_american_dream_title;Guarantee the American Dream;;;;;;;;;;X;;;;;;;
+guarantee_the_american_dream_desc;Most of our people don't wish for much in life: stable employment, good health, and a place to start a family. There is no reason why they shouldn't have that.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+america_first_title;America First;;;;;;;;;;X;;;;;;;
+america_first_desc;Some people would have us spend our treasures and the blood of our youth in foreign wars. We must not be swayed by these warmongerers, and will instead live by a simple maxim. America First - Everyone Else Second.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+global_hegemony_title;Global Hegemony;;;;;;;;;;X;;;;;;;
+global_hegemony_desc;We stand at the cusp of achieving a position of global supremacy that will allow us to prevent conflict just through our mere existence. We just have to ensure that the remaining Great Powers on the planet acknowledge our position.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+prepare_for_the_next_war_title;Prepare for the Next War;;;;;;;;;;X;;;;;;;
+prepare_for_the_next_war_desc;The Great War may only have been the first of its kind. We must prepare for what must surely be an ever-changing battlefield.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+polish_militarism_title;Polish Militarism;;;;;;;;;;X;;;;;;;
+polish_militarism_desc;Previous wars may have bowed us, but we are not defeated. We shall rise again, by the bravery of our soldiers and the cunning of our officers.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+polish_revanchism_title;Polish Revanchism;;;;;;;;;;X;;;;;;;
+polish_revanchism_desc;Few nations have lost so much in so little time. If there is any justice, we will regain it, one way or another.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+czechoslovak_legion_title;Czechoslovak Legion;;;;;;;;;;X;;;;;;;
+czechoslovak_legion_desc;The Czechoslovak Legion fought all over Europe during the Great war, and deep within Russia during their civil war. Now, as conflict spreads throughout Europe the Legion may march once again.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+german_technology_title;German Technology;;;;;;;;;;X;;;;;;;
+german_technology_desc;With peaceful relations between our nations now assured, it has been suggested that mutual exchange of technology could benefit both sides.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+announce_the_gyor_program_title;Announce the Gyor Program;;;;;;;;;;X;;;;;;;
+announce_the_gyor_program_desc;Our military is dangerously weak, and it is imperative that we boost its size and fighting capability. To do this we must significantly bolster our industry, to keep up with the growing demands in equipment. The five-year Gyor Program will increase government spending not only on the military itself, but also on ancillary sectors such as industry, agriculture, infrastructure, and education.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+secret_rearmament_title;Secret Rearmament;;;;;;;;;;X;;;;;;;
+secret_rearmament_desc;The restrictions imposed on us by the Treaty of Trianon prohibit us from increasing the size of our army. Even so, the world's political climate is becoming ever more turbulent, and conflict looms over the horizon. We cannot remain defenseless, and we must begin to rearm even if it means secretly breaking the stipulations of the peace treaty imposed on us after the Great War.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+preserve_greater_romania_title;Preserve Greater Romania;;;;;;;;;;X;;;;;;;
+preserve_greater_romania_desc;We have at last managed to unite all Romanian speakers in our country. Now, we must ensure that our children may inherit our legacy of a Romania for all Romanians.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+approach_the_soviet_union_title;Approach the Soviet Union;;;;;;;;;;X;;;;;;;
+approach_the_soviet_union_desc;Communism threatens our eastern border, and territorial demands may only be just over the horizon. Perhaps it would be better to join the Soviets rather than fight them.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+invite_german_advisors_title;Invite German Advisors;;;;;;;;;;X;;;;;;;
+invite_german_advisors_desc;German aid is essential if we want to modernize our military. They possess the technical know-how that we require, and so we should request the help of their advisors.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+demand_a_western_guarantee_title;Demand a Western Guarantee;;;;;;;;;;X;;;;;;;
+demand_a_western_guarantee_desc;If we are to stand against both communism and Fascism, we will require Western aid. We will use all of the political leverage at our disposal to obtain such a guarantee.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+western_focus_title;Western Focus;;;;;;;;;;X;;;;;;;
+western_focus_desc;The key to Yugoslavia's future lies with the Powers in the West, who are closer both geographically and economically to our nation.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+recognize_the_soviet_union_title;Recognize the Soviet Union;;;;;;;;;;X;;;;;;;
+recognize_the_soviet_union_desc;While we have historically refused to recognize the Bolshevik state in the East, the time has perhaps come for us to reconsider our stance on the matter. While the Western Democracies seem too weak to defend the minor powers, the Soviet Union may well prove a more reliable friend.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+greater_yugoslavia_title;Greater Yugoslavia;;;;;;;;;;X;;;;;;;
+greater_yugoslavia_desc;We can not rest until all southern Slavs are united under our banner. The Bulgarians and maybe Albanians might not consider themselves to be a part of our nation, but we certainly do.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+claim_aegean_macedonia_title;Claim Aegean Macedonia;;;;;;;;;;X;;;;;;;
+claim_aegean_macedonia_desc;Some parts of Macedonia are still outside our borders. As all Macedonians are slavs, they belong into our nation.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+establish_macedonian_cores_title;Establishment of Macedonian cores throughout Macedonia;;;;;;;;;;X;;;;;;;
+establish_macedonian_cores_desc;Some parts of Macedonia are still don't embrace Macedonian nationalism. As all Macedonians are slavs, they belong into our nation.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+three_principles_of_the_people_title;Three Principles of the People;;;;;;;;;;X;;;;;;;
+three_principles_of_the_people_desc;The founder of the republic, Dr. Sun Yat-Sen, established three fundamental principles that should shape it: Minzu, Minquan and Minsheng - Nationalism, Democracy and Social Welfare.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+anti_communist_doctrine_title;Anti-Communist Doctrine;;;;;;;;;;X;;;;;;;
+anti_communist_doctrine_desc;Communism represents the greatest threat against our nation. It must be wiped out relentlessly.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+expand_the_academica_sinica_title;Expand the Academica Sinica;;;;;;;;;;X;;;;;;;
+expand_the_academica_sinica_desc;For millennia, China has led the world in development of the arts and sciences. Increased funding for our universities is just the first step to reclaim that position.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+marxist_orthodoxy_title;Marxist Orthodoxy;;;;;;;;;;X;;;;;;;
+marxist_orthodoxy_desc;The key to achieving true communism is to implement Marx's teachings to the greatest possible degree.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+agrarian_socialism_title;Agrarian Socialism;;;;;;;;;;X;;;;;;;
+agrarian_socialism_desc;China is not like the industrialised nations of the world. To expect a communist revolution as Marx imagined is to misunderstand the position our country finds itself in.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+soviet_economic_model_title;Soviet Economic Model;;;;;;;;;;X;;;;;;;
+soviet_economic_model_desc;The devastation of the Long March would take generations to overcome without outside help. We should approach the Soviets to ask for economic assistance.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+maoism_title;Maoism;;;;;;;;;;X;;;;;;;
+maoism_desc;The Great Chairman has spent long months developing his political theories into a coherent ideology that will guide our country forward.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+literacy_programs_title;Literacy Programs;;;;;;;;;;X;;;;;;;
+literacy_programs_desc;The first step in creating a modern society is to ensure that all of its citizens can understand the issues at hand and help solve them.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+medical_university_title;China Medical University;;;;;;;;;;X;;;;;;;
+medical_university_desc;Hygiene and medical care will keep our army in the field and allow us to better the lot of our citizens. We will ensure we develop new methods in these fields and teach them to our population.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+colonial_assimilation_policy_title;Colonial Assimilation Policy;;;;;;;;;;X;;;;;;;
+colonial_assimilation_policy_desc;Contrarily to other countries, the Portuguese nation is not defined by race, but by its shared culture and civilizing mission. Instead of racial prejudice, we need miscegenation.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+army_reorganization_title;Army Reorganization;;;;;;;;;;X;;;;;;;
+army_reorganization_desc;We need to reorganize the army, reducing the bloated number of officers and inefficient units, and instituting a proper draft system. This will create the foundations of a modern army.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+endless_sea_title;Endless Sea;;;;;;;;;;X;;;;;;;
+endless_sea_desc;Our enclaves in Asia are exposed to hostilities by the empires that surround them. We must focus on strengthening their defenses so that they can resist any potential invasion.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+popular_front_title;Popular Front;;;;;;;;;;X;;;;;;;
+popular_front_desc;The Spanish Popular Front is showing the way. We must unite Communists, Socialists and Anarchists in a broad front that will spearhead resistance to Fascism and the World Revolution.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+support_the_spanish_republicans_title;Support the Spanish Republicans;;;;;;;;;;X;;;;;;;
+support_the_spanish_republicans_desc;The peoples of Spain are struggling in their war against the Nationalist coup that threatens to take over their entire country. We must support the Republicans now because if they perish, we will find ourselves with a potential new enemy at our doors.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+estado_novo_title;Estado Novo;;;;;;;;;;X;;;;;;;
+estado_novo_desc;We have followed the principles of Corporatism and Autarky since our 1933 constitution. The surest path to greater national strengthening is to further emphasize this approach, building a new, more powerful state.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+support_the_spanish_nationalists_title;Support the Spanish Nationalists;;;;;;;;;;X;;;;;;;
+support_the_spanish_nationalists_desc;We must show our support to the Spanish Nationalists, who are fighting for the glory of their country against the Communist and Anarchist threat.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+proudly_alone_title;Proudly Alone;;;;;;;;;;X;;;;;;;
+proudly_alone_desc;To join the war will potentially result in the invasion of our country and the loss of our overseas territories. Besides, entering the conflict would destabilize the Iberian Peninsula and put Portugal at risk of being occupied by Spain as well. We must remain neutral and seek the safety of our lands, for there are other threats lurking...;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+ger_support_the_spanish_nationalists_title;Support the Spanish Nationalists;;;;;;;;;;X;;;;;;;
+ger_support_the_spanish_nationalists_desc;We must show our support to the Spanish Nationalists, who are fighting for the glory of their country against the Communist and Anarchist threat.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+ita_support_the_spanish_nationalists_title;Support the Spanish Nationalists;;;;;;;;;;X;;;;;;;
+ita_support_the_spanish_nationalists_desc;We must show our support to the Spanish Nationalists, who are fighting for the glory of their country against the Communist and Anarchist threat.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+rus_support_the_spanish_republicans_title;Support the Spanish Republicans;;;;;;;;;;X;;;;;;;
+rus_support_the_spanish_republicans_desc;The peoples of Spain are struggling in their war against the Nationalist coup that threatens to take over their entire country. We must support the Republicans now because if they perish, we will find ourselves with a potential new enemy at our doors.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+mex_support_the_spanish_republicans_title;Support the Spanish Republicans;;;;;;;;;;X;;;;;;;
+mex_support_the_spanish_republicans_desc;The peoples of Spain are struggling in their war against the Nationalist coup that threatens to take over their entire country. We must support the Republicans now because if they perish, we will find ourselves with a potential new enemy at our doors.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+unify_the_nationalist_front_title;Unify the Nationalist Front;;;;;;;;;;X;;;;;;;
+unify_the_nationalist_front_desc;The rebellion, or "Nationalists" as they have begun to call themselves, are a loose assortment of groups united only in their desire to overthrow the Republic. The way to success lies in avoiding infighting and focusing on the struggle against our common foe;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+the_phalanx_ascendant_title;The Phalanx Ascendant;;;;;;;;;;X;;;;;;;
+the_phalanx_ascendant_desc;The rise of the Falange is now. The defunct Republic is in its death throes, and though the fight will be long and hard, we have taken the first steps on the path to the rebirth of the Spanish Empire.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+call_corpo_truppe_volontarie_title;Call the Corpo Truppe Volontarie;;;;;;;;;;X;;;;;;;
+call_corpo_truppe_volontarie_desc;Our supporters in Italy have sent us the Corpo Truppe Volontarie to aid us in our fight, but if we are to succeed it will have to be greatly expanded. We will send a diplomatic envoy to Italy to champion our cause and obtain further military aid on our behalf.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+the_condor_legion_title;The Condor Legion;;;;;;;;;;X;;;;;;;
+the_condor_legion_desc;Our supporters in the German Reich have sent us the Condor Legion to aid us in our fight, but if we are to succeed it will have to be greatly expanded. We will send a diplomatic envoy to the German Reich to champion our cause and obtain further military aid on our behalf.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+national_recovery_title;National Recovery;;;;;;;;;;X;;;;;;;
+national_recovery_desc;The time has come to make a concerted national effort to recover from the destruction of the civil war.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+a_great_spain_title;A Great Spain;;;;;;;;;;X;;;;;;;
+a_great_spain_desc;The fledgling Second Republic has failed in its duties to protect religion, family, and property. As the Left beleaguers our Christian civilization, the Confederacion Espanola de Derechas Autonomas will stand in its defense and give Spain true unity and a new spirit. Parliament will submit to the will of the people, or we will eliminate it.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+claim_the_aragonese_posessions_title;Claim the Aragonese Posessions;;;;;;;;;;X;;;;;;;
+claim_the_aragonese_posessions_desc;The Kingdom of Aragon once stretched far and wide in the Mediterranean. Spain, as the historical continuation of the Aragonese Kingdom, rightfully deserves these territories returned to its control. We shall assert this right.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+accept_catalans_and_basques_title;Accept the Catalans and Basques;;;;;;;;;;X;;;;;;;
+accept_catalans_and_basques_desc;Catalans and Basques are legal citizens of our country, which is why we fully recognize their rights.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+national_and_popular_army_of_spain_title;The National And Popular Army of Spain;;;;;;;;;;X;;;;;;;
+national_and_popular_army_of_spain_desc;The military might of the new Spanish nation will be organized in a national and popular army in which all able-bodied men shall have the honor of being enlisted.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+the_popular_front_title;The Popular Front;;;;;;;;;;X;;;;;;;
+the_popular_front_desc;The danger posed by Fascism and religious superstitions to our personal liberties is paramount, and we must establish a broad front of political parties that are united in their opposition to the Right. Only if we band together will we be able to halt their advance and save our republic.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+regional_defense_council_of_aragon_title;Regional Defense Council of Aragon;;;;;;;;;;X;;;;;;;
+regional_defense_council_of_aragon_desc;For the purposes of warfare, and by necessity only, the autonomous anarchist communes that have arisen as a result of the Civil War must be united under a singular Defense Council that can coordinate our efforts. We will begin by establishing one in Aragon.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+mujeres_libres_title;Mujeres Libres;;;;;;;;;;X;;;;;;;
+mujeres_libres_desc;The social revolution has only partly succeeded. The next step is the liberation, empowerment, and education of the working class woman. Equality will benefit the community as a whole.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+agrarian_collectivization_title;Agrarian Collectivization;;;;;;;;;;X;;;;;;;
+agrarian_collectivization_desc;Collectivized organization of our agriculture will ensure all who live in the communes have the food they require, rather than sell the harvests where they make the most profit.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+freedom_of_thought_title;Freedom of Thought;;;;;;;;;;X;;;;;;;
+freedom_of_thought_desc;Closed-mindedness has no place in our communities. All are welcome, no matter their ideas, as long as they accept the basic underpinnings of our society.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+maintain_the_second_republic_title;Maintain the Second Republic;;;;;;;;;;X;;;;;;;
+maintain_the_second_republic_desc;The rebellious military has not succeeded in its coup attempt, and our government maintains its ability to rule in freedom. The Second Republic shall prevail against the threat of the Right, just as it prevailed over the miners' strike in 1934.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+communists_in_the_government_title;Communists in the Government;;;;;;;;;;X;;;;;;;
+communists_in_the_government_desc;Communist influence in the government has grown to such a degree that they now demand a complete change in leadership to reflect the new realities of the Republic.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+the_stalinist_doctrine_title;The Stalinist Doctrine;;;;;;;;;;X;;;;;;;
+the_stalinist_doctrine_desc;There are those among our loose alliance of anti-fascist groupings who interpret the word of Marx independently from Stalin. This is a thorn in the side of all of Socialism, and cannot be allowed to continue. So that the Worker's fight is not endangered we must eliminate these dissenting voices and unite under one leader.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+the_spanish_red_army_title;The Spanish Red Army;;;;;;;;;;X;;;;;;;
+the_spanish_red_army_desc;A new and loyal army shall be created to defend the interests of the Spanish worker against foreign threats. We will model this after that of the Soviet Union.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+anti_fascist_workers_revolution_title;The Anti-Fascist Worker's Revolution;;;;;;;;;;X;;;;;;;
+anti_fascist_workers_revolution_desc;Now is the time for the Spanish worker to rise up against the fascist enemy! We stand hand-in-hand with the bourgeoisie, but only for as long as we need to in order to ensure this threat is dealt with. The revolution begins now!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+arm_the_workers_militias_title;Arm the Worker's Militias;;;;;;;;;;X;;;;;;;
+arm_the_workers_militias_desc;We have organized militias from the workforce, and must now ensure they are adequately equipped so they may form the vanguard against the fascist enemy and the disloyal army.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+secularize_the_new_state_title;Secularize the New State;;;;;;;;;;X;;;;;;;
+secularize_the_new_state_desc;The new society we are building has no room for religion. These only serve to reinforce class structures or pacify the workers into obedience. Only by freeing our mind from these superstitions can we be truly free.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+invite_socialist_intellectuals_title;Invite Socialist Intellectuals;;;;;;;;;;X;;;;;;;
+invite_socialist_intellectuals_desc;Our society will be a haven for all intellectuals who share our dedication to the socialist cause. These individuals must be invited from far and wide, so that their genius may provide advancements for the rest of us to benefit from.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+oppose_the_royal_dictatorship_title;Oppose the Royal Dictatorship;;;;;;;;;;X;;;;;;;
+oppose_the_royal_dictatorship_desc;If we want to end the oppressive regime of Tsar Boris, we must begin by seeking the necessary support to exert significant opposition to the current government, which is entirely made up of tsarist puppets.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+appoint_communist_ministers_title;Appoint Communist Ministers;;;;;;;;;;X;;;;;;;
+appoint_communist_ministers_desc;We must pressure the Bulgarian government to appoint ministers who seek a change of course from the dictatorial regime of the Tsar. Only from within the government will we be able to bring down the tsarist system.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+the_fatherland_front_title;The Fatherland Front;;;;;;;;;;X;;;;;;;
+the_fatherland_front_desc;After gathering significant support from numerous political groups, it is time for our anti-fascist front to become a political movement in itself, uniting the members of all these different political organizations into a single party, determined to resist fascism in Bulgaria at all costs.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+overthrow_the_tsar_title;Try to Overthrow the Tsar;;;;;;;;;;X;;;;;;;
+overthrow_the_tsar_desc;Anti-tsarist sentiment is spreading in Bulgaria and we must seize this valuable opportunity to overthrow Tsar Boris and abolish the Bulgarian monarchy once and for all. There is no place in modern Bulgaria for such an obsolete form of government!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+liberation_of_the_proletariat_title;Liberation of the Proletariat;;;;;;;;;;X;;;;;;;
+liberation_of_the_proletariat_desc;It is our duty to put an end to the oppressive regimes to which the working class of neighboring countries is subjected. The Bulgarian people's army will not rest until these tyrannical governments are overthrown, even if it has to fight against the major European powers that support them.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+democratic_principles_title;Democratic Principles;;;;;;;;;;X;;;;;;;
+democratic_principles_desc;While our main objective is to end the authoritarian regime of the Tsar, we cannot allow a totalitarian communist government to be established in its place. We must stay true to democratic ideals and seek to increase the influence of like-minded ministers in government.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+form_a_popular_bloc_title;Form a Popular Bloc;;;;;;;;;;X;;;;;;;
+form_a_popular_bloc_desc;In order to form a strong united bloc against authoritarianism and oppression in Bulgaria, we must lean towards socialist policies and seek cohesion between left-wing political groups willing to fight against fascist and monarchist regimes.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+abolish_the_monarchy_title;Try to Abolish the Monarchy;;;;;;;;;;X;;;;;;;
+abolish_the_monarchy_desc;The monarchy may have been a useful tool in maintaining stability in Bulgaria during the early years of the Bulgarian Third State, but after devastating wars and tyrannical regimes, people have lost faith in this antiquated system of government. The time has come to try to abolish it.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+power_to_the_tsar_title;Power to the Tsar;;;;;;;;;;X;;;;;;;
+power_to_the_tsar_desc;The Zveno established an authoritarian military regime before being overthrown by Tsar Boris III in 1935. But the Tsar preserved this power centralization and it is time to make good use of it, if we are to unify a fractured nation.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+the_tsars_regime_title;The Tsar's Regime;;;;;;;;;;X;;;;;;;
+the_tsars_regime_desc;Our country is split into multiple factions, social movements and banned political organizations. The Tsar must impose his full authority if he is to eventually bring cohesion and stability to Bulgaria.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+promote_bulgarian_nationalism_title;Promote Bulgarian Nationalism;;;;;;;;;;X;;;;;;;
+promote_bulgarian_nationalism_desc;There may be countless threats to our nation from both abroad and within it, but if we Bulgarians stand together and work side by side, we shall prevail in the turbulent times ahead!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+guardians_of_the_balkans_title;Guardians of the Balkans;;;;;;;;;;X;;;;;;;
+guardians_of_the_balkans_desc;We must preserve Bulgarian hegemony in the Balkans against any enemy power that dares to challenge it, therefore we will redouble our military efforts and urge our puppet governments in the Balkans to act likewise to assist us in the defense of our domain.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+appoint_right_ministers_title;Appoint Right-Wing Ministers;;;;;;;;;;X;;;;;;;
+appoint_right_ministers_desc;The Tsar's regime, while helpful in exercising firm control over the country, lacks any real goals to improve Bulgaria's situation on the international scene. We must take advantage of the authoritarian nature of the current system to appoint new ministers who are ready to make the political and social changes that Bulgaria really needs.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+economic_protectionism_title;Economic Protectionism;;;;;;;;;;X;;;;;;;
+economic_protectionism_desc;We must implement new reforms to boost the national economy and industry, while also protecting basic sectors in Bulgaria such as agriculture and handicrafts.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+depose_the_tsar_title;Depose the Tsar;;;;;;;;;;X;;;;;;;
+depose_the_tsar_desc;The Bulgarian monarchy has become a liability that can only hinder us in achieving our goals. The Tsar's usefulness has come to an end and it's time to get him out of the way.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+the_fate_of_the_balkans_title;The Fate of the Balkans;;;;;;;;;;X;;;;;;;
+the_fate_of_the_balkans_desc;Bulgaria has been subjected for too long to the will of her neighboring countries and the great European powers that support them... But times have changed, our country has grown stronger like no other Balkan nation, and Bulgaria is powerful enough at last to assert its supremacy and subjugate the pathetic states that surround her.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+rebuild_the_bulgarian_army_title;Rebuild the Bulgarian Army;;;;;;;;;;X;;;;;;;
+rebuild_the_bulgarian_army_desc;We are surrounded by potential enemies, as history has taught us harshly, and it is crucial that we build a powerful army and develop modern tactics if we are to prevail in any future conflict.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+a_black_sea_fleet_title;A Black Sea Fleet;;;;;;;;;;X;;;;;;;
+a_black_sea_fleet_desc;If we want to have some sort of naval presence, we need to assemble a fleet suitable for the Black Sea, focusing on the construction of destroyers, for they are the backbone of any modern fleet.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+bulgaria_on_the_three_seas_title;Bulgaria on the Three Seas;;;;;;;;;;X;;;;;;;
+bulgaria_on_the_three_seas_desc;As it happened in ancient times during the First and Second Bulgarian Empires, the coasts of Bulgaria are once again bathed by the Aegean, the Adriatic and the Black Sea. The next step is to develop the necessary infrastructure to build a powerful navy capable of securing Bulgarian dominance in the three seas.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+venerate_the_ancient_greeks_title;Venerate the Ancient Greeks;;;;;;;;;;X;;;;;;;
+venerate_the_ancient_greeks_desc;Are we not the descendants of the venerable Greeks of old? Do we not share blood with those masters of polemics, philosophy, and war? We shall instill a strong sense of pride back into our people, so that we may take our place as the guiding star of Europe once again.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+academy_of_athens_title;Academy of Athens;;;;;;;;;;X;;;;;;;
+academy_of_athens_desc;The Academy of Athens was established in 1929 as an institute of higher learning, but it is still young and requires help to grow. With our intervention, we shall make it a lynchpin for all aspiring academics in Europe and beyond!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+reviving_the_doubleheaded_eagle_title;Reviving the Double-Headed Eagle;;;;;;;;;;X;;;;;;;
+reviving_the_doubleheaded_eagle_desc;The Venizelists were cowards who refused to let Greece restore its true lost glory � the glory of Byzantium! Why stop with Turkey�s coasts when we can reclaim all the lost territories of the Empire? A new age of glory for Greece has begun!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+hellenic_armed_forces_title;Hellenic Armed Forces;;;;;;;;;;X;;;;;;;
+hellenic_armed_forces_desc;Our armed forces are decent enough for our current national situation, but we remain the weakest of the Balkan Pact members militarily and have been criticized often for the lack of modernization across our armed forces. It is time we got serious about our military situation, especially as our internal situation deteriorates...;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+metaxism_title;Metaxism;;;;;;;;;;X;;;;;;;
+metaxism_desc;The King is the undisputed head of state, yet the Greek people remain uneasy with this arrangement. It might not be ideal, but there is a very talented and very devoted former officer waiting in the wings to form a government...;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+the_hellenic_spirit_title;The Hellenic Spirit;;;;;;;;;;X;;;;;;;
+the_hellenic_spirit_desc;Our armed forces are decent enough for our current national situation, but we remain the weakest of the Balkan Pact members militarily and have been criticized often for the lack of modernization across our armed forces. It is time we got serious about our military situation, especially as our internal situation deteriorates...;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+hellenoturkism_title;Hellenoturkism;;;;;;;;;;X;;;;;;;
+hellenoturkism_desc;There is an almost universal desire amongst the Greek leftist Parties for a deepening of our relations with Turkey. We have fought and bled each other for so many centuries that nobody thought to consider the wonders that we could achieve together! We must both bind ourselves to the social powers for the sake of security! Let us hope the Turks see it the same way as us...;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+request_communist_support_title;Request Communist Support;;;;;;;;;;X;;;;;;;
+request_communist_support_desc;George II is no Greek and he has absolutely no right to interfere in Greece�s affairs! Our country has bled too many times over his fabricated right to rule, and now we must finally bring this criminal to justice! But we cannot do it alone, and there is only one group that hates the king as much as we do...;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+the_greek_industrial_revolution_title;The Greek Industrial Revolution;;;;;;;;;;X;;;;;;;
+the_greek_industrial_revolution_desc;Greece should have been industrialized decades ago, but corrupt politicians and interceding foreign powers have left us with an economic system from a bygone age. We do not have the luxury of time to change our way of life overtime, we must start now and work quickly.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+agricultural_communes_title;Agricultural Communes;;;;;;;;;;X;;;;;;;
+agricultural_communes_desc;The world has industrialized around us and it is high-time we caught up. But many of our people know nothing outside a life of agricultural work, and we cannot do away with our roots so easily. We shall organize the agrarian sector into efficient communes, freeing up talent for other fields such as manufacturing or military labor.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+prepare_for_the_great_antifascist_war_title;Prepare for the Great Anti-Fascist War;;;;;;;;;;X;;;;;;;
+prepare_for_the_great_antifascist_war_desc;Fascism is the greatest threat to the creed of Marxism � it represents an ideological challenge that can only be crushed on the battlefield. The Soviet Union does nothing to stem the spread of fascism, and so it falls to us.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+ally_tito_title;Ally Tito;;;;;;;;;;X;;;;;;;
+ally_tito_desc;There is no revolutionary more devoted to our creed of anti-Stalinist Marxism than Josip Broz Tito of Yugoslavia. We might not like it, but we need him and his countrymen united behind us under a banner of brotherly solidarity against the bloodthirsty fascists and the treacherous Bolsheviks.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+dominate_the_bulgarians_title;Dominate the Bulgarians;;;;;;;;;;X;;;;;;;
+dominate_the_bulgarians_desc;The Bulgarians have threatened the safety of Greece time and time again. The �Prussia of the Balkans� they were called � how quaint. We won�t let them jeopardize the safety of Greece, not again.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+peace_at_home_title;Peace at Home;;;;;;;;;;X;;;;;;;
+peace_at_home_desc;Our potential enemies will pounce upon us the moment they sense weakness inside of us. It is the paramount responsibility of all Turkish administrations to secure the well-being and internal stability of the state. When we have Peace at Home, we can aspire for Peace in the World.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+learning_from_the_great_war_title;Learning from the Great War;;;;;;;;;;X;;;;;;;
+learning_from_the_great_war_desc;Even though our armies emerged from the War of Liberation victorious against the Entente and the Ottomans, our nation paid the price for freedom in blood. We must never again allow a disaster of such a devastating scale to strike our country again. We must learn from our past mistakes, and study our victories.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+continue_the_policy_of_etatism_title;Continue the Policy of Etatism;;;;;;;;;;X;;;;;;;
+continue_the_policy_of_etatism_desc;Ismet Inonu and a group of fellow left-wing ministers are in favor of pivoting our economic policy away from laissez-faire liberalism and towards a uniquely Turkish state-managed economy. Etatism, like Kemalism, represents the perfect fusion of left-wing and right-wing ideologies into something even greater which serves the Turkish people best.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+kemalism_and_the_modern_movement_title;Kemalism and the Modern Movement;;;;;;;;;;X;;;;;;;
+kemalism_and_the_modern_movement_desc;When Recep Peker returned from Italy with a report on how fascism could be made compatible with Kemalism, he was ejected from his office. Fascism is the creed of the twentieth century, and we were fools to look past the ideology best suited for Turkey when it was staring at us from right across the Adriatic!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+fatherland_first_title;Fatherland First;;;;;;;;;;X;;;;;;;
+fatherland_first_desc;There are a lot of elements of Turkish society that would undermine the government and destabilize our society for their own selfish reasons. That stops with us: from now on, every citizen of Turkey will put their Fatherland First!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+patriotism_over_internationalism_title;Patriotism Over Internationalism;;;;;;;;;;X;;;;;;;
+patriotism_over_internationalism_desc;We reject the internationalism of Trotskyism and radical Marxism in favor of a truly national form of socialism. The plight of the international worker is secondary to the struggles of the Turkish laborer, and that is what sets Kemalist-socialism apart from the more radical variants of communism.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+pivot_to_the_past_title;Pivot to the Past;;;;;;;;;;X;;;;;;;
+pivot_to_the_past_desc;The War of Independence may have been a necessity, but the Republic was a mistake. Ataturk is no longer here to safeguard his precious secular republic, and the people clamor for the return of the Ottoman Sultanate. We shall oblige them, after putting down the Kemalists once and for all.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+purge_the_kemalists_title;Purge the Kemalists;;;;;;;;;;X;;;;;;;
+purge_the_kemalists_desc;By ridding our country of the Kemalist scourge, we will have sown the seeds for the return to our old ways of living and of governing. The Sultan's return is inevitable, as is the destruction of the ephemeral republicans.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+return_of_the_sultan_title;Return of the Sultan;;;;;;;;;;X;;;;;;;
+return_of_the_sultan_desc;It is at long last time to accomplish that which we have dreamed of for so long: we must bring the Sultan home from exile immediately. Our loyalists already have him in hand, and now all that is left is to bring him home and give him a grand coronation.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+misak_i_milli_title;Misak-i Milli;;;;;;;;;;X;;;;;;;
+misak_i_milli_desc;Misak-i Milli - the National Oath. After the collapse of the Ottoman Empire and the conclusion of the War of Independence, we voluntarily surrendered a great deal of territory that we held and dropped our claims on the territory. The world is different now, and the people in these territories clamor for our return. We shall oblige them.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+rebuke_the_treaty_of_lausanne_title;Rebuke the Treaty of Lausanne;;;;;;;;;;X;;;;;;;
+rebuke_the_treaty_of_lausanne_desc;We have already violated so many of the stipulations of the treaty that was imposed on us after the end of the Great War. It is time to finally throw off the yoke of our enemies, just as our allies have already done before us. It is unfortunate, but we cannot trust that our western borders will be secure until the Greek is resolved.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+avenge_the_treaty_of_sevres_title;Avenge the Treaty of Sevres;;;;;;;;;;X;;;;;;;
+avenge_the_treaty_of_sevres_desc;France thought they could destroy us when we were at our weakest. They sought to exploit us, and disarm us, and divide us. We shall do unto them exactly as they had planned to do unto us.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+recover_the_dogu_rumeli_title;Recover the Dogu Rumeli;;;;;;;;;;X;;;;;;;
+recover_the_dogu_rumeli_desc;The contemptible Bulgarian have been a thorn in our side for too long. They can deny it all they wish, but the Turkic people trapped and oppressed in their vicious rump state cry out for liberation. We do not intend to keep them waiting any longer.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+recapture_of_aleppo_title;Recapture of Aleppo;;;;;;;;;;X;;;;;;;
+recapture_of_aleppo_desc;There are many Turks living in Aleppo and the only duty that we have to do is release and attachment of our afflicted brothers.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+secure_the_iraqi_oil_title;Secure the Iraqi Oil;;;;;;;;;;X;;;;;;;
+secure_the_iraqi_oil_desc;Why trust others to do a job you know you can do perfectly fine on your own? Our boots will be touching ground in Baghdad before the end of the month: guaranteed.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+reinvigorate_turkish_nationalism_title;Reinvigorate Turkish Nationalism;;;;;;;;;;X;;;;;;;
+reinvigorate_turkish_nationalism_desc;The only way to unify the country is mimic the rule of Mussolini. We need a strong right-wing leader that is not opposed to left-wing economic reforms and who can speak to the heart of the people. There is only one man for the job: the esteemed Marshal Fevzi Cakmak.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+loosen_the_laws_on_secularism_title;Loosen the Laws on Secularism;;;;;;;;;;X;;;;;;;
+loosen_the_laws_on_secularism_desc;Religion has been the single greatest dividing factor for our nation: we have committed to a path of secularism, but why? To mimic the weak nations of the west? It is not the business of the state to decide when, where, and how a man prays to his god.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+modernizing_the_army_title;Modernizing the Army;;;;;;;;;;X;;;;;;;
+modernizing_the_army_desc;We have fallen behind the curve when it comes to technological innovations in warfare. To avoid a repeat of the bloodshed of our past, we must quickly modernize our tactics and our equipment.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+technological_impetus_title;Technological Impetus;;;;;;;;;;X;;;;;;;
+technological_impetus_desc;Our country has the opportunity to increase its technological achievements after the establishment of human rights.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+claim_baltic_states_title;Claim Baltic States;;;;;;;;;;X;;;;;;;
+claim_baltic_states_desc;The occupation of the Baltic states involved the military occupation of the three Baltic states, Estonia, Latvia and Lithuania, by the Soviet Union under the auspices of the 1939 Molotov�Ribbentrop Pact in June 1940.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+reenthronement_of_emperor_title;Re-Enthronement of Emperor;;;;;;;;;;X;;;;;;;
+reenthronement_of_emperor_desc;Japan respects its emperor and agrees to his re-enthronement.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+react_to_macedonia_title;React in the name of the Republic of Macedonia;;;;;;;;;;X;;;;;;;
+react_to_macedonia_desc;Strong Greek opposition delayed the newly independent republic's accession to the United Nations and its recognition by the European Community (EEC). Although the Arbitration Commission of the Peace Conference on the former Yugoslavia declared that the then called Republic of Macedonia met the conditions set by the EC for international recognition, Greece opposed the international community recognizing the Republic due to a number of objections concerning the country's name, flag and constitution. In an effort to block the European Community from recognizing the Republic, the Greek government persuaded the EEC to adopt a common declaration establishing conditions for recognition which included a ban on "territorial claims towards a neighboring Community state, hostile propaganda and the use of a denomination that implies territorial claims".;;;;;;;;;;X;;;;;;;
+begin_territory_talk_title;Initiate a Conference to have $COUNTRY_ADJ$ Territories Returned;;;;;;;;x;;;;;;;;;;;;;
+begin_territory_talk_desc;As the relations between one of the nations currently in control of our claimed territories has thawed to massive extent, we now have the opportunity to capitalise on this new found goodwill to seek the return of those territories. However even though our relations are good, we cannot entirely expect that it will go our way and more drastic actions may still be necessary to restore our rightful borders when the diplomatic path has been blocked.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+international_court_of_justice_title;International Court of Justice and Arbitration;;;;;;;;x;;;;;;;;;;;;;
+international_court_of_justice_desc;The International Court of Justice sometimes known as the World Court, is one of the six principal organs of the United Nations (UN). It settles disputes between states in accordance with international law and gives advisory opinions on international legal issues. The ICJ is the only international court that adjudicates general disputes between countries, with its rulings and opinions serving as primary sources of international law.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+leave_icj_title;Leave the International Court of Justice and Arbitration;International Court of Justice and Arbitration;;;;;;;;x;;;;;;;;;;;;;
+leave_icj_desc;The International Court of Justice sometimes known as the World Court, is one of the six principal organs of the United Nations (UN). It settles disputes between states in accordance with international law and gives advisory opinions on international legal issues. The ICJ is the only international court that adjudicates general disputes between countries, with its rulings and opinions serving as primary sources of international law.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+icj_start_title;Demand the return of our lands via the International Court of Justice;;;;;;;;x;;;;;;;;;;;;;
+icj_start_desc;The International Court of Justice sometimes known as the World Court, is one of the six principal organs of the United Nations (UN). It settles disputes between states in accordance with international law and gives advisory opinions on international legal issues. The ICJ is the only international court that adjudicates general disputes between countries, with its rulings and opinions serving as primary sources of international law.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+open_eu_geopolitical_negotiations_title;Ask an EU Member to have $COUNTRY_ADJ$ Territories Returned;;;;;;;;x;;;;;;;;;;;;;
+open_eu_geopolitical_negotiations_desc;Under European values for peace and prosperity, we are asking for territories in which we have the legal right to own them.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+construction_of_brasilia_title;Begin the construction of Bras�lia;;;;;;;;x;;;;;;;;;;;;;
+construction_of_brasilia_desc;Juscelino Kubitschek, president of Brazil from 1956 to 1961, ordered Brasilia's construction, fulfilling the promise of the Constitution and his own political campaign promise. Building Brasilia was part of Juscelino's "fifty years of prosperity in five" plan. Already in 1892, the astronomer Louis Cruls, in the service of the Brazilian government, had investigated the site for the future capital. Lucio Costa won a contest and was the main urban planner in 1957, with 5550 people competing. Oscar Niemeyer was the chief architect of most public buildings, Joaquim Cardozo was the structural engineer, and Roberto Burle Marx was the landscape designer. Brasilia was built in 41 months, from 1956 to April 21, 1960, when it was officially inaugurated.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+claim_poland_nazi_title;Apply claim of Poland via Molotov�Ribbentrop Pact;;;;;;;;x;;;;;;;;;;;;;
+claim_poland_nazi_desc;The Poland campaign, also known as September campaign of 1939 was an attack on the Second Polish Republic by Nazi Germany and the Soviet Union which marked the beginning of World War II. The German invasion began on 1 September 1939, one week after the signing of the Molotov�Ribbentrop Pact between Germany and the Soviet Union, and one day after the Supreme Soviet of the Soviet Union had approved the pact. The Soviets invaded Poland on 17 September. The campaign ended on 6 October with Germany and the Soviet Union dividing and annexing the whole of Poland under the terms of the German�Soviet Frontier Treaty.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+argentine_submarine_force_command_title;Argentine Submarine Force Command;;;;;;;;x;;;;;;;;;;;;;
+argentine_submarine_force_command_desc;The Argentine Submarine Force Command is the submarine service branch of the Argentine Navy. Argentine submarines have traditionally been named after the provinces of the Republic whose name begins with the letter 'S', they are home based at Mar del Plata naval base.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+arg_doctrine_of_army_title;Doctrine of army;;;;;;;;x;;;;;;;;;;;;;
+arg_doctrine_of_army_desc;After the war, the military's role began to shift from the previous appearance as protector of the constitution and of the people against corruption. Military leaders during the postwar period began increasingly imposing their own rules and standards on the political system so that, in the end, the armed forces came to dominate the political system.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+reform_chilean_army_title;Reform Chilean army;;;;;;;;;;X;;;;;;;
+reform_chilean_army_desc;We have fallen behind the curve when it comes to technological innovations in warfare. To avoid a repeat the mistakes of our past, we must quickly modernize our tactics and our equipment.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+milicia_republicana_title;Milicia Republicana;;;;;;;;;;X;;;;;;;
+milicia_republicana_desc;The Milicia Republicana was created after the fall of the Socialist Republic of Chile in order to prevent another Coup d'Etat. On May 7, 20,000 militiamen marched past President Arturo Alessandri in the streets of Santiago.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+popular_unity_title;The Popular Unity;;;;;;;;;;X;;;;;;;
+popular_unity_desc;Popular Unity was a left-wing political alliance in Chile that stood behind the successful candidacy of Salvador Allende for the 1970 Chilean presidential election.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+defend_peruvian_territory_title;Defend Peruvian territory;;;;;;;;;;X;;;;;;;
+defend_peruvian_territory_desc;Our territorial integrity is non-negotiable. We declare that the Peruvian Armed Forces can ensure the maximum security and prosperity in our border regions.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+streamlining_of_general_staff_title;The streamlining of the General Staff;;;;;;;;;;X;;;;;;;
+streamlining_of_general_staff_desc;The Peruvian Army underwent a series of reforms under the guidance of the French Military Mission which operated in the periods 1919�1924 and 1932�1939. Changes included the streamlining of the General Staff, Improvements such as these were fundamental for the good performance of the Army in the border skirmishes with Ecuador.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+french_military_influence_title;French military influence;;;;;;;;;;X;;;;;;;
+french_military_influence_desc;Even though the Peruvian Army was not involved in World War II, this conflict had a significant effect in its development, mainly through the replacement of French military influence.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+brazilian_armed_forces_title;Brazilian Armed Forces;;;;;;;;;;X;;;;;;;
+brazilian_armed_forces_desc;Brazil's armed forces are the second largest in the Americas, after the United States, and the largest in Latin America by the level of military equipment.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+brz_estado_novo_title;Estado Novo;;;;;;;;;;X;;;;;;;
+brz_estado_novo_desc;In his address of 10 November 1937, Vargas, invoking the supposed Communist threat, decreed a state of emergency and dissolved the Legislature. He also announced the adoption by Presidential fiat of a new, severely authoritarian Constitution that effectively placed all governing power in his hands. The 1934 Constitution was thus abolished, and Vargas proclaimed the establishment of a "New State" (Estado Novo). The short interval was further evidence that the self-coup had been planned well in advance.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+colombian_military_forces_title;Colombian Military Forces;;;;;;;;;;X;;;;;;;
+colombian_military_forces_desc;The Military Forces of Colombia are the unified armed forces of the Republic of Colombia. They consist of the Colombian Army, the Colombian Navy and the Colombian Air Force. The National Police of Colombia, although technically not part of the military, is controlled and administered by the Ministry of National Defence, and national conscription also includes service in the National Police, thus making it a de facto gendarmerie and a branch of the military. The President of Colombia is the military's commander in chief, and helps formulate defense policy through the Ministry of National Defence, which is in charge of day-to-day operations.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+heroic_military_academy_title;Heroic Military College;;;;;;;;;;X;;;;;;;
+heroic_military_academy_desc;The Colegio Militar was founded in 1823 and acquired the honorific of Heroico after five of its cadets fought to the death against American Marines during the 1847 Mexican-American war. A sixth cadet wrapped himself in the Mexican flag and hurled himself from the walls to avoid capture.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+mex_modernizing_the_army_title;Modernizing the Army;;;;;;;;;;X;;;;;;;
+mex_modernizing_the_army_desc;Mexico had a fantastic small arms industry before the Revolution. The hated dictator Diaz, for all his faults, was keenly interested in weapons development. The experiments into automatic rifles during the Diaz era need investigation.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+the_aztec_eagle_title;The Aztec Eagle;;;;;;;;;;X;;;;;;;
+the_aztec_eagle_desc;We are one of Latin America's most influential nations. We should demonstrate our commitment to the security of the world by aiding America in her struggles against foreign warmongers who threaten the general peace with their expansionism.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+hispanic_culture_title;Hispanic Culture;;;;;;;;;;X;;;;;;;
+hispanic_culture_desc;The nations of Latin America have a strong culture, forged from conquest and survival, rebellion and firm rule. Our shared culture is a source of pride and a guiding light for our future progress.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+deportation_of_germans_title;Deport the Germans to Sibiria;;;;;;;;;;X;;;;;;;
+deportation_of_germans_desc;Deport the Germans to Sibiria and resettle East Prussia with Russians. Thousands of German prisoners were transferred to Soviet authorities from POW camps in the West, e.g. it is known that 6,000 German officers were sent from the West to the Sachsenhausen concentration camp which at the time was one of the NKVD special camp and from which it is known that there were transfers further east to Siberia.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+expulsion_of_germans_title;Expel the Germans;;;;;;;;;;X;;;;;;;
+expulsion_of_germans_desc;The flight and expulsion of Germans from Poland was the largest of a series of flights and expulsions of Germans in Europe during and after World War II. The German population fled or was expelled from all regions which are currently within the territorial boundaries of Poland, including the former eastern territories of Germany and parts of pre-war Poland.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+expulsion_of_sudeten_germans_title;Expel the Germans;;;;;;;;;;X;;;;;;;
+expulsion_of_sudeten_germans_desc;In the months following the end of the war "wild" expulsions happened from May until August 1945. Czechoslovak President Edvard Benes on October 28, 1945 called for the "final solution of the German question" which would have to be "solved" by deportation of the ethnic Germans from Czechoslovakia. The expulsions were executed by order of local authorities, mostly by groups of armed volunteers. Several thousand died violently during the expulsion and more died from hunger and illness as a consequence.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+construct_nuclear_power_plant_title;Construct Nuclear Power Plants in $COUNTRY$;;;;;;;;;;X;;;;;;;
+construct_nuclear_power_plant_desc;Nuclear power is the use of nuclear reactions that release nuclear energy to generate heat, which most frequently is then used in steam turbines to produce electricity in a nuclear power plant. The term includes nuclear fission, nuclear decay and nuclear fusion. Presently, the nuclear fission of elements in the actinide series of the periodic table produce the vast majority of nuclear energy in the direct service of humankind, with nuclear decay processes, primarily in the form of geothermal energy, and radioisotope thermoelectric generators, in niche uses making up the rest.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+ban_nuclear_power_plant_title;Ban Nuclear Power Plants in $COUNTRY$;;;;;;;;;;X;;;;;;;
+ban_nuclear_power_plant_desc;A major environmental concern related to nuclear power is the creation of radioactive wastes such as uranium mill tailings, spent (used) reactor fuel, and other radioactive wastes. These materials can remain radioactive and dangerous to human health for thousands of years.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+wind_power_ge_title;Implement Wind Power Farms in $COUNTRY$;;;;;;;;;;X;;;;;;;
+wind_power_ge_desc;Wind power is the use of air flow through wind turbines to mechanically power generators for electric power. Wind power, as an alternative to burning fossil fuels, is plentiful, renewable, widely distributed, clean, produces no greenhouse gas emissions during operation, consumes no water, and uses little land. The net effects on the environment are far less problematic than those of nonrenewable power sources. Wind farms consist of many individual wind turbines which are connected to the electric power transmission network. Onshore wind is an inexpensive source of electric power, competitive with or in many places cheaper than coal or gas plants.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+latin_land_reform_title;Enact Land Reform in $COUNTRY$;;;;;;;;;;X;;;;;;;
+latin_land_reform_desc;Land reform involves the changing of laws, regulations or customs regarding land ownership. Land reform may consist of a government-initiated or government-backed property redistribution, generally of agricultural land. The nation's administrative capabilities are currently being held back by an antiquated system of land ownership. We can reform this old and inefficient system into a new one. This decision will allow us to speed up the conversion of farmers and labourers into bureaucrats across our entire country by 5%. Nations with colonial provinces cannot take this decision.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+remove_german_cores_title;Remove German cores;;;;;;;;;;X;;;;;;;
+remove_german_cores_desc;Germany has lost the world war and their plans to annex our country are no longer valid.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+make_northern_cyprus_vassal_title;Make Northern Cyprus our puppet;;;;;;;;;;X;;;;;;;
+make_northern_cyprus_vassal_desc;Northern Cyprus is a country created by our efforts. So it will be included as a puppet country of Turkey.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+remove_turkcypriots_title;Expel Turkish Cypriots in Northern Cyprus;;;;;;;;;;X;;;;;;;
+remove_turkcypriots_desc;After the result of the Turkish invasion in Cyprus our government will remove Turkish Cypriots in the occupied Cyprus.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+turks_settlers_in_cyprus_title;Expel Greek Cypriots and replace them with Turks from mainland Turkey;;;;;;;;;;X;;;;;;;
+turks_settlers_in_cyprus_desc;Turkish settlers in Northern Cyprus are a group of mainland Turkish people who have settled in Northern Cyprus since the Turkish invasion in 1974.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+remove_turks_from_macedonia_and_crete_title;Remove Turks from Macedonia and Crete;;;;;;;;;;X;;;;;;;
+remove_turks_from_macedonia_and_crete_desc;With the intervention of the League of Nations, we might be able to broker a deal to settle our borders, our disputes and our populations with the Turks. The Turkish government representatives say that the "amelioration of the lot of the minorities in Turkey" depended "above all on the exclusion of every kind of foreign intervention and of the possibility of provocation coming from outside". This could be achieved most effectively with an exchange, and "the best guarantees for the security and development of the minorities remaining" after the exchange "would be those supplied both by the laws of the country and by the liberal policy of Turkey with regard to all communities whose members have not deviated from their duty as Turkish citizens". An exchange would also be useful as a response to violence in the Balkans: "there were", in any event, "over a million Turks without food or shelter in countries in which neither Europe nor America took nor was willing to take any interest". The population exchange is seen as the best form of minority protection as well as "the most radical and humane remedy" of all.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+united_korea_title;United Korea;;;;;;;;;;X;;;;;;;
+united_korea_desc;It is time for the great union of our nation.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+all_comecon_title;Request Economic Aid from Comecon Members;;;;;;;;;;X;;;;;;;
+all_comecon_desc;The Council for Mutual Economic Assistance was an economic organisation from 1949 to 1991 under the leadership of the Soviet Union that comprised the countries of the Eastern Bloc along with a number of communist states elsewhere in the world. The descriptive term was often applied to all multilateral activities involving members of the organisation, rather than being restricted to the direct functions of Comecon and its organs. This usage was sometimes extended as well to bilateral relations among members because in the system of socialist international economic relations, multilateral accords � typically of a general nature � tended to be implemented through a set of more detailed, bilateral agreements.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+enforce_czech_german_occupation_title;German occupation of Czechoslovakia;;;;;;;;;;X;;;;;;;
+enforce_czech_german_occupation_desc;The German occupation of Czechoslovakia began with the German annexation of the Sudetenland in 1938, continued with the March 1939 invasion of the Czech lands and creation of the Protectorate of Bohemia and Moravia, and by the end of 1944 extended to all parts of the former Czechoslovakia.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+remove_italian_core_from_corfu_title;Remove Italian core from Corfu;;;;;;;;;;X;;;;;;;
+remove_italian_core_from_corfu_desc;Italy lost in the last war and they have sign their dismantlement of their country in the peace treaty. We have the opportunity to remove their claims from Corfu.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+withdrawal_of_our_claims_in_france_title;Withdrawal of our claims in French territory;;;;;;;;;;X;;;;;;;
+withdrawal_of_our_claims_in_france_desc;Nationalists no longer exist in government. Their political tactics do not represent the Spanish people and it is time for changes that will normalize relations with neighboring countries.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+establish_vichy_france_title;Establishment of Vichy France;;;;;;;;;;X;;;;;;;
+establish_vichy_france_desc;Vichy France headed by Marshal Philippe Petain during World War II. The regime was authoritarian, xenophobic, antisemitic, corporatist and traditionalist in nature. Officially independent, it adopted a policy of collaboration with Nazi Germany, which occupied its northern and western portions before occupying the remainder of Metropolitan France in November 1942. Though Paris was ostensibly its capital, the Vichy government established itself in the resort town of Vichy in the unoccupied "Free Zone", where it remained responsible for the civil administration of France as well as its colonies.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+annex_northern_france_title;Annexation of Northern France;;;;;;;;;;X;;;;;;;
+annex_northern_france_desc;Vichy France will annex Northern french provinces after the fall of the German Reich.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+european_geopolitical_intervention_title;Request the European Council to intervene in the current war with an EU member state;;;;;;;;;;X;;;;;;;
+european_geopolitical_intervention_desc;The European Council can demand that EU countries at war with us end hostilities within the EU members.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+reclaim_viipuri_title;Reclaim Viipuri;;;;;;;;;;X;;;;;;;
+reclaim_viipuri_desc;The Treaty of Tartu was an injustice, something we were pressured to do to give away lands where Russians live. To protect ethnic Russians and to correct this grave injustice, we need to reclaim our lands back and we need to void the Treaty of Tartu. Nothing will stop $COUNTRY$ of getting their historical lands back.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+renovate_istanbul_title;Renovate the old capital;;;;;;;;;;X;;;;;;;
+renovate_istanbul_desc;Istanbul is an old city but the cramped, old-style streets and buildings certainly doesn't do it any favors. In order to implement a modern transportation network and to eliminate potential sanitary problems, we can invest in a renovation of Istanbul to make it a city worthy of being the largest city of $COUNTRY$.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+renovate_izmir_title;Renovate Izmir;;;;;;;;;;X;;;;;;;
+renovate_izmir_desc;Izmir is one of the most important cities but the cramped, old-style streets and buildings certainly doesn't do it any favors. In order to implement a modern transportation network and to eliminate potential sanitary problems, we can invest in a renovation of Izmir to make it a city worthy of being the one of the largest cities of $COUNTRY$.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+renovate_bursa_title;Renovate Bursa;;;;;;;;;;X;;;;;;;
+renovate_bursa_desc;Bursa is an old city but the cramped, old-style streets and buildings certainly doesn't do it any favors. In order to implement a modern transportation network and to eliminate potential sanitary problems, we can invest in a renovation of Bursa to make it a city worthy of being the one of the largest cities of $COUNTRY$.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+spread_democratic_conservative_ideology_in_sphere_title;Spread Conservatism in our Sphere of Influence;;;;;;;;;;X;;;;;;;
+spread_democratic_conservative_ideology_in_sphere_desc;We must spread our ideology in our sphere of influence to ensure the support and preservation of our ideological values.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+spread_democratic_liberal_ideology_in_sphere_title;Spread Liberalism in our Sphere of Influence;;;;;;;;;;X;;;;;;;
+spread_democratic_liberal_ideology_in_sphere_desc;We must spread our ideology in our sphere of influence to ensure the support and preservation of our ideological values.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+spread_democratic_socialist_ideology_in_sphere_title;Spread Socialism in our Sphere of Influence;;;;;;;;;;X;;;;;;;
+spread_democratic_socialist_ideology_in_sphere_desc;We must spread our ideology in our sphere of influence to ensure the support and preservation of our ideological values.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+spread_fascist_ideology_in_sphere_title;Spread Fascism in our Sphere of Influence;;;;;;;;;;X;;;;;;;
+spread_fascist_ideology_in_sphere_desc;We must spread our ideology in our sphere of influence to ensure the support and preservation of our ideological values.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+spread_nationalist_ideology_in_sphere_title;Spread Nationalism in our Sphere of Influence;;;;;;;;;;X;;;;;;;
+spread_nationalist_ideology_in_sphere_desc;We must spread our ideology in our sphere of influence to ensure the support and preservation of our ideological values.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+spread_communist_ideology_in_sphere_title;Spread Communism in our Sphere of Influence;;;;;;;;;;X;;;;;;;
+spread_communist_ideology_in_sphere_desc;We must spread our ideology in our sphere of influence to ensure the support and preservation of our ideological values.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+benelux_invasion_title;The Germans March Into West;;;;;;;;;;X;;;;;;;
+benelux_invasion_desc;Once ours armies had marched into Poland, it's time to advance into west! trepassing the Maginot Line, we'll do what the Kaiser couldn't do.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+ocuppied_capital_title;The Wehrmarcht had occupied $CAPITAL$;;;;;;;;;;X;;;;;;;
+ocuppied_capital_desc;We have been defeated, $CAPITAL$ is in nazis hands, our people want to stop the war, and the only way to it is...our subjulgation.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+ocuppied_bruxels_title;The Wehrmarcht had occupied $CAPITAL$;;;;;;;;;;X;;;;;;;
+ocuppied_bruxels_desc;We have been defeated, $CAPITAL$ is in nazis hands, our people want to stop the war, and the only way to it is...our subjulgation.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+matsuoka_henry_pact_title;Ask For a Pact With Vichy France ;;;;;;;;;;X;;;;;;;
+matsuoka_henry_pact_desc;Once the Germans had stablished a government alligned with us in France, we think it's a good time to ask for some control of Indochina, that can come very handly to invade China by south.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+claim_karelia_title;Claim Karelia;;;;;;;;;;X;;;;;;;
+claim_karelia_desc;The finnish territory of Karelia is full of russian people, and since Finland had broke from the Russian Empire, they had gain those lands that are rightfully ours! Our diplomats will aproach the finnish government to reach an agreement.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+operation_sea_lion_title;Initiate Operation Sea Lion;;;;;;;;;;X;;;;;;;
+operation_sea_lion_desc;The time has come to launch Operation Sea Lion. The Luftwaffe will commence an intense bombing campaign to pave the way for an invasion of Britain.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+target_channel_title;Target the Channel;;;;;;;;;;X;;;;;;;
+target_channel_desc;The Luftwaffe targets the English Channel to disrupt British shipping and weaken naval operations.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+target_bases_title;Target the British Infrastructure;;;;;;;;;;X;;;;;;;
+target_bases_desc;The Luftwaffe targets RAF airfields, radar stations, and factories to cripple Britain's air defense capabilities..;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+target_cities_title;Target Major Cities;;;;;;;;;;X;;;;;;;
+target_cities_desc;The Luftwaffe targets major British cities to break morale and cause widespread destruction.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+italo_albania_war_title;Launch a invasion in Albania;;;;;;;;;;X;;;;;;;
+italo_albania_war_desc;Our main intention as the great sucessors of the Roman Empire is to secure the Mediterran Sea, and we can start with our neighbors of the Adriatic, the easieast target is Albania.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+greco_italian_war_title;Launch a invasion in Greece;;;;;;;;;;X;;;;;;;
+greco_italian_war_desc;Our allies, the Germans, are having huge sucess in its campaigns over the Allies, so we think it's time to launch an attack over one strong allied member in our way: The Greeks.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+bul_tripartite_pact_title;Tripartite Pact;;;;;;;;;;;;x
+bul_tripartite_pact_desc;The Tripartite Pact, also known as the Berlin Pact, was an agreement between Germany, Italy and Japan signed in Berlin on 27 September 1940 by, respectively, Joachim von Ribbentrop, Galeazzo Ciano and Saburo Kurusu. The Tripartite Pact was directed primarily at the United States. Its practical effects were limited, since the Italo-German and Japanese operational theatres were on opposite sides of the world and the high contracting powers had disparate strategic interests. Some technical cooperation was carried out, and the Japanese declaration of war on the United States propelled, although it did not require, a similar declaration of war from all the other signatories of the Tripartite Pact. ;;;;;;;;;;;;x
+occupy_indochina_title;Occupy Indochina;;;;;;;;;;;;x
+occupy_indochina_desc;Once the Germans had occupied France, we are thinking about secure more lands in Asia, most specifically, in the South of China, the French Indochina.;;;;;;;;;;;;x
+malaya_invasion_title;Invasion of Malaya;;;;;;;;;;;;x
+malaya_invasion_desc;The conquest of Malaya is not merely a strategic maneuver but a vital necessity for the Empire of Japan. Our nation, besieged by the encirclement of Western powers and deprived of critical resources through unjust embargoes, must act decisively to secure its future.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+indonesia_invasion_title;Invasion of Indonesia;;;;;;;;;;;;x
+indonesia_invasion_desc;The conquest of Indonesia is not merely a strategic maneuver but a vital necessity for the Empire of Japan. Our nation, besieged by the encirclement of Western powers and deprived of critical resources through unjust embargoes, must act decisively to secure its future.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+barbarossa_title;Operation Barbarossa;;;;;;;;;;;;x
+barbarossa_desc;Named after King Frederick I "Barbarossa" of the Holy Roman Empire, this operation is the main objective of the Füher, launching a crusade against the Communist Slavs, and securing the Lebensraun to the Germans, the true race above all races in the world.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+attack_pearl_harbor_title;Attack Pearl Harbor;;;;;;;;;;;;x
+attack_pearl_harbor_desc;The time has come to make the eastern imperialists admit our hegemony over Asia, and the time has come to the United States, our strategists think of attacking one of their main naval bases in the pacific, Pearl Harbor, could cause a great problem to them, and most definetly would bring war.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+cancel_barbarossa_title;Cancel Operation Barbarossa;;;;;;;;;;;;x
+cancel_barbarossa_desc;During our meetings with our generals, some ot them have advised that a war with the russians is too dangerous, and that we should reach a more diplomatic and friendly aproach;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+option_agreement_title;The Option Agreement;;;;;;;;;;;;x
+option_agreement_desc;The province of South Tirol belonged to the Austrian Empire for a long time, but was stripped away by the italians, and the german population there still very influent, we fear that with the italianization reforms there, those populations could be endangered, many of our diplomats are seeking for an agreement with Italy;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+four_year_plan_title;Four Year Plan;;;;;;;;;;;;x
+four_year_plan_desc;The Four-Year Plan was a mesure taken by Germany in 1936, under the supervision of Hermann Goring, with the intention of combat the underproduction and unemployment in the country.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+establish_rku_title;Establish the Reichkommisariat Ukraine;;;;;;;;;;;;x
+establish_rku_desc;The german idea of Lebensraum have completed of its objectives, gain control over the black soils of ukraine, and use its agricultural capacity to feed the german people.And now, to administrate this place, most of the german advisors are considering the creation of a commissary state.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+establish_rko_title;Establish the Reichkommisariat Ostland;;;;;;;;;;;;x
+establish_rko_desc;The German Reich, as the rightful protector of the Baltic states since the times of the Teutonics, needs to impose the german order under this place, and a commissary state there would work very handy untill a possible total incorporation.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+establish_rkm_title;Establish the Reichkommisariat Moskowien;;;;;;;;;;;;x
+establish_rkm_desc;After one of the hardest campaigns the Reich have seen, the Wehrmarcht have reach deep into the heart of Russia, most of russia european territory have been taken by the german army, and with Moscow in our hands, we need to organize an commissary state to take care of such big territory.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+establish_rkk_title;Establish the Reichkommisariat Kaukasien;;;;;;;;;;;;x
+establish_rkk_desc;With the conquest of the lands in the Caucasus, full of oil and other very important resources for the Lebensraum project, a commissary state should be established to manage the organization of this new territory.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+establish_ggp_title;The General Government of Poland;;;;;;;;;;;;x
+establish_ggp_desc;As one of the first slavic populations to be subjulgated by the germans, a important step now would be the stablishment of a general government in the non-german areas of poland to make a more easy administration;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+demand_memel_title;Demand Memel;;;;;;;;;;;;x
+demand_memel_desc;Our rightful territory founded by the german knights and stripped from us by Versailles, must be under our empire again!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+nuremberg_laws_title;Nuremberg Laws;;;;;;;;;;;;x
+nuremberg_laws_desc;The Nuremberg Laws were racist and antisemitic laws enacted by the Reich in 1935. They were the first step in the process of stripping the civil rights of the jewish population of Germany.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+call_for_peace_treaty_title;Call for a Peace Treaty;;;;;;;;;;;;x
+call_for_peace_treaty_desc;The Sino-Japanese War has finally met its end, the chinese have agreed to a peace treaty, with their major cities under our control, we can now negotiate a peace treaty that will end the war and secure our interests in China.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+expand_ggp_title;Expand the General Government of Poland;;;;;;;;;;;;x
+expand_ggp_desc;With the conquest of more polish lands, the general government should be expanded to cover those new territories.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+organize_ggp_title;Organize the General Government of Poland;;;;;;;;;;;;x
+organize_ggp_desc;With the recent conquest of polish lands, a new form of government is being sugested to manage those lands, the general government, a puppet state that will be under our control, but with some degree of autonomy.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,

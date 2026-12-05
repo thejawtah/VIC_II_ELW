@@ -1,0 +1,12 @@
+owner = SPA
+controller = SPA
+add_core = SPA
+trade_goods = fish
+life_rating = 30
+1912.10.7 = {
+	owner = USA
+	controller = USA
+	add_core = USA
+	remove_core = SPA
+        colonial = 2
+}

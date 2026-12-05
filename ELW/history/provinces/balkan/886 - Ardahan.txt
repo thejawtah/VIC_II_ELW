@@ -1,0 +1,21 @@
+owner = TUR
+controller = TUR
+add_core = TUR
+add_core = ARM
+trade_goods = wool
+life_rating = 35
+1912.10.7 = {
+	owner = RUS
+	controller = RUS
+        railroad = 2
+	fort = 2
+}
+1920.5.5 = {
+	owner = ARM
+	controller = ARM
+}
+1923.10.29 = {
+	owner = TUR
+	controller = TUR
+	remove_core = ARM
+}

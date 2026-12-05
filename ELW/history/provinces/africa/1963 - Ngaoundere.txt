@@ -1,0 +1,16 @@
+owner = SOK
+controller = SOK
+add_core = SOK
+trade_goods = grain
+life_rating = 15
+1912.10.7 = {
+	owner = GER
+	controller = GER
+	remove_core = SOK
+        colonial = 2
+}
+1920.5.5 = {
+	owner = FRA
+	controller = FRA
+        colonial = 2
+}

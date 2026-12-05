@@ -1,0 +1,10 @@
+owner = NET
+controller = NET
+add_core = NET
+trade_goods = wool
+life_rating = 35
+1912.1.1 = {
+        railroad = 4
+	fort = 2
+}
+

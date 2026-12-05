@@ -1,0 +1,20 @@
+owner = TUR
+controller = TUR
+add_core = TUR
+add_core = SYR
+add_core = KDS
+trade_goods = grain
+life_rating = 35
+1920.5.5 = {
+	controller = FRA 
+	owner = FRA
+	remove_core = TUR
+	colonial = 2
+}
+
+
+1930.5.14 = {
+	controller = SYR
+	owner = SYR
+	colonial = 0
+}

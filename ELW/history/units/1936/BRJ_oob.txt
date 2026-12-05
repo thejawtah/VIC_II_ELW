@@ -1,0 +1,255 @@
+army = {
+    name = "1st Northern Command"
+    leader = {
+        name = "Ironside"
+        date = "1936.1.1"
+        type = land
+        personality = competent
+        background = war_college
+        prestige = 0.015
+    }
+    location = 1236
+    regiment = {
+        name= "1st Northern Infantry"
+        type = infantry
+        home = 1268
+    }
+    regiment = {
+        name= "2nd Northern Infantry"
+        type = infantry
+        home = 1268
+    }
+    regiment = {
+        name= "1st Northern Cavalry"
+        type = cavalry
+        home = 1268
+    }
+    regiment = {
+        name= "1st Northern Artillery"
+        type = artillery
+        home = 1267
+    }
+    regiment = {
+        name= "1st Northern Engineers"
+        type = engineer
+        home = 1267
+    }
+}
+
+army = {
+    name = "2nd Eastern Command"
+    leader = {
+        name = "General Wavell"
+        date = "1936.1.1"
+        type = land
+        personality = disciplined
+        background = school_of_defense
+        prestige = 0.020
+    }
+    location = 1251
+    regiment = {
+        name= "1st Eastern Infantry"
+        type = infantry
+        home = 1259
+    }
+    regiment = {
+        name= "2nd Eastern Infantry"
+        type = infantry
+        home = 1255
+    }
+    regiment = {
+        name= "1st Eastern Cavalry"
+        type = cavalry
+        home = 1238
+    }
+    regiment = {
+        name= "1st Eastern Artillery"
+        type = artillery
+        home = 1247
+    }
+    regiment = {
+        name= "1st Eastern Engineers"
+        type = engineer
+        home = 1262
+    }
+}
+
+army = {
+    name = "3rd Southern Command"
+    leader = {
+        name = "General Auchinleck"
+        date = "1936.1.1"
+        type = land
+        personality = brilliant
+        background = war_college
+        prestige = 0.025
+    }
+    location = 1304
+    regiment = {
+        name= "1st Southern Infantry"
+        type = infantry
+        home = 1313
+    }
+    regiment = {
+        name= "2nd Southern Infantry"
+        type = infantry
+        home = 1313
+    }
+    regiment = {
+        name= "1st Southern Cavalry"
+        type = cavalry
+        home = 1313
+    }
+    regiment = {
+        name= "1st Southern Artillery"
+        type = artillery
+        home = 1312
+    }
+    regiment = {
+        name= "1st Southern Engineers"
+        type = engineer
+        home = 2591
+    }
+}
+
+army = {
+    name = "4th Western Command"
+    leader = {
+        name = "General Slim"
+        date = "1936.1.1"
+        type = land
+        personality = daring
+        background = expert_raider
+        prestige = 0.022
+    }
+    location = 1297
+    regiment = {
+        name= "1st Western Infantry"
+        type = infantry
+        home = 1252
+    }
+    regiment = {
+        name= "2nd Western Infantry"
+        type = infantry
+        home = 1260
+    }
+    regiment = {
+        name= "1st Western Cavalry"
+        type = cavalry
+        home = 1262
+    }
+    regiment = {
+        name= "1st Western Artillery"
+        type = artillery
+        home = 1262
+    }
+    regiment = {
+        name= "1st Western Engineers"
+        type = engineer
+        home = 1262
+    }
+}
+
+army = {
+    name = "5th Central Command"
+    leader = {
+        name = "General Alexander"
+        date = "1936.1.1"
+        type = land
+        personality = Cautious
+        background = Drillmaster
+        prestige = 18
+    }
+    location = 1242
+    regiment = {
+        name= "1st Central Infantry"
+        type = infantry
+        home = 1283
+    }
+    regiment = {
+        name= "2nd Central Infantry"
+        type = infantry
+        home = 1283
+    }
+    regiment = {
+        name= "1st Central Cavalry"
+        type = cavalry
+        home = 1283
+    }
+    regiment = {
+        name= "1st Central Artillery"
+        type = artillery
+        home = 1285
+    }
+    regiment = {
+        name= "1st Central Engineers"
+        type = engineer
+        home = 1285
+    }
+}
+
+army = {
+    name = "6th Reserve Command"
+    leader = {
+        name = "General Giffard"
+        date = "1936.1.1"
+        type = land
+        personality = resourceful
+        background = school_of_offense
+        prestige = 0.017
+    }
+    location = 1313
+    regiment = {
+        name= "1st Reserve Infantry"
+        type = infantry
+        home = 1285
+    }
+    regiment = {
+        name= "2nd Reserve Infantry"
+        type = infantry
+        home = 1285
+    }
+    regiment = {
+        name= "1st Reserve Cavalry"
+        type = cavalry
+        home = 1318
+    }
+    regiment = {
+        name= "1st Reserve Artillery"
+        type = artillery
+        home = 1318
+    }
+    regiment = {
+        name= "1st Reserve Engineers"
+        type = engineer
+        home = 1318
+    }
+}
+
+
+
+
+
+navy = {
+	name = "Royal Indian Navy"
+    location = 1251 #Calcutta
+	ship = { name = "HMIS Ranvir" type = frigate }
+	ship = { name = "HMIS Rajput" type = frigate }
+	ship = { name = "HMIS Rohilkhand" type = frigate }
+	ship = { name = "HMIS Bihar" type = frigate }
+	ship = { name = "HMIS Punjab" type = frigate }
+	ship = { name = "HMIS Jaipur" type = frigate }
+	ship = { name = "HMIS Madras" type = frigate }
+	ship = { name = "HMIS Jodhpur" type = frigate }
+	ship = { name = "HMIS Kashmir" type = frigate }
+	ship = { name = "HMIS Travancore" type = frigate }
+	ship = { name = "HMIS Bengal" type = frigate }
+	ship = { name = "HMIS Hyderabad" type = frigate }
+	ship = { name = "HMIS Vikramaditya" type = manowar }
+	ship = { name = "HMIS Sutlej" type = steam_transport }
+	ship = { name = "HMIS Godavari" type = steam_transport }
+	ship = { name = "HMIS Narmada" type = steam_transport }
+	ship = { name = "HMIS Ganga" type = steam_transport }
+	ship = { name = "HMIS Yamuna" type = steam_transport }
+	ship = { name = "HMIS Kaveri" type = steam_transport }
+}

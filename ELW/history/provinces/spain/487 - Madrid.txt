@@ -1,0 +1,30 @@
+owner = SPA
+controller = SPA
+add_core = SPA
+trade_goods = cattle
+life_rating = 40
+terrain = urban_madrid
+#state_building = {
+#	level = 1
+#	building = ammunition_factory
+#	upgrade = yes
+#}
+#state_building = {
+#	level = 1
+#	building = small_arms_factory
+#	upgrade = yes
+#}
+1861.1.1 = { railroad = 2 }
+1912.1.1 = {
+        railroad = 5
+	fort = 3
+}
+
+
+1920.5.5 = {
+state_building = {
+	level = 3
+	building = machine_parts_factory
+	upgrade = yes
+}
+}

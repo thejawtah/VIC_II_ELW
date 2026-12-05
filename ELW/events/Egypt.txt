@@ -1,0 +1,390 @@
+#Egyptian Revolution
+country_event = {
+	id = 1004901
+	title = "Egyptian Revolution of 1952"
+	desc = "EVTDESC1004901"
+	picture = "nasser_revolution"
+	fire_only_once = yes
+	
+	trigger = {
+		tag = EGY
+		NOT = { 1755 = { owned_by = THIS } }
+		OR = {
+			government = democracy
+			government = hms_government
+			government = prussian_constitutionalism
+			government = absolute_monarchy
+		}
+		year = 1952
+		NOT = { year = 1953 }
+		war = no
+	}
+
+	mean_time_to_happen = {
+		months = 2
+	}
+	
+	option = {
+		name = "Long live the Revolution!"
+		leave_alliance = ENG
+		government = presidential_dictatorship
+		ruling_party_ideology = reactionary
+		political_reform = none_voting
+		political_reform = party_appointed
+		political_reform = underground_parties
+		country_event = 800050
+		add_country_modifier = {
+			name = economic_boom
+			duration = 365
+		}
+		relation = { who = RUS value = 100 }
+		RUS = { diplomatic_influence = { who = EGY value = 50 } }
+		ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "Keep the infant King Fuad II."
+		prestige = -100
+		country_event = 800050
+		government = absolute_monarchy
+		ruling_party_ideology = socialist
+		add_country_modifier = { name = revolution_chaos duration = 3650 }
+		ai_chance = { factor = 0 }
+	}
+	
+	option = {
+		name = "Stop the unconstitutional changes."
+		add_country_modifier = { name = revolution_chaos duration = 3650 }
+		any_pop = {
+			consciousness = 2
+			militancy = 8
+		}
+		ai_chance = { factor = 0 }
+	}
+	
+}
+
+#Egyptian Revolution of 1919
+country_event = {
+	id = 1004902
+	title = "Egyptian Revolution of 1919"
+	desc = "EVTDESC1004902"
+	picture = "egyptian_revolution_1919"
+	
+	trigger = {
+		tag = EGY
+		year = 1920
+		NOT = { year = 1921 }
+		is_vassal = yes
+		war = no
+	}
+		
+	mean_time_to_happen = { days = 1 }
+
+	fire_only_once = yes
+	
+	option = {
+		name = "The Revolution is in progress."
+		add_country_modifier = { name = national_confusion duration = 720 }
+	}
+}
+
+#Unilateral Declaration of Egyptian Independence in 1922
+country_event = {
+	id = 1004903
+	title = "Unilateral Declaration of Egyptian Independence in 1922"
+	desc = "EVTDESC1004903"
+	picture = "egyptian_revolution_1919"
+
+	trigger = {
+		tag = ENG
+		year = 1922
+		NOT = { year = 1924 }
+		is_vassal = no
+		war = no
+		is_our_vassal = EGY
+		NOT = { has_country_flag = egypt_independence }
+		NOT = { has_country_flag = egypt_independence_refused }
+	}
+
+	mean_time_to_happen = { months = 1 }
+
+	option = {
+		name = "Grant them independence."
+		set_country_flag = egypt_independence
+		prestige = 25
+		release_vassal = EGY
+		ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "Delay their independence."
+		prestige = -50
+		badboy = 2.5
+		ai_chance = { factor = 0 }
+	}
+
+	option = {
+		name = "We shall never let Egypt be free."
+		set_country_flag = egypt_independence_refused
+		prestige = -75
+		badboy = 8
+		EGY = { 
+			all_core = { 
+				any_pop = { militancy = 10 } 
+				add_province_modifier = { name = nationalist_agitation duration = 1825 }
+			} 
+		}
+		ai_chance = { factor = 0 }
+	}
+  
+}
+
+#Return Suez to Egypt
+country_event = {
+	id = 1004904
+	title = "Return Suez to Egypt"
+	desc = "EVTDESC1004904"
+	picture = "suez_canal"
+
+	trigger = {
+		tag = ENG
+		year = 1956
+		owns = 1755
+		NOT = { has_country_flag = suez_canal_returned }
+	}
+
+	mean_time_to_happen = { months = 2 }
+
+	option = {
+		name = "It's time to withdraw from Suez."
+		set_country_flag = suez_canal_returned
+		prestige = 20
+		1755 = { secede_province = EGY	remove_core = ENG } 
+		ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "Delay the concession, Suez canal is valuable."
+		prestige = -25
+		badboy = 1
+		ai_chance = { factor = 0 }
+	}
+  
+}
+
+#Withdrawal from Halaib Triangle
+country_event = {
+	id = 1004905
+	title = "Withdrawal from Halaib Triangle"
+	desc = "EVTDESC1004905"
+	picture = "halaib_triangle"
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = ENG
+		year = 1956
+		owns = 1834
+		exists = SUD
+		has_country_flag = suez_canal_returned
+	}
+
+	mean_time_to_happen = { months = 2 }
+
+	option = {
+		name = "Return Halaib Triangle to Egypt."
+		prestige = 10
+		1834 = { secede_province = EGY }
+		ai_chance = { factor = 50 }
+	}
+
+	option = {
+		name = "Cede Halaib Triangle to Sudan."
+		prestige = 10
+		1834 = { secede_province = SUD }
+		ai_chance = { factor = 50 }
+	}
+  
+}
+
+#Independence of Egypt
+country_event = {
+
+	id = 1004906
+	title = "Independence of Egypt"
+	desc = "EVTDESC1004906"
+	picture = "egyptian_revolution_1919"
+
+	trigger = {
+		war = no
+		year = 1958
+		any_owned_province = { is_core = EGY }
+		NOT = { tag = EGY }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = EGY_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = EGY }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = EGY }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = EGY }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = EGY }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = EGY_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = EGY_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = EGY } }
+			militancy = -10
+		}
+		EGY = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = EGY }
+			secede_province = EGY
+			}
+		release_vassal = EGY
+		relation = {
+			who = EGY
+			value = 200
+		}
+		diplomatic_influence = {
+			who = EGY
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = EGY_independence_refused
+		any_owned = {
+			limit = { is_core = EGY }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}

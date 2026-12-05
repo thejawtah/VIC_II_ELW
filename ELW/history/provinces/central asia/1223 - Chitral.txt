@@ -1,0 +1,11 @@
+owner = PNJ
+controller = PNJ
+add_core = PAK
+add_core = PNJ
+add_core = KAS
+trade_goods = grain
+life_rating = 35
+1861.1.1 = { owner = KAS controller = KAS } 
+1912.10.7 = { owner = HND controller = HND } 
+1920.5.5 = { state_building = { level = 5 building = canned_food_factory upgrade = yes } } 
+1936.1.1 = { owner = BRJ controller = BRJ add_core = BRJ }

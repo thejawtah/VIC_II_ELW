@@ -1,0 +1,9 @@
+owner = FRA
+controller = FRA
+add_core = CHI
+colonial = 2
+trade_goods = fish
+life_rating = 35
+1920.1.1 = {
+	add_core = KMT
+}

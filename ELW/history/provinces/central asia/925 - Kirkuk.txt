@@ -1,0 +1,18 @@
+owner = TUR
+controller = TUR
+add_core = TUR
+add_core = IRQ
+add_core = KDS
+trade_goods = grain
+life_rating = 35
+
+1912.1.1 = {
+        railroad = 2
+	fort = 1
+}
+
+1920.5.5 = {
+	controller = IRQ
+	owner = IRQ
+	remove_core = TUR
+}

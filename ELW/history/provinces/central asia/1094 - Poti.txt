@@ -1,0 +1,10 @@
+owner = RUS
+controller = RUS
+add_core = RUS
+add_core = GEO
+trade_goods = tea
+life_rating = 35
+1912.10.7 = { railroad = 2 fort = 2 } 
+1920.5.5 = { owner = GEO controller = GEO } 
+1920.11.29 = { owner = RUS controller = RUS } 
+1936.1.1 = { railroad = 4 }

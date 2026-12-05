@@ -1,0 +1,12 @@
+owner = FRA
+controller = FRA
+add_core = FRA
+trade_goods = sulphur
+life_rating = 32
+1861.1.1 = { railroad = 3 }
+
+1912.1.1 = {
+        railroad = 3
+	fort = 3
+}
+

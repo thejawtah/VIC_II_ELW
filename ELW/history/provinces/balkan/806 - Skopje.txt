@@ -1,0 +1,33 @@
+owner = TUR
+controller = TUR
+add_core = TUR
+add_core = MCD
+add_core = BUL
+add_core = SER
+add_core = YUG
+trade_goods = timber
+life_rating = 35
+terrain = urban_skopje
+1878.3.3 = {
+	owner = BUL
+	controller = BUL
+	remove_core = TUR
+}
+1912.10.7 = {
+	owner = SER
+	controller = SER
+        railroad = 2
+	fort = 2
+}
+1920.5.5 = {
+	owner = YUG
+	controller = YUG
+        remove_core = SER
+}
+1936.1.1 = {
+state_building = {
+	level = 1
+	building = steel_factory
+	upgrade = yes
+}
+}

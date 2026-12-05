@@ -1,0 +1,14 @@
+owner = BEL
+controller = BEL
+add_core = BEL
+add_core = FLA
+trade_goods = grain
+life_rating = 35
+naval_base = 11861.1.1 = {
+	naval_base = 2
+	fort = 3
+        railroad = 3
+}
+1912.1.1 = {
+        railroad = 5
+}

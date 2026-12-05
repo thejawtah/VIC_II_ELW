@@ -1,0 +1,32 @@
+army = {
+    name = "Royal Iraqi Army"
+    leader = {
+        name = "Bakr Sidqi"
+        date = 1936.1.1
+        type = land
+        personality = disciplined
+        background = school_of_the_bayonet
+        prestige = 0.02
+    }
+    location = 926  # Baghdad
+    regiment = {
+        name = "1st Baghdad Infantry"
+        type = infantry
+        home = 926
+    }
+    regiment = {
+        name = "2nd Mosul Infantry"
+        type = infantry
+        home = 923
+    }
+    regiment = {
+        name = "3rd Basra Infantry"
+        type = infantry
+        home = 932
+    }
+    regiment = {
+        name = "Iraqi Field Artillery"
+        type = artillery
+        home = 926
+    }
+}

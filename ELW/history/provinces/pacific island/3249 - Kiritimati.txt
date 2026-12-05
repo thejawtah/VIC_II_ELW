@@ -1,0 +1,9 @@
+trade_goods = fish
+life_rating = 10
+terrain = small_island
+colonial = 1
+1870.1.1 = {
+	owner = ENG
+	controller = ENG
+        colonial = 2
+}

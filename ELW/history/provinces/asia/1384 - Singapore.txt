@@ -1,0 +1,21 @@
+owner = ENG
+controller = ENG
+add_core = JOH
+trade_goods = tropical_wood
+life_rating = 30
+terrain = urban_singapore
+1880.1.1 = {
+	trade_goods = rubber
+}
+1912.10.7 = {
+	owner = ENG
+	controller = ENG
+	add_core = SGP
+        colonial = 2
+state_building = {
+	level = 2
+	building = canned_food_factory
+
+	upgrade = yes
+}
+}

@@ -1,0 +1,3857 @@
+country_event = {
+
+	id = 33003 #parallel event is BAY 33403
+	news = yes
+	news_desc_long = "EVTDESC33403_NEWS_LONG"
+	news_desc_medium = "EVTDESC33403_NEWS_MEDIUM"
+	news_desc_short = "EVTDESC33403_NEWS_SHORT"
+
+	trigger = {
+		tag = GER
+		year = 1875
+		nationalism_n_imperialism = 1 #has the nationalism tech
+		owns = 598 #Bayreuth
+		NOT = {
+			exists = BAV
+			year = 1885
+			has_global_flag = RichardWagner
+		}
+	}
+ 
+	mean_time_to_happen =  {
+		months = 6
+
+		modifier = {
+			factor = 0.85 #increase likelihood to happen
+			year = 1876
+		}
+
+		modifier = {
+			factor = 0.95 #increase likelihood to happen
+			year = 1877
+		}
+	}
+
+	title = "EVTNAME33403"
+	desc = "EVTDESC33403"
+	picture = "wagner"
+
+	option = {
+		name = "EVTOPTA33403" 
+		prestige = 10
+		treasury = -200
+		set_global_flag = RichardWagner
+	}
+}
+
+province_event = {
+
+	id = 33004 #will set up DAN36206
+	news = yes
+	news_desc_long = "EVTDESC33004_NEWS_LONG"
+	news_desc_medium = "EVTDESC33004_NEWS_MEDIUM"
+	news_desc_short = "EVTDESC33004_NEWS_SHORT"
+
+	trigger = {
+		province_id = 371 #Aabenra/North Schleswig
+		owned_by = GER
+		year = 1896
+		culture = danish
+		NOT = {
+			year = 1899
+			has_global_flag = GermanizeSchlewsigDanes
+			has_global_flag = NOGermanizeSchlewsigDanes
+		}
+	}
+ 
+	mean_time_to_happen =  {
+		months = 6
+
+		modifier = {
+			factor = 0.85 #increase likelihood to happen
+			year = 1897
+		}
+
+		modifier = {
+			factor = 0.95 #increase likelihood to happen
+			year = 1898
+		}
+	}
+
+	title = "EVTNAME33004"
+	desc = "EVTDESC33004"
+
+	option = {
+		name = "EVTOPTA33004" 
+		any_pop = {
+			limit = {
+				has_pop_culture = danish
+			}
+			militancy = 2
+		}
+		DEN = { country_event = 36206 }
+		set_global_flag = GermanizeSchlewsigDanes
+	}
+
+	option = {
+		name = "EVTOPTB33004" 
+		any_pop = {
+			dominant_issue = {
+				value = jingoism
+				factor = 0.1
+			}
+		}
+		relation = { who = DEN value = 100 }
+		set_global_flag = NOGermanizeSchlewsigDanes
+	}
+}
+
+country_event = {
+
+	id = 33000
+	news = yes
+	news_desc_long = "EVTDESC33000_NEWS_LONG"
+	news_desc_medium = "EVTDESC33000_NEWS_MEDIUM"
+	news_desc_short = "EVTDESC33000_NEWS_SHORT"
+
+	trigger = {
+		tag = GER
+		year = 1916
+		NOT = {
+			year = 1920
+		}
+	}
+	
+	fire_only_once = yes
+ 
+	mean_time_to_happen =  {
+		months = 5
+
+		modifier = {
+			factor = 0.75 #increase likelihood to happen
+			year = 1917
+		}
+
+
+		modifier = {
+			factor = 0.95 #increase likelihood to happen
+			year = 1918
+		}
+	}
+
+	title = "EVTNAME33000"
+	desc = "EVTDESC33000"
+	picture = "theatre"
+
+	option = {
+		name = "EVTOPTA33000" 
+		prestige = 1
+	}
+
+}
+
+country_event = {
+
+	id = 33001
+	news = yes
+	news_desc_long = "EVTDESC33001_NEWS_LONG"
+	news_desc_medium = "EVTDESC33001_NEWS_MEDIUM"
+	news_desc_short = "EVTDESC33001_NEWS_SHORT"
+
+	trigger = {
+		tag = GER
+		year = 1874
+		NOT = {
+			year = 1877
+			}	
+	}
+	
+	fire_only_once = yes
+ 
+	mean_time_to_happen =  {
+		months = 5
+
+		modifier = {
+			factor = 0.75 #increase likelihood to happen
+			year = 1875
+		}
+
+
+		modifier = {
+			factor = 0.95 #increase likelihood to happen
+			year = 1876
+		}
+	}
+
+	title = "EVTNAME33001"
+	desc = "EVTDESC33001"
+	picture = "Circus"
+
+	option = {
+		name = "EVTOPTA33001" 
+		prestige = 1
+		any_pop = {
+			consciousness = 1
+		}
+	}
+}
+
+country_event = {
+
+	id = 33002
+	news = yes
+	news_desc_long = "EVTDESC33002_NEWS_LONG"
+	news_desc_medium = "EVTDESC33002_NEWS_MEDIUM"
+	news_desc_short = "EVTDESC33002_NEWS_SHORT"
+
+	trigger = {
+		tag = GER
+		year = 1880
+		NOT = {
+			year = 1883
+		}
+	}
+	
+	fire_only_once = yes
+ 
+	mean_time_to_happen =  {
+		months = 5
+
+		modifier = {
+			factor = 0.75 #increase likelihood to happen
+			year = 1881
+		}
+
+
+		modifier = {
+			factor = 0.95 #increase likelihood to happen
+			year = 1882
+		}
+	}
+
+	title = "EVTNAME33002"
+	desc = "EVTDESC33002"
+	picture = "School"
+
+	option = {
+		name = "EVTOPTA33002" 
+		prestige = 5
+	}
+
+}
+
+country_event = {
+
+	id = 33005
+	news = yes
+	news_desc_long = "EVTDESC33005_NEWS_LONG"
+	news_desc_medium = "EVTDESC33005_NEWS_MEDIUM"
+	news_desc_short = "EVTDESC33005_NEWS_SHORT"
+
+	trigger = {
+		tag = GER
+		year = 1903
+		is_greater_power = yes
+		TUR = {
+			war = no
+			owns = 926 #Baghdad
+			is_vassal = no
+			OR = {
+				government = absolute_monarchy
+				government = prussian_constitutionalism
+				government = hms_government
+			}
+			NOT = {
+				alliance_with = ENG
+				alliance_with = FRA
+				alliance_with = RUS
+			}
+		}
+		NOT = {
+			year = 1910
+			alliance_with = TUR
+			has_global_flag = BerlinBaghdadRail
+		}
+	
+	}
+	
+	fire_only_once = yes
+ 
+	mean_time_to_happen =  {
+		months = 5
+
+		modifier = {
+			factor = 0.75 #increase likelihood to happen
+			year = 1904
+		}
+
+		modifier = {
+			factor = 0.95 #increase likelihood to happen
+			year = 1908
+		}
+	}
+
+	title = "EVTNAME33005"
+	desc = "EVTDESC33005"
+	picture = "bagdadrailway"
+	
+
+	option = {
+		name = "EVTOPTA33005" 
+		prestige = 10
+		set_global_flag = BerlinBaghdadRail
+		relation = { who = TUR value = 100 }
+		relation = { who = ENG value = -75 }
+		relation = { who = RUS value = -75 }
+	}
+
+	option = {
+		name = "EVTOPTB33005" 
+		relation = { who = TUR value = -50 }
+		relation = { who = ENG value = 75 }
+		relation = { who = RUS value = 75 }
+		officers = {
+			consciousness = 2
+			}
+		capitalists = {
+			consciousness = 2
+			}
+	}
+
+}
+
+country_event = {
+
+	id = 33006
+	title = "EVTNAME33006" #Trade For Heligoland?
+	desc = "EVTDESC33006"
+	picture = "treaty"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "EVT33006OPTA"
+		random_owned = {
+			limit = { owner = { owns = 2029 } }
+			owner = {
+				any_owned = {
+					limit = {
+						OR = {
+							region = ENG_2024
+							region = ENG_2026
+						}
+					}
+					secede_province = ENG
+				}
+				set_country_flag = germany_gave_colonies
+			}
+		}
+		
+		random_owned = {
+			limit = {
+				owner = { NOT = { owns = 2029 } }
+				NOT = { region = ENG_2083 }
+				NOT = { region = ENG_2078 }
+				is_colonial = yes
+				continent = africa
+				OR = { port = yes any_neighbor_province = { owned_by = ENG } }
+			}
+			owner = {
+				random_state = {
+					limit = {
+						NOT = { any_owned_province = { region = ENG_2083 } }
+						NOT = { any_owned_province = { region = ENG_2078 } }
+						is_colonial = yes
+						any_owned_province = {
+							continent = africa
+							OR = {
+								port = yes
+								any_neighbor_province = { owned_by = ENG }
+							}
+						}
+					}
+					any_owned = { secede_province = ENG }
+				}
+				set_country_flag = germany_gave_colonies
+			}
+		}
+		
+		ENG = { country_event = 33007 }
+			
+		ai_chance = { factor = 100 }
+	}
+
+	option = {
+		name = "EVT33006OPTB"
+		ENG = { country_event = 33008 }
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+country_event = {
+
+	id = 33007
+	title = "EVTNAME33007" #Germany Agrees
+	desc = "EVTDESC33007"
+	picture = "treaty"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "EVT33007OPTA"
+		prestige = 5
+		random_country = {
+			limit = { tag = FROM NOT = { has_country_flag = germany_gave_colonies } }
+			random_owned = {
+				limit = { owner = { NOT = { owns = 2029 } } }
+				owner = {
+					random_state = {
+						limit = {
+							is_colonial = yes
+							any_owned_province = { continent = africa OR = { port = yes any_neighbor_province = { owned_by = ENG } } }
+						}
+					any_owned = { secede_province = ENG }
+					}
+				}
+			}
+		}
+		
+		533 = {
+			remove_core = ENG
+			secede_province = GER
+			add_core = GER
+		}
+		random_owned = {
+			limit = { province_id = 2081 2082 = { owned_by = GER } } 
+			owner = { 2081 = { secede_province = GER add_core = NMB } }
+		}
+		relation = { who = GER value = 25 }
+		set_country_flag = has_questioned_heligoland
+		FROM = { clr_country_flag = germany_gave_colonies }
+	}
+}
+
+country_event = {
+
+	id = 33008
+	title = "EVTNAME33008" #Germany Has Refused
+	desc = "EVTDESC33008"
+	picture = "treaty"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "EVT33008OPTA"
+		prestige = -5
+		relation = {
+			who = GER
+			value = -25
+		}
+	}
+}
+
+country_event = {
+
+	id = 33009
+	title = "EVTNAME33009" #For the Glory of Germany
+	desc = "EVTDESC33009"
+	picture = "threehurrahs"
+	
+	trigger = {
+		tag = NGF
+		war = no
+		is_greater_power = yes
+		is_disarmed = no
+		year = 1870
+		NOT = {
+			truce_with = FRA
+			num_of_revolts = 1
+			has_country_flag = glory_of_germany_al
+		}
+		any_owned_province = {
+			any_neighbor_province = { region = FRA_412 }
+		}
+		FRA = {
+			NOT = { brigades_compare = 2 }
+			owns = 410
+		}
+		410 = {
+			is_core = GER
+		}
+	}
+	
+	mean_time_to_happen = {
+		months = 100
+		modifier = {
+			factor = 0.1
+			any_greater_power = { war_with = FRA }
+		}
+		modifier = {
+			factor = 0.5
+			FRA = { num_of_revolts = 5 }
+		}
+		modifier = {
+			factor = 2
+			FRA = { alliance_with = RUS }
+		}
+		modifier = {
+			factor = 0.5
+			year = 1880
+		}
+		modifier = {
+			factor = 0.5
+			year = 1890
+		}
+	}
+	
+	option = {
+		name = "EVT33009OPTA"
+		set_country_flag = glory_of_germany_al
+		any_pop = {
+			limit = { is_primary_culture = yes }
+			militancy = -6
+		}
+		war = {
+			target = FRA
+			attacker_goal = {
+				casus_belli = unification_casus_belli
+				state_province_id = 410
+			}
+			call_ally = yes
+		}
+		ai_chance = {
+			factor = 90
+		}
+	}
+	
+	option = {
+		name = "EVT33009OPTB"
+		set_country_flag = glory_of_germany_al
+		FRA_412 = { remove_core = GER }
+		prestige = -50
+		any_pop = {
+			limit = { is_primary_culture = yes }
+			scaled_militancy = {
+				issue = jingoism
+				factor = 6
+			}
+		}
+		ai_chance = {
+			factor = 10
+		}
+	}
+}
+
+country_event = {
+	id = 33010
+	title = "EVTNAME33010" #Alsace-Lorraine is Lost
+	desc = "EVTDESC33010"
+	major = yes
+	
+	fire_only_once = yes
+	trigger = {
+		tag = NGF
+		war = no
+		has_country_flag = glory_of_germany_al
+		NOT = { has_country_flag = lost_alsace_lorraine }
+		410 = {
+			is_core = GER
+			NOT = { owned_by = THIS }
+		}
+	}
+	
+	mean_time_to_happen = {
+		months = 1
+	}
+	
+	option = {
+		name = "EVT33010OPTA"
+		any_pop = {
+			limit = { is_primary_culture = yes }
+			militancy = -3
+			dominant_issue = {
+				factor = 0.10
+				value = jingoism
+			}
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	
+	option = {
+		name = "EVT33010OPTB"
+		set_country_flag = lost_alsace_lorraine
+		FRA_412 = { remove_core = GER }
+		prestige = -50
+		ai_chance = {
+			factor = 70
+		}
+	}
+}
+
+country_event = {
+	id = 33015
+	title = "EVTNAME33015"
+	desc = "EVTDESC33015"
+	
+	trigger = {
+		ai = yes
+		OR = {
+			tag = AUS
+			tag = KUK
+			tag = PRU
+			tag = NGF
+			tag = SGF
+		}
+		OR = {
+			war_with = FRA
+			war_with = PRU
+			war_with = NGF
+			war_with = SGF
+			war_with = AUS
+			war_with = KUK
+		}
+		any_neighbor_country = {
+			alliance_with = THIS
+			in_sphere = THIS
+			war = no
+		}
+		NOT = { has_country_flag = called_german_allies }
+	}
+	
+	mean_time_to_happen = {
+		days = 7
+	}
+
+	option = {
+		name = "EVT33015OPTA"
+		set_country_flag = called_german_allies
+		war = {
+			attacker_goal = {
+				casus_belli = call_allies_cb
+			}
+			call_ally = yes
+		}
+	}
+}
+
+country_event = {
+	id = 33016
+	title = "EVTNAME33016"
+	desc = "EVTNDESC33016"
+
+	trigger = {
+		ai = yes
+		war = no
+		has_country_flag = called_german_allies
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = "EVT33016OPTA"
+		clr_country_flag = called_german_allies
+	}
+}
+
+country_event = {
+	id = 33020
+	title = "EVTNAME33020" #The League of Three Emperors
+	desc = "EVTDESC33020"
+	picture = "league_of_three_emperors"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "EVT33020OPTA"
+		prestige = 20
+		GER = { prestige = 20 }
+		relation = { who = GER value = 200 }
+		create_alliance = GER
+		random_country = {
+			limit = {
+				tag = GER
+				THIS = { tag = AUS }
+			}
+			diplomatic_influence = { who = THIS value = 200 }
+		}
+		any_greater_power = {
+			limit = {
+				NOT = {
+					tag = GER
+					tag = AUS
+					tag = KUK
+					tag = RUS
+				}
+				alliance_with = THIS
+			}
+			leave_alliance = THIS
+		}
+		any_country = {
+			limit = {
+				OR = {
+					tag = AUS
+					tag = KUK
+					tag = RUS
+				}
+				exists = yes
+				NOT = { tag = THIS }
+			}
+			relation = { who = THIS value = 100 }
+		}
+		ai_chance = {
+			factor = 70
+			modifier = {
+				factor = 2
+				tag = KUK
+			}
+		}
+	}
+	
+	option = {
+		name = "EVT33020OPTB"
+		GER = {
+			prestige = -20
+			relation = { who = THIS value = -50 }
+		}
+		ai_chance = {
+			factor = 30
+			modifier = {
+				factor = 0.5
+				tag = KUK
+			}
+			modifier = {
+				factor = 0.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				relation = { who = GER value = 50 }
+			}
+			modifier = {
+				factor = 0
+				alliance_with = GER
+			}
+		}
+	}
+}
+
+#German-Spanish Treaty of 1899
+country_event = {
+	id = 33025
+	title = "EVTNAME33025" #The Spanish Pacific
+	desc = "EVTDESC33025"
+	picture = "deliberation"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "EVT33025OPTA"
+		treasury = 50000
+		relation = { who = FROM value = 100 }
+		FROM = { country_event = 33026 }
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0.5
+				NOT = {
+					relation = { who = FROM value = 0 }
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = "EVT33025OPTB"
+		relation = { who = FROM value = -50 }
+		FROM = { country_event = 33027 }
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 0
+				in_sphere = FROM
+			}
+			modifier = {
+				factor = 0.5
+				alliance_with = FROM
+			}
+			modifier = {
+				factor = 2
+				NOT = {
+					relation = { who = FROM value = 0 }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 33026
+	title = "EVTNAME33026"
+	desc = "EVTDESC33026"
+	picture = "treaty"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "EVT33026OPTA"
+		treasury = -50000
+		diplomatic_influence = { who = FROM value = 50 }
+		FROM = {
+			any_owned = {
+				limit = {
+					OR = {
+						region = SPA_610
+						region = SPA_2517
+					}
+				}
+				secede_province = THIS
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 33027
+	title = "EVTNAME33027"
+	desc = "EVTDESC33027"
+	picture = "administration"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "EVT33027OPTA"
+		prestige = -10
+		relation = { who = FROM value = -100 }
+		diplomatic_influence = { who = FROM value = -200 }
+		casus_belli = {
+			target = FROM
+			type = place_in_the_sun
+			months = 24
+		}
+		casus_belli = {
+			target = FROM
+			type = humiliate
+			months = 24
+		}
+		ai_chance = {
+			factor = 80
+		}
+	}
+	
+	option = {
+		name = "EVT33027OPTB"
+		badboy = -1
+		prestige = -20
+		relation = { who = FROM value = -25 }
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+country_event = {
+	id = 33031
+	title = "EVTNAME33031" #German Warships
+	desc = "EVTDESC33031"
+	picture = "german_east_africa_company"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "EVT33031OPTA"
+		clr_country_flag = delay_unciv_annexation
+		prestige = 5
+		relation = { who = FROM value = -400 }
+		add_casus_belli = {
+			target = FROM
+			type = demand_concession_BC_casus_belli
+			months = 60
+		}
+		ai_chance = {
+			factor = 5
+			modifier = {
+				factor = 5
+				part_of_sphere = yes
+			}
+			modifier = {
+				factor = 4
+				any_greater_power = { alliance_with = THIS }
+				NOT = { alliance_with = FROM }
+			}
+			modifier = {
+				factor = 0
+				in_sphere = FROM
+			}
+		}
+	}
+	
+	option = {
+		name = "EVT33031OPTB"
+		clr_country_flag = delay_unciv_annexation
+		prestige = -5
+		FROM = { prestige = 5 }
+		relation = { who = FROM value = 400 }
+		FROM = { diplomatic_influence = { who = THIS value = 50 } }
+		any_owned = {
+			limit = {
+				OR = {
+					region = ENG_2024
+					region = ENG_2036
+					region = ENG_2039
+				}
+				NOT = { province_id = 2048 }
+			}
+			secede_province = FROM
+		}
+		any_country = {
+			limit = {
+				civilized = yes
+				OR = {
+					alliance_with = THIS
+					is_sphere_leader_of = THIS
+				}
+				NOT = { tag = FROM }
+			}
+			casus_belli = {
+				target = FROM
+				type = place_in_the_sun
+				months = 30
+			}
+		}
+		ai_chance = {
+			factor = 95
+		}
+	}
+}
+
+country_event = {
+	id = 33035
+	title = "EVTNAME33035"
+	desc = "EVTDESC33035"
+	picture = "greatpowers"
+	
+	trigger = {
+		ai = yes
+		war = no
+		is_culture_group = germanic
+		nationalism_n_imperialism = 1
+		OR = {
+			capital = 549
+			capital = 619
+		}
+		any_greater_power = {
+			is_culture_group = germanic
+			NOT = { capital = 549 }
+			NOT = { capital = 619 }
+			OR = {
+				alliance_with = THIS
+				relation = { who = THIS value = 0 }
+			}
+		}
+	}
+	
+	mean_time_to_happen = {
+		months = 12
+	}
+	
+	option = {
+		name = "EVT33035OPTA"
+		random_country = {
+			limit = {
+				is_greater_power = yes
+				is_culture_group = germanic
+				NOT = { capital = 549 }
+				NOT = { capital = 619 }
+				OR = {
+					alliance_with = THIS
+					relation = { who = THIS value = 0 }
+				}
+			}
+			leave_alliance = THIS
+			relation = { who = THIS value = -100 }
+		}
+	}
+}
+
+#The Rhine Crisis - French Declaration
+country_event = {
+	id = 33037
+	title = "EVTNAME33037"
+	desc = "EVTDESC33037"
+	picture = "rhineland"
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = FRA
+		has_country_flag = crisis_on_the_rhine
+	}
+	
+	mean_time_to_happen = { days = 1 }
+	
+	option = {
+		name = "EVT33037OPTA"
+		PRU = { set_country_flag = french_claimed_the_rhine }
+		any_country = {
+			limit = { 
+				is_greater_power = no
+				primary_culture = german
+			}
+		casus_belli = {
+				target = FRA
+				type = cut_down_to_size
+				months = 20
+			}
+		end_military_access = FRA
+		leave_alliance = FRA
+		relation = { who = FRA value = -150 }
+		FRA = { diplomatic_influence = { who = THIS value = -200 } }
+		}
+		any_country = {
+			limit = { 
+				is_greater_power = yes
+				primary_culture = german
+			}
+		casus_belli = {
+				target = FRA
+				type = humiliate
+				months = 20
+			}
+		end_military_access = FRA
+		leave_alliance = FRA
+		relation = { who = FRA value = -150 }
+		}
+		ai_chance = { factor = 0.95 }
+	}
+	
+	
+	option = {
+		name = "EVT33037OPTB"
+		prestige = -10
+		any_country = {
+			limit = { 
+				primary_culture = german
+		}
+		relation = { who = FRA value = 50 }
+		}
+		ai_chance = { factor = 0.05 }
+	}
+}
+
+
+#The Rhine is Lost - German states decide what to do
+country_event = {
+	id = 33038
+	title = "EVTNAME33038"
+	desc = "EVTDESC33038"
+	picture = "german_rhine"
+		
+	is_triggered_only = yes
+	
+	option = {
+		name = "EVT33038OPTA"
+		any_owned = { limit = { is_core = THIS } add_core = FROM }
+		random_owned = { limit = { owner = { primary_culture = FROM } }
+			owner = { any_owned = { limit = { is_core = THIS } remove_core = THIS } }
+		}
+		
+		annex_to = NGF
+		
+		ai_chance = {
+			factor = 0.5
+		
+		modifier = {
+			factor = 1.1
+			primary_culture = FROM
+			OR = {
+				vassal_of = FROM
+				in_sphere = FROM
+				}
+			}
+		modifier = {
+			factor = 0.7
+			NOT = { total_num_of_ports = 1 }
+			primary_culture = FROM
+			is_vassal = no
+		}
+		modifier = {
+			factor = 0.1
+			OR = {
+				vassal_of = AUS
+				in_sphere = AUS
+				in_sphere = BAV
+				vassal_of = BAV
+				in_sphere = HAN
+				vassal_of = HAN
+				vassal_of = FRA
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = "EVT33038OPTB"
+		any_owned = { limit = { is_core = GER }
+			add_province_modifier = {
+				name = nationalist_agitation
+				duration = 3650
+				}
+			}
+		ai_chance = {
+			factor = 0.5
+		modifier = {
+			factor = 0.7
+			OR = {
+				vassal_of = AUS
+				in_sphere = AUS
+				in_sphere = BAV
+				vassal_of = BAV
+				in_sphere = HAN
+				vassal_of = HAN
+				vassal_of = FRA
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = "EVT33038OPTC"
+		all_core = {
+				add_core = NGF
+				remove_core = THIS
+				}
+		NGF = { inherit = THIS }
+		change_tag_no_core_switch = NGF
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+#The Rhine is Lost - Prussia calls for Unity
+country_event = {
+	id = 33039
+	title = "EVTNAME33039"
+	desc = "EVTDESC33039"
+	picture = "german_rhine"
+	major = yes
+		
+	trigger = {
+		tag = PRU
+		is_vassal = no
+		ai = yes
+		NOT = { exists = NGF }
+		NOT = { exists = GER }
+		NOT = { year = 1890 }
+		has_country_flag = french_claimed_the_rhine
+		has_global_flag = watching_the_rhine
+		NOT = { has_global_flag = 3hurrahs }
+			OR = {
+					575 = { owner = { NOT = { is_culture_group = germanic } } }
+					576 = { owner = { NOT = { is_culture_group = germanic } } }
+					577 = { owner = { NOT = { is_culture_group = germanic } } }
+					572 = { owner = { NOT = { is_culture_group = germanic } } }
+				PRU_578 = { owner = { NOT = { is_culture_group = germanic } } }
+				PRU_570 = { owner = { NOT = { is_culture_group = germanic } } }
+				BAD_586 = { owner = { NOT = { is_culture_group = germanic } } }
+				WUR_589 = { owner = { NOT = { is_culture_group = germanic } } }
+				HES_2560 = { owner = { NOT = { is_culture_group = germanic } } }
+			}
+		}
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = { days = 5 }
+	
+	option = {
+		name = "EVT33038OPTA"
+		NGF = { set_country_flag = formed_on_rhine_crisis }
+		any_owned = {
+			limit = { 
+				is_core = GER 
+				}
+			add_core = NGF
+			remove_core = THIS
+			}
+		change_tag = NGF
+		all_core = {
+			limit = { is_core = PRU }
+				remove_core = PRU
+				add_core = NGF
+			}
+		any_country = {
+			limit = {
+				exists = yes
+				is_greater_power = no
+				primary_culture = german
+			NOT = {
+				OR = {
+					tag = AUS
+					tag = KUK
+					tag = DNB
+					tag = UBD
+					tag = PRU
+					tag = NGF
+					tag = LUX
+					capital_scope = { NOT = { is_core = GER } }
+					is_vassal = yes
+					}
+				}
+			}
+			country_event = 33038
+		}
+		any_country = { limit = {
+			exists = yes
+			is_greater_power = no
+			primary_culture = german
+			vassal_of = THIS
+			}
+			country_event = 33038
+		}
+		FRA_412 = { add_core = GER }
+		any_pop = {
+				limit = { is_culture_group = germanic }
+				dominant_issue = {
+					factor = 0.1
+					value = jingoism
+				}
+			}
+		ai_chance = { factor = 0.70 }
+		}
+		
+		
+		option = {
+		name = "EVT33039OPTB"
+		NGF = { set_country_flag = formed_on_rhine_crisis }
+		any_owned = {
+			limit = { 
+				is_core = GER 
+				}
+			add_core = NGF
+			remove_core = THIS
+			}
+		change_tag = NGF
+		all_core = {
+			limit = { is_core = PRU }
+				remove_core = PRU
+				add_core = NGF
+			}
+		any_country = {
+			limit = { 
+				ai = yes 
+				primary_culture = german
+				is_substate = no
+				capital_scope = { is_core = GER }
+				OR = {
+					is_vassal = no
+					vassal_of = THIS
+				}
+				in_sphere = THIS
+			}
+			annex_to = THIS
+		}
+		random_country = {
+			limit = {
+				ai = yes 
+				primary_culture = south_german
+				is_substate = no
+				capital_scope = { is_core = GER }
+				is_vassal = no
+				}
+			change_tag = SGF
+		}
+		any_country = {
+			limit = {
+				ai = yes 
+				primary_culture = south_german
+				is_substate = no
+				capital_scope = { is_core = GER }
+				OR = {
+					is_vassal = no
+					vassal_of = THIS
+				}
+			}
+			annex_to = SGF
+		}
+			relation = { who = SGF value = 400 }
+			diplomatic_influence = { who = SGF value = 100 }
+			create_alliance = SGF
+			random_country = { limit = { exists = yes OR = { tag = AUS tag = KUK } } relation = { who = SGF value = 100 }  diplomatic_influence = { who = SGF value = 50 } }
+		FRA_412 = { add_core = GER }
+		any_pop = {
+				limit = { is_culture_group = germanic }
+				dominant_issue = {
+					factor = 0.1
+					value = jingoism
+				}
+			}
+		SGF = { 
+			any_pop = {
+				limit = { is_culture_group = germanic }
+				dominant_issue = {
+					factor = 0.1
+					value = jingoism
+				}
+			}
+		}
+		ai_chance = { factor = 0.80 }
+	}
+}
+
+#Germany LR Normalization
+country_event = {
+	id = 33040
+	title = "EVTNAME33040"
+	desc = "EVTDESC33040"
+	picture = "german_rhine"
+
+	trigger = {
+		OR = {
+			tag = GER
+			tag = NGF
+			tag = SGF
+			tag = AUS
+			tag = KUK
+		}
+		owns = 549
+		total_pops = 13000000
+		year = 1895
+	}
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = { months = 24 }
+	
+	option = {
+		name = "EVT33040OPTA"
+		GER = { all_core = { limit = { life_rating = 40  } life_rating = -5 } }
+	}
+}
+
+#Non Berlin-Munich germany picks a Capital
+country_event = {
+	id = 33042
+	title = "EVTNAME33042"
+	desc = "EVTDESC33042"
+	picture = "german_rhine"
+
+	trigger = {
+		tag = GER
+		NOT = { capital = 549 }
+		NOT = { capital = 599 }
+		owns = 549 #Berlin
+		owns = 528 #Hamburg
+		owns = 534 #Hanover
+		owns = 564 #Frankfurt
+	}
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = { months = 2 }
+	
+	option = {
+		name = "EVT33042OPTA" #Berlin
+		capital_scope = { any_pop = { consciousness = 2 } }
+		549 = { any_pop = { militancy = -1 } }
+		capital = 549
+		ai_chance = { factor = 90 }
+	}
+	
+	option = {
+		name = "EVT33042OPTB" #Hamburg
+		capital_scope = { any_pop = { consciousness = 2 } }
+		528 = { any_pop = { militancy = -1 } }
+		capital = 528
+		ai_chance = { factor = 2 }
+	}
+	
+	option = {
+		name = "EVT33042OPTC" #Hanover
+		capital_scope = { any_pop = { consciousness = 2 } }
+		534 = { any_pop = { militancy = -1 } }
+		capital = 534
+		ai_chance = { factor = 2 }
+	}
+	
+	option = {
+		name = "EVT33042OPTD" #Frankfurt
+		capital_scope = { any_pop = { consciousness = 2 } }
+		564 = { any_pop = { militancy = -1 } }
+		capital = 564
+		ai_chance = { factor = 2 }
+	}
+	
+	option = {
+		name = "EVT33042OPTE" #Don't change
+		ai_chance = { factor = 2 }
+	}
+}
+
+country_event = {
+
+	id = 330006
+	title = "Hitler's rise to power"
+	desc = "EVTDESC330006"
+	picture = "nazi"
+	
+	fire_only_once = yes
+
+	trigger = {
+		tag = GER
+		year = 1929
+		NOT = { government = fascist_dictatorship }
+		NOT = { year = 1931 }
+		NOT = { OR = { has_country_flag = hitlerism
+				has_country_flag = semi_hitlerism
+				has_country_flag = none_hitlerism }}			
+	}
+	
+	mean_time_to_happen = {
+		months = 2
+	}
+
+	option = {
+		name = "Let them do their job"
+		set_country_flag = hitlerism
+        any_pop = {
+        	ideology = {
+        		value = fascist
+        		factor = 0.5
+        	}
+        	consciousness = 5
+        }
+	ai_chance = { factor = 1 }
+   	}
+
+	option = {
+		name = "We must be suspicious"
+		set_country_flag = semi_hitlerism
+		any_pop = {
+			ideology = {
+				value = fascist
+				factor = 0.1
+			}
+			scaled_militancy = {
+				ideology = fascist
+				factor = 2
+			}
+		}
+	ai_chance = { factor = 0 }
+	}
+
+	option = {
+		name = "Another war will lead Germany to disaster"
+		set_country_flag = none_hitlerism
+		any_pop = {
+			scaled_militancy = {
+				ideology = fascist
+				factor = 5
+			}
+		}
+	ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+
+	id = 330007
+	title = "Nazi Supporters"
+	desc = "EVTDESC330007"
+	picture = "hitler"
+	
+	fire_only_once = yes
+
+	trigger = {
+		tag = GER
+		year = 1929
+		NOT = {
+			has_country_flag = none_hitlerism
+			has_country_flag = support_hitler
+			government = fascist_dictatorship
+			year = 1933
+		}
+		OR = {
+			has_country_flag = hitlerism
+			has_country_flag = semi_hitlerism
+		}
+	}
+
+	mean_time_to_happen =  {
+		months = 3
+
+		modifier = {
+			factor = 0.75 #increase likelihood to happen
+			has_country_flag = hitlerism
+		}
+
+		modifier = {
+			factor = 0.25 #increase likelihood to happen
+			has_country_flag = semi_hitlerism
+		}
+	}
+
+	option = {
+		name = "Oh Dear..."
+		set_country_flag = support_hitler
+        any_pop = {
+        	ideology = {
+        		value = fascist
+        		factor = 0.5
+        	}
+        	consciousness = 2
+        }
+    }
+}
+
+country_event = {
+
+	id = 330008
+	title = "Reichstagsbrand"
+	desc = "EVTDESC330008"
+	picture = "brennender_Reichstag"
+	
+	fire_only_once = yes
+
+	trigger = {
+		tag = GER
+		year = 1933
+		NOT = { year = 1936 }
+		NOT = { government = fascist_dictatorship }
+		OR = { has_country_flag = hitlerism
+			has_country_flag = support_hitler
+		}
+		ruling_party_ideology = fascist
+	}
+
+	mean_time_to_happen =  {
+		months = 1
+	}
+
+	option = {
+		name = "Signature of Reichstag Fire Decree."
+		set_country_flag = hitler_in_government
+		country_event = 60030
+	ai_chance = { factor = 1 }        
+    	}
+
+	option = {
+		name = "We will look for the suspects behind the incident."
+		any_pop = {
+			scaled_militancy = {
+				ideology = fascist
+				factor = 8
+			}
+		}
+	ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+
+	id = 330009
+	title = "The Tripartite Pact"
+	desc = "EVTDESC330009"
+	picture = "tripartite_pact"
+	
+	fire_only_once = yes
+
+	trigger = {
+		tag = GER
+		year = 1940
+		governent = fascist_dictatorship
+		RUS = { government = proletarian_dictatorship }
+		ITA = { government = fascist_dictatorship }
+		JAP = { government = fascist_dictatorship }
+		NOT = { has_global_flag = tripartite_pact }
+		
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+
+	option = {
+		name = "Request the Alliance."
+		set_global_flag = tripartite_pact
+		add_country_modifier = {
+		name = axis_member
+		duration = 5000
+		
+		}
+		set_global_flag = axis
+	
+	ai_chance = { factor = 1 }        
+    	}
+
+	option = {
+		name = "We do not need them."
+	ai_chance = { factor = 0 }
+	}
+}
+
+country_event = 
+{
+
+	id = 3300040
+	title = "Alliance with the germans?"
+	desc = "EVTDESC33040"
+	picture = "tripartite_pact"
+	
+	fire_only_once = yes
+
+	trigger = {
+	
+	has_global_flag = tripartite_pact
+	
+	}
+	
+	option = {
+	
+		name = "We accept"
+		add_country_modifier = {
+		name = axis_member
+		duration = 5000
+		
+		}
+		create_alliance = GER
+		relation = { who = GER value = 200 }
+	
+	ai_chance = { factor = 1 }        
+    	}
+
+	option = {
+		name = "We do not need them."
+	ai_chance = { factor = 0 }
+	}
+}
+
+#Option Agreement - Sucess
+country_event = {
+
+	id = 3300106
+	title = "EVTNAME3300106"
+	desc = "EVTDESC3300106"
+	picture = "greatpowers"
+	
+	is_triggered_only = yes
+
+	option = {
+		name = "EVT3300106OPTA"
+		
+		735 = { 
+			poor_strata = {
+				limit = {
+					has_pop_culture = german
+				}
+			move_pop = 612
+			}
+	ai_chance = { factor = 1 }        
+    	}
+	}
+}
+
+country_event = {
+
+	id = 330010
+	title = "Italy accept our request"
+	desc = "After our demand for a concentration camp in Bozen, Italy decide to accept our request."
+	picture = "greatpowers"
+	
+	is_triggered_only = yes
+
+	option = {
+		name = "Great."
+		add_country_modifier = {
+				name = durchgangslager_bozen
+				duration = 3650
+			}
+	ai_chance = { factor = 1 }        
+    	}
+}
+
+#Molotov–Ribbentrop Pact
+country_event = {
+	id = 330011
+	title = "Molotov-Ribbentrop Pact"
+	desc = "EVTDESC325467"
+	picture = "nazi_soviet_pact"
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Sign the Treaty."
+		prestige = 50
+	relation = { who = RUS value = 100 }
+	set_country_flag = nazi_soviet_pact
+
+	ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "Refuse the Treaty."
+		prestige = -50
+		relation = { who = RUS value = -100 }
+		ai_chance = { factor = 0 }
+	}
+
+}
+
+#Discovery of nuclear fission
+country_event = {
+
+	id = 330012
+	title = "EVTNAME330012" 
+	desc = "EVTDESC330012"
+	picture = "ernest_rutherford_invention"
+	major = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		has_global_flag = ernest_rutherford_invention
+		year = 1938
+		tag = GER		
+		NOT = { has_global_flag = nuclear_fission }
+	}
+		
+	mean_time_to_happen = { months = 2 }
+	
+	
+	option = {
+		name = "Great discovery!"
+		prestige = 30
+		set_global_flag = nuclear_fission
+		ai_chance = { factor = 1 }
+	}
+
+}
+
+#Nuremberg trials
+country_event = {
+
+	id = 330013
+	title = "EVTNAME330013" #Nuremberg trials
+	desc = "EVTDESC330013"
+	picture = "nuremberg_trials"
+	major = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		tag = GER
+		government = fascist_dictatorship
+
+		OR = {
+			has_country_flag = ultimatum_accepted
+			has_country_flag = dismantling_treaty
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = "EVT330013OPTA" #Condemn the Nazis!
+		set_country_flag = nuremberg_trials
+		country_event = 60050
+		ruling_party_ideology = conservative
+		political_reform = wealth_voting
+		political_reform = appointed
+		political_reform = free_press
+		political_reform = non_secret_ballots
+		political_reform = non_socialist
+		any_pop = {
+        		ideology = {
+        			value = fascist
+        			factor = -0.4
+        		}
+		}
+		any_pop = {
+        		ideology = {
+        			value = conservative
+        			factor = 0.2
+        		}
+        		consciousness = 2
+		}
+	ai_chance = { factor = 1 }
+	}
+}
+
+country_event = {
+
+	id = 330014
+	title = "EVTNAME330014" #Czechoslovakia didn't accept the Slovak independence
+	desc = "EVTDESC330014"
+	picture = "czechoslovakia_invasion"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "It's time to teach them a lesson!"
+		war = {
+			target = CZH
+			attacker_goal = {
+				casus_belli = conquest_any
+			}
+			defender_goal = {
+				casus_belli = status_quo
+			}
+			call_ally = yes
+		}
+
+		ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "We will respect their decision."
+		badboy = -3
+		prestige = 20
+
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+
+	id = 330015
+	title = "EVTNAME330015" #Czech Republic didn't accept our demands for submission
+	desc = "EVTDESC330015"
+	picture = "czechoslovakia_invasion"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "It's time to teach them a lesson!"
+		casus_belli = {
+			target = BOH
+			type = make_puppet
+			months = 24
+		}
+		war = {
+			target = BOH
+			attacker_goal = {
+				casus_belli = make_puppet
+			}
+			defender_goal = {
+				casus_belli = status_quo
+			}
+		}
+
+		ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "We will respect their decision."
+		badboy = -3
+		prestige = 20
+
+		ai_chance = { factor = 0 }
+	}
+}
+
+#Our plans for France failed
+country_event = {
+
+	id = 330016
+	title = "EVTNAME330016" #Our plans in France failed
+	desc = "EVTDESC330016"
+	picture = "petain_hitler"
+
+	fire_only_once = yes
+	
+	trigger = {
+		tag = GER
+		war = no
+		has_global_flag = german_vichy_france
+		OR = {
+			has_country_modifier = great_war
+			has_country_modifier = great_war2
+			has_country_modifier = great_war3
+			has_country_flag = in_great_war
+			has_country_flag = ultimatum_accepted
+			has_country_flag = dismantling_treaty
+		}
+		OR = {
+			has_country_flag = ultimatum_accepted
+			has_country_flag = dismantling_treaty
+		}
+		OR = {
+			truce_with = RUS
+			truce_with = USA
+			truce_with = ENG
+			truce_with = FRA
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = "EVT330016OPTA" #We can not do anything for this.
+		clr_global_flag = german_vichy_france
+		prestige = -75
+	ai_chance = { factor = 1 }
+	}
+}
+
+#Blitzkrieg
+country_event = {
+
+	id = 330017
+	title = "EVTNAME330017" #Blitzkrieg
+	desc = "EVTDESC330017"
+	picture = "blitzkrieg"
+
+	fire_only_once = yes
+	
+	trigger = {
+		tag = GER
+		year = 1935
+	
+}	
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = "EVT330017OPTA" #Deutschland ist die uber alles!
+			add_country_modifier = {
+				name = blitzkrieg
+				duration = 1980
+			}
+		prestige = 45
+	ai_chance = { factor = 1 }
+			}
+		}
+	
+
+############################# Invasion of Poland ############
+country_event = {
+
+	id=3300041
+	title = "EVTNAME3300041" #The Polish Refused our Ultimatum!
+	desc = "EVTDESC3300041"
+	picture = "wehrmacht"
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = GER
+		has_country_flag = poland_nazi_claimed
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {
+	
+		name = "EVT3300041OPTA" #Poland has sealed its fate
+			
+			casus_belli = {
+				target = POL
+				type = conquest
+				months = 20
+			}
+			
+			war = {
+				target = POL
+				attacker_goal = {
+					casus_belli = conquest
+				}
+
+				defender_goal = {
+					casus_belli = casus_belli
+				}
+				call_ally = yes
+			}
+			
+			set_global_flag = germany_invades_poland
+			ai_chance = { factor = 1 }
+			
+	}
+	
+	option = {
+	
+		name = "EVT3300041OPTB" #Let diplomacy prevail
+		
+		any_owned = {
+			limit = { 
+				owned_by = POL
+				}
+			remove_core = THIS
+			prestige = -50
+			}
+		
+			ai_chance = { factor = 0 }
+			}
+	
+	}
+	
+	#Capitulation of Poland
+	country_event = {
+	
+	id = 3300052
+	title = "EVTNAME3300052" # It's the end
+	desc = "EVTDESC3300052"
+	picture = "polish_capitulation"
+	
+	fire_only_once = yes
+	
+	trigger = {
+	tag = POL
+	POL = {
+		war_with = GER
+		war_with = RUS
+		war_score = -55
+		}
+	}
+	
+	mean_time_to_happen = {	
+		days = 1
+	}
+	
+	option = {
+	
+	name = "EVT3300052OPTA"
+	
+	end_war = RUS
+	end_war = GER
+
+	any_greater_power = {
+		limit = {
+			relation = { who = POL value = 100 }
+			NOT = { tag = GER }
+			NOT = { tag = RUS }
+		}
+		country_event = 3300043
+	}
+
+	RUS = {country_event = 3400054}
+	GER = {country_event = 3300053}
+	
+	set_global_flag = poland_partition_ww2
+	
+	ai_chance = { factor = 1 }	
+	}		
+	
+	option = {
+	
+	name = "EVT3300052OPTB"
+	
+	militancy = -5
+	
+	any_pop = {
+			dominant_issue = {
+				factor = 0.20
+				value = jingoism
+			}
+		}
+		
+		war_exhaustion = 50
+		ai_chance = { factor = 0 }
+	}
+}
+
+# German Poland
+country_event = {
+
+	id = 3300053
+	title = "EVTNAME3300053"
+	desc = "EVTDESC3300053"
+	picture = "german_russo_poland"
+	
+	fire_only_once = yes
+
+	is_triggered_only = yes
+	
+	option = {
+	
+		name = "EVT3300053OPTA"
+		
+		685 = {
+			secede_province = GER
+		} 
+			
+		690 = {
+			secede_province = GER
+		}
+			
+		691 = {
+			secede_province = GER
+		}
+		
+		694 = {
+			secede_province = GER
+		}
+			
+		699 = {
+			secede_province = GER
+		}
+			
+		700 = {
+			secede_province = GER
+		}
+			
+		701 = {
+			secede_province = GER
+		}
+
+		703 = {
+			secede_province = GER
+		}
+
+		704 = {
+			secede_province = GER
+		}
+
+		705 = {
+			secede_province = GER
+		}
+			
+		708 = {
+			secede_province = GER
+		}
+			
+		706 = {
+			secede_province = GER
+		}
+			
+		709 = {
+			secede_province = GER
+		}
+		
+		710 = {
+			secede_province = GER
+		}
+
+		711 = {
+			secede_province = GER
+		}
+
+		712 = {
+			secede_province = GER
+		}	
+
+		713 = {
+			secede_province = GER
+		}
+
+		714 = {
+			secede_province = GER
+		}
+
+		715 = {
+			secede_province = GER
+		}
+
+		716 = {
+			secede_province = GER
+		}
+			
+		717 = {
+			secede_province = GER
+		}
+			
+		2584 = {
+			secede_province = GER
+		}
+
+		GER = {inherit = POL}	
+	}
+}
+	
+####################### Invasion of Benelux ########################
+country_event = {
+
+	id=3300044
+	title = "EVTNAME3300044" #The Reich marchs West
+	desc = "EVTDESC3300044"
+	picture = "benelux_invasion"
+	
+	fire_only_once = yes
+	
+	
+	trigger = {
+		tag = GER
+		has_country_flag = plans_west
+	
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {
+	
+		name = "EVT3300044OPTA" #The Reich turns West
+
+			# Give Germany conquest casus_belli and declare war on any neighbor owning Amsterdam, Brussels, or Luxembourg
+			any_neighbor_country = {
+				limit = {
+					OR = {
+						owns = 375 # Amsterdam
+						owns = 387 # Brussels
+						owns = 397 # Luxembourg
+					}
+					exists = yes
+				}
+				casus_belli = {
+					target = THIS
+					type = conquest
+					months = 20
+				}
+				country_event = 38000 # Send the event about the invasion to the countries
+			}
+
+			set_global_flag = germany_invades_benelux	
+			ai_chance = { factor = 1 }
+	}
+	
+	
+}
+
+#German Troops Crossing the Border
+country_event = {
+
+	id = 38000
+	title = "EVTNAME38000" #German Troops Crossing the Border
+	desc = "EVTDESC38000"
+	picture = "benelux_invasion"
+	
+	fire_only_once = yes
+	
+	trigger = {
+			tag = GER
+			has_global_flag = germany_invades_benelux
+			OR = {
+				controls = 375
+				controls = 387
+				controls = 397
+			}
+			war_with = BEL
+			war_with = NET
+			war_with = LUX			
+			}	
+			
+	mean_time_to_happen = {
+		days = 1
+	}
+		
+	option = {
+		name = "EVT38000OPTA" #We are going to fight untill the end!
+		GER = {
+			casus_belli = {
+				target = THIS
+				type = conquest
+				months = 20
+			}
+
+			war = {
+				target = THIS
+				attacker_goal = {
+					casus_belli = conquest
+				}
+				defender_goal = {
+					casus_belli = status_quo
+				}
+				call_ally = no
+			}	
+		}
+		ai_chance = {factor = 1}
+	}
+
+	option = {
+		name = "EVT38000OPTB" #No more war to our people...
+		any_pop = {
+			militancy = 5
+			consciousness = 5
+		}
+		GER = {
+			create_vassal = THIS
+			diplomatic_influence = {
+				who = THIS value = 300
+			}
+		}
+		ai_chance = {factor = 0}
+	}
+	
+}
+			
+
+
+#We Have ocuppied Bruxels
+country_event = {
+
+	id = 3300046
+	title = "EVTNAME3300047" #We have capture its capital!
+	desc = "EVTDESC3300047"
+	picture = "capital_capitulation"
+	
+	fire_only_once = yes
+	
+	trigger = {
+			tag = GER
+			controls = 387
+			war_with = BEL			
+			}	
+			
+	mean_time_to_happen = {
+		days = 1
+	}
+		
+	option = {
+		name = "EVT3300047OPTA"
+
+		388 = {
+			secede_province = GER
+		}
+		393 = {
+			secede_province = GER
+		}
+		389 = {
+			secede_province = GER
+		}
+		394 = {
+			secede_province = GER
+		}
+		387 = {
+			secede_province = GER
+		}
+		390 = {
+			secede_province = GER
+		}
+		391 = {
+			secede_province = GER
+		}
+		395 = {
+			secede_province = GER
+		}
+		392 = {
+			secede_province = GER
+		}
+		398 = {
+			secede_province = GER
+		}
+		396 = {
+			secede_province = GER
+		}
+		
+		end_war = BEL
+		
+		
+		
+		ai_chance = {factor = 1}
+			set_global_flag = belgian_government_in_congo
+			BEL = { country_event = 3300048 }
+	}
+			
+	}
+
+#We Have ocuppied Amsterdam
+country_event = {
+
+	id = 3300047
+	title = "EVTNAME3300047" #We have capture its capital!
+	desc = "EVTDESC3300047"
+	picture = "capital_capitulation"
+	
+	fire_only_once = yes
+	
+	trigger = {
+			tag = GER
+			controls = 375
+			war_with = NET			
+			}	
+			
+	mean_time_to_happen = {
+		days = 1
+	}
+		
+	option = {
+		name = "EVT3300047OPTA"
+
+		375 = {
+			secede_province = GER
+		}
+		376 = {
+			secede_province = GER
+		}
+		377 = {
+			secede_province = GER
+		}
+		378 = {
+			secede_province = GER
+		}
+		379 = {
+			secede_province = GER
+		}
+		380 = {
+			secede_province = GER
+		}
+		381 = {
+			secede_province = GER
+		}
+		382 = {
+			secede_province = GER
+		}
+		383 = {
+			secede_province = GER
+		}
+		384 = {
+			secede_province = GER
+		}
+		385 = {
+			secede_province = GER
+		}
+		386 = {
+			secede_province = GER
+		}
+		
+		
+		end_war = NET
+		
+		
+		ai_chance = {factor = 1}
+			set_global_flag = dutch_capitulation
+	}
+			
+	}
+	
+############################### COUNTRY HAVE JOINED AXIS ################
+	country_event = {
+
+	id=3300051
+	title = "EVTNAME3300051" #The country have joined the Axis
+	desc = "EVTDESC3300051"
+	picture = "tripartite_pact"
+	
+	allow_multiple_instances = yes
+	is_triggered_only = yes
+	trigger = {
+		
+		THIS = {has_country_modifier = axis_member}
+	
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {
+	
+		name = "EVT3300051OPTA" #Good Call!
+
+	}
+	
+	
+}
+
+######################### DANISH CAPITULATION ###########################
+
+country_event = {
+
+	id=3300064
+	title = "EVTNAME3300064" #The German Operation in the North
+	desc = "EVTDESC3300064"
+	picture = "capital_capitulation"
+	
+	is_triggered_only = yes
+	
+	option = {
+	
+		name = "EVT3300064OPTA" #It's better to collaborate
+		
+		GER = {
+			create_alliance = DEN
+			create_vassal = DEN
+			
+			diplomatic_influence = {
+			
+				who = DEN value = 400
+			}
+		}
+		
+		DEN = {
+		governent = fascist_dictatorship
+		
+		relation = {
+		
+		who = GER value = 400
+		
+			}
+		}
+		ai_chance = {factor = 1}
+	}
+	
+	option = {
+	
+		name = "EVT3300064OPTB" #We will fight untill the end!
+		
+		GER = {
+		
+		casus_belli = {
+				target = DEN
+				type = conquest
+				months = 20
+			}
+			war = {
+			target = DEN
+			attacker_goal = {
+				casus_belli = conquest
+							}
+			
+			defender_goal = {
+				casus_belli = dismantle_cb
+							}
+			call_ally = no
+				}
+		}
+		ai_chance = {factor = 0}
+	}
+	
+	
+}
+
+######################### OPERATION SEA LION ###########################
+
+#Choose the Next City
+country_event = {
+	id=3300066
+	title = "EVTNAME3300066" #The German Operation in the North
+	desc = "EVTDESC3300066"
+	picture = "battle_of_britain"
+	
+	trigger = {
+	
+	has_country_flag = cities_targeted
+	war_with = ENG
+	
+	ENG = {
+				all_core = {
+
+				NOT = {
+					has_province_modifier = luftwaffe_bombing
+					has_province_modifier = failed_luftwaffe_bombing
+				}
+				
+	
+			}
+		}
+	}
+	
+	mean_time_to_happen = {
+	
+	days = 1
+	
+	}
+
+	option = {
+	
+	name = "EVT3300066OPTA" #London
+	
+		300 = { 
+		
+			add_province_modifier = {
+				name = luftwaffe_bombing
+				duration = 25
+			}
+
+			owner = {country_event = 3300084}
+			
+			}
+	}
+
+	option = {
+	
+	name = "EVT3300066OPTB" #Liverpool
+	
+		277 = { 
+		
+			add_province_modifier = {
+					name = luftwaffe_bombing
+					duration = 25
+				}
+				
+			owner = {country_event = 3300084}
+		
+		}
+	}
+		
+	option = {
+	
+	name = "EVT3300066OPTC" #Manchester
+		
+			278 = { 
+		
+			add_province_modifier = {
+					name = luftwaffe_bombing
+					duration = 25
+				}
+				
+			owner = {country_event = 3300084}
+		
+		}
+	}
+	
+
+	option = {
+	
+	name = "EVT3300066OPTD" #Birmingham 
+	
+		284 = { 
+		
+			add_province_modifier = {
+					name = luftwaffe_bombing
+					duration = 25
+				}
+				
+			owner = {country_event = 3300084}
+		
+		}
+
+	}	
+	option = {
+	
+	name = "EVT3300066OPTE" #Coventry 
+
+		287 = {
+		
+		add_province_modifier = {
+				name = luftwaffe_bombing
+				duration = 25
+			}
+		
+		owner = {country_event = 3300084}
+			
+		}
+
+	}		
+}
+
+#Our mission was a huge sucess!
+country_event = {
+
+id = 3300080
+title = "EVTNAME3300080"
+desc = "EVTDESC3300080"
+picture = "luftwaffe_victory"
+
+is_triggered_only = yes
+
+option = {
+
+	name = "EVT3300080OPTA" # Our bombers have laid waste to the enemy! Victory is within our Reich!
+
+		ENG = {
+				any_owned = {
+				limit = {
+				
+					has_province_modifier = luftwaffe_bombing
+				
+				}
+				any_pop = { reduce_pop = 0.97 }
+				infrastructure = -2
+			}
+		}
+
+}
+}
+
+#Our mission was sucessful!
+country_event = {
+
+id = 3300081
+title = "EVTNAME3300081"
+desc = "EVTDESC3300081"
+picture = "luftwaffe_victory"
+
+is_triggered_only = yes
+
+option = {
+
+	name = "EVT3300081OPTA" # Our bombers have laid waste to the enemy! Victory is within our Reich!
+
+		ENG = {
+				any_owned = {
+				limit = {
+				
+					has_province_modifier = luftwaffe_bombing
+				
+				}
+				any_pop = { reduce_pop = 0.98 }
+				infrastructure = -1
+			}
+		}
+
+}
+}
+
+#Our mission caused some damage
+country_event = {
+
+id = 3300082
+title = "EVTNAME3300082"
+desc = "EVTDESC3300082"
+picture = "luftwaffe_victory"
+
+is_triggered_only = yes
+
+option = {
+
+	name = "EVT3300082OPTA" # Our bombers have laid waste to the enemy! Victory is within our Reich!
+
+		ENG = {
+				any_owned = {
+				limit = {
+				
+					has_province_modifier = luftwaffe_bombing
+				
+				}
+				any_pop = { reduce_pop = 0.99 }
+				
+			}
+		}
+
+}
+}
+
+#Our mission was failed!
+country_event = {
+
+id = 3300083
+title = "EVTNAME3300083"
+desc = "EVTDESC3300083"
+picture = "luftwaffe_damaged"
+
+is_triggered_only = yes
+
+option = {
+
+	name = "EVT3300083OPTA" # Our bombers have laid waste to the enemy! Victory is within our Reich!
+
+		ENG = {
+				any_owned = {
+				limit = {
+				
+					has_province_modifier = luftwaffe_bombing
+				
+				}
+			remove_province_modifier = luftwaffe_bombing
+			add_province_modifier = {
+				name = failed_luftwaffe_bombing
+				duration = 25
+			}
+			}
+		}
+	prestige = -5
+}
+}
+####################### SEA LION - PORTS #######################
+
+#Choose the Next Port
+country_event = {
+	id=3300085
+	title = "EVTNAME3300085" #The German Operation in the North
+	desc = "EVTDESC3300085"
+	picture = "kanalkrieg"
+	
+	trigger = {
+	
+	has_country_flag = channel_targeted
+	war_with = ENG
+	
+	ENG = {
+				all_core = {
+
+				NOT = {
+					has_province_modifier = luftwaffe_bombing
+					has_province_modifier = failed_luftwaffe_bombing
+				}
+				
+	
+			}
+		}
+	}
+	
+	mean_time_to_happen = {
+	
+	days = 0
+	
+	}
+
+	option = {
+	
+	name = "EVT3300085OPTA" #Southampton
+	
+		303 = { 
+		
+			add_province_modifier = {
+				name = luftwaffe_bombing
+				duration = 25
+			}
+
+			owner = {country_event = 3300090}
+			
+			}
+			
+			treasury = -3500
+			steel = -30
+			aeroplanes = -5
+			oil = -20
+	}
+
+	option = {
+	
+	name = "EVT3300085OPTB" #Liverpool
+	
+		277 = { 
+		
+		add_province_modifier = {
+				name = luftwaffe_bombing
+				duration = 25
+			}
+		
+		owner = {country_event = 3300090}
+		
+			}
+			
+			treasury = -3500
+			steel = -30
+			aeroplanes = -5
+			oil = -20
+}
+		
+	option = {
+	
+	name = "EVT3300085OPTC" #Plymouth
+		
+		299 = { 
+		
+		add_province_modifier = {
+				name = luftwaffe_bombing
+				duration = 25
+			}
+		
+		owner = {country_event = 3300090}
+		
+			}
+			
+		treasury = -3500
+			steel = -30
+			aeroplanes = -5
+			oil = -20
+		
+}
+	
+
+	option = {
+	
+	name = "EVT3300085OPTD" #Ipswich 
+	
+		292 = { 
+		
+		add_province_modifier = {
+				name = luftwaffe_bombing
+				duration = 25
+			}
+			
+		owner = {country_event = 3300090}
+		
+		}
+		
+	treasury = -3500
+			steel = -30
+			aeroplanes = -5
+			oil = -20
+
+}	
+	option = {
+	
+	name = "EVT3300085OPTE" #Wales 
+	
+		273 = { 
+		
+		add_province_modifier = {
+				name = luftwaffe_bombing
+				duration = 25
+			}
+		
+		owner = {country_event = 3300090}
+		
+		}
+		
+	treasury = -3500
+			steel = -30
+			aeroplanes = -5
+			oil = -20
+
+}		
+}
+
+#Our mission was a huge sucess!
+country_event = {
+
+id = 3300086
+title = "EVTNAME3300086"
+desc = "EVTDESC3300086"
+picture = "luftwaffe_victory"
+
+is_triggered_only = yes
+
+option = {
+
+	name = "EVT3300086OPTA" # Our bombers have laid waste to the enemy! Victory is within our Reich!
+
+		ENG = {
+				any_owned = {
+				limit = {
+				
+					has_province_modifier = luftwaffe_bombing
+				
+				}
+				naval_base = -3
+			}
+		}
+
+}
+}
+
+#Our mission was sucessful!
+country_event = {
+
+id = 3300087
+title = "EVTNAME3300087"
+desc = "EVTDESC3300087"
+picture = "luftwaffe_victory"
+
+is_triggered_only = yes
+
+option = {
+
+	name = "EVT3300087OPTA" # Our bombers have laid waste to the enemy! Victory is within our Reich!
+
+		ENG = {
+				any_owned = {
+				limit = {
+				
+					has_province_modifier = luftwaffe_bombing
+				
+				}
+				naval_base = -2
+			}
+		}
+
+}
+}
+
+#Our mission caused some damage
+country_event = {
+
+id = 3300088
+title = "EVTNAME3300088"
+desc = "EVTDESC3300088"
+picture = "luftwaffe_victory"
+
+is_triggered_only = yes
+
+option = {
+
+	name = "EVT3300088OPTA" # Our bombers have laid waste to the enemy! Victory is within our Reich!
+
+		ENG = {
+				any_owned = {
+				limit = {
+				
+					has_province_modifier = luftwaffe_bombing
+				
+				}
+				naval_base = -1
+			}
+		}
+
+}
+}
+
+#Our mission was failed!
+country_event = {
+
+id = 3300089
+title = "EVTNAME3300089"
+desc = "EVTDESC3300089"
+picture = "luftwaffe_damaged"
+
+is_triggered_only = yes
+
+option = {
+
+	name = "EVT3300089OPTA" # Our bombers have laid waste to the enemy! Victory is within our Reich!
+
+		ENG = {
+				any_owned = {
+				limit = {
+				
+					has_province_modifier = luftwaffe_bombing
+				
+				}
+			remove_province_modifier = luftwaffe_bombing
+			add_province_modifier = {
+				name = failed_luftwaffe_bombing
+				duration = 25
+			}
+			}
+		}
+	aeroplanes = -10
+	prestige = -2
+}
+}
+
+####################### SEA LION - INFRASTRUCTURE #######################
+
+#Choose the Next Province
+country_event = {
+	id=3300091
+	title = "EVTNAME3300091" #The German Operation in the North
+	desc = "EVTDESC3300091"
+	picture = "strategic_bombing"
+	
+	trigger = {
+	
+	has_country_flag = bases_targeted
+	war_with = ENG
+	
+	ENG = {
+				all_core = {
+
+				NOT = {
+					has_province_modifier = luftwaffe_bombing
+					has_province_modifier = failed_luftwaffe_bombing
+				}
+				
+	
+			}
+		}
+	}
+	
+	mean_time_to_happen = {
+	
+	days = 0
+	
+	}
+
+	option = {
+	
+	name = "EVT3300091OPTA" #London
+	
+		300 = { 
+		
+			add_province_modifier = {
+				name = luftwaffe_bombing
+				duration = 25
+			}
+
+			owner = {country_event = 3300096}
+			
+			}
+			
+			treasury = -3500
+			steel = -30
+			aeroplanes = -5
+			oil = -20
+	}
+
+	option = {
+	
+	name = "EVT3300091OPTB" #Southampton
+	
+		303 = { 
+		
+		add_province_modifier = {
+				name = luftwaffe_bombing
+				duration = 25
+			}
+		
+		owner = {country_event = 3300096}
+		
+			}
+			
+			treasury = -3500
+			steel = -30
+			aeroplanes = -5
+			oil = -20
+}
+		
+	option = {
+	
+	name = "EVT3300091OPTC" #Plymouth
+		
+		299 = { 
+		
+		add_province_modifier = {
+				name = luftwaffe_bombing
+				duration = 25
+			}
+		
+		owner = {country_event = 3300096}
+		
+			}
+			
+		treasury = -3500
+			steel = -30
+			aeroplanes = -5
+			oil = -20
+		
+}
+	
+
+	option = {
+	
+	name = "EVT3300091OPTD" #Ipswich 
+	
+		292 = { 
+		
+		add_province_modifier = {
+				name = luftwaffe_bombing
+				duration = 25
+			}
+			
+		owner = {country_event = 3300096}
+		
+		}
+		
+	treasury = -3500
+			steel = -30
+			aeroplanes = -5
+			oil = -20
+
+}	
+	option = {
+	
+	name = "EVT3300091OPTE" #Edinburgh 
+	
+		269 = { 
+		
+		add_province_modifier = {
+				name = luftwaffe_bombing
+				duration = 25
+			}
+		
+		owner = {country_event = 3300096}
+		
+		}
+		
+	treasury = -3500
+			steel = -30
+			aeroplanes = -5
+			oil = -20
+
+}		
+}
+
+#Our mission was a huge sucess!
+country_event = {
+
+id = 3300092
+title = "EVTNAME3300092"
+desc = "EVTDESC3300092"
+picture = "luftwaffe_victory"
+
+is_triggered_only = yes
+
+option = {
+
+	name = "EVT3300086OPTA" # Our bombers have laid waste to the enemy! Victory is within our Reich!
+
+		ENG = {
+				any_owned = {
+				limit = {
+				
+					has_province_modifier = luftwaffe_bombing
+				
+				}
+				fort = -3
+				infrastructure = -3
+			}
+		}
+
+}
+}
+
+#Our mission was sucessful!
+country_event = {
+
+id = 3300093
+title = "EVTNAME3300093"
+desc = "EVTDESC3300093"
+picture = "luftwaffe_victory"
+
+is_triggered_only = yes
+
+option = {
+
+	name = "EVT3300087OPTA" # Our bombers have laid waste to the enemy! Victory is within our Reich!
+
+		ENG = {
+				any_owned = {
+				limit = {
+				
+					has_province_modifier = luftwaffe_bombing
+				
+				}
+				fort = -2
+				infrastructure = -2
+			}
+		}
+
+}
+}
+
+#Our mission caused some damage
+country_event = {
+
+id = 3300094
+title = "EVTNAME3300094"
+desc = "EVTDESC3300094"
+picture = "luftwaffe_victory"
+
+is_triggered_only = yes
+
+option = {
+
+	name = "EVT3300088OPTA" # Our bombers have laid waste to the enemy! Victory is within our Reich!
+
+		ENG = {
+				any_owned = {
+				limit = {		
+					has_province_modifier = luftwaffe_bombing
+				}
+				fort = -1
+				infrastructure = -1
+			}
+		}
+
+}
+}
+
+#Our mission was failed!
+country_event = {
+
+id = 3300095
+title = "EVTNAME3300095"
+desc = "EVTDESC3300095"
+picture = "luftwaffe_damaged"
+
+is_triggered_only = yes
+
+option = {
+
+	name = "EVT3300089OPTA" # Our bombers have laid waste to the enemy! Victory is within our Reich!
+
+		ENG = {
+				any_owned = {
+				limit = {
+				
+					has_province_modifier = luftwaffe_bombing
+				
+				}
+			remove_province_modifier = luftwaffe_bombing
+			
+			add_province_modifier = {
+				name = failed_luftwaffe_bombing
+				duration = 25
+			}
+			}
+		}
+	aeroplanes = -10
+	prestige = -2
+}
+}
+
+#Capitulation of the British Empire
+country_event = {
+
+	id=3900000
+	title = "EVTNAME3900000" #Peace Talks
+	desc = "EVTDESC3900000"
+	picture = "capital_capitulation"
+	
+	trigger = {
+		tag = GER
+		war_with = ENG
+		controls = 300
+	}
+	
+	option = {
+	
+		name = "EVT3900000OPTA" #We just want them out of the war
+		
+		ENG = {
+			any_country = {
+				limit = {
+					war_with = THIS
+				}
+			end_war = THIS
+		}
+		}
+		ai_chance = {factor = 70}
+	}
+	
+	option = {
+	
+		name = "EVT3900000OPTB" #Install a more friendly government
+		
+		badboy = 1
+
+		ENG = {
+
+			any_country = {
+				limit = {
+					war_with = THIS
+				}
+			end_war = THIS
+			}
+
+
+			relation = {
+				who = GER value = 400 
+			}
+		}
+		
+		ai_chance = {factor = 25}
+	}
+
+	option = {
+	
+		name = "EVT3900000OPTC" #Install a Reichkommisariat and seize the colonies
+
+		badboy = 10
+
+		ENG = {
+
+			any_country = {
+				limit = {
+					war_with = THIS
+				}
+			end_war = THIS
+			}
+		}
+
+		any_country = {
+			limit = {
+				vassal_of = ENG
+			}
+			country_event = 3900001
+		}
+
+		inherit = ENG
+		ai_chance = {factor = 5}
+	}
+}
+
+#Anexation of the British Puppets
+country_event = {
+
+	id=3900001
+	title = "EVTNAME3900001" #Peace Talks
+	desc = "EVTDESC3900001"
+	picture = "capital_capitulation"
+	
+	is_triggered_only = yes
+	
+	option = {
+	
+		name = "EVT3900000OPTA" #We must accept
+		
+			any_country = {
+				limit = {
+					war_with = THIS
+				}
+			end_war = THIS
+			}
+
+			GER = {
+				inherit = THIS
+			}
+		
+		ai_chance = {factor = 1}
+		}
+	
+		option = {
+		
+			name = "EVT3900000OPTB" #The Crown must not fall!
+
+			
+			
+			ai_chance = {factor = 0}
+		}
+}
+
+######################### BALKAN CAMPAING ###########################
+
+#Pro-Axis In Yuguslavia Couped
+country_event = {
+
+	id=3300069
+	title = "EVTNAME3300069" #The Regent Government in Yuguslavia
+	desc = "EVTDESC3300069"
+	picture = "1941_yuguslavia_coup"
+	
+	is_triggered_only = yes
+	
+	option = {
+	
+		name = "EVT3300069OPTA" #We'll launch a full operation right there!
+		
+		#German Invasion of Yuguslavia
+		ROM = {country_event = 3300057}
+		TUR = {country_event = 3300057}
+		casus_belli = {
+				target = YUG
+				type = conquest
+				months = 20
+			}
+			war = {
+			target = YUG
+			attacker_goal = {
+				casus_belli = conquest
+							}
+			
+			defender_goal = {
+				casus_belli = dismantle_cb
+							}
+			call_ally = yes
+			}
+		
+		
+		ai_chance = {factor = 1}
+	}
+	
+	option = {
+	
+		name = "EVT3300069OPTB" #Why we need more enemies?
+		
+		prestige = -20
+		
+		ai_chance = {factor = 0}
+	}
+}
+
+#The Invasion was a sucess!
+country_event = {
+
+	id=3300070
+	title = "EVTNAME3300070" #Our armies had triumphed over Yuguslavia!
+	desc = "EVTDESC3300070"
+	picture = "1941_yuguslavia_coup"
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = { days = 1 }
+	
+	trigger = {
+		tag = GER
+		war_with = YUG
+		
+		YUG = {
+			NOT = { controls = 794 }
+		}
+	}
+	option = {
+	
+		name = "EVT3300070OPTA" #Who can opose the great reich?!
+		
+		YUG = {
+		release = CRO
+		release = BOS
+		release = MON
+		}
+		
+		CRO = {
+			inherit = BOS
+			add_accepted_culture = bosniak
+		}
+		
+		diplomatic_influence = {	
+						who = CRO value = 400
+					}
+		create_alliance = CRO
+		create_vassal = CRO
+		
+		
+		#German Slovenia
+		767 = {
+			secede_province = GER
+		}
+		ITA = {country_event = 3300072}
+		HUN = {country_event = 3300073}
+		CRO = {country_event = 3300074}
+		BUL = {country_event = 3300075}
+		
+		YUG = {
+		release = SER
+		}
+		
+		diplomatic_influence = {	
+						who = SER value = 400
+					}
+		create_alliance = SER
+		create_vassal = SER
+		
+		end_war = YUG
+		
+		ITA = {
+			casus_belli = {
+				target = REB
+				type = conquest
+				months = 20
+			}
+			war = {
+			target = REB
+			attacker_goal = {
+				casus_belli = conquest
+			}
+			
+			defender_goal = {
+				casus_belli = status_quo
+			}
+			call_ally = yes
+		}
+		set_global_flag = axis_occupy_yuguslavia
+		ai_chance = {factor = 1}
+	}	
+}
+}
+
+#The Invasion was a sucess!
+country_event = {
+
+	id=3300077
+	title = "EVTNAME3300070" #Our armies had triumphed over Greece!
+	desc = "EVTDESC3300070"
+	picture = "greece_map"
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = { days = 1 }
+	
+	trigger = {	
+		tag = GER
+		war_with = GRE
+		GRE = {
+			NOT = { controls = 834 }
+		}
+	}
+	option = {
+	
+		name = "EVT3300070OPTA" #Who can opose the great reich?!
+		
+		821 = {secede_province = GER}
+		805 = {secede_province = GER}
+		822 = {secede_province = GER}
+		834 = {secede_province = GER}
+		
+		847 = {secede_province = GER}
+		848 = {secede_province = GER}
+		
+		BUL = {country_event = 3300078}
+		ITA = {country_event = 3300079}
+		
+		set_global_flag = axis_occupy_greece
+		ai_chance = {factor = 1}
+	}	
+}
+
+########################### OPERATION BARBAROSSA #################################
+#Invasion of USSR
+country_event = {
+
+	id=3400105
+	title = "EVTNAME3400105" #Launching of the Operation in the USSR
+	desc = "EVTDESC3400105"
+	picture = "blitzkrieg"
+	
+	major = yes
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "EVT3400105OPTA" #We'll launch a full operation right there!
+
+		#German Invasion of USSR
+		casus_belli = {
+			target = RUS
+			type = general_plan_ost
+			country = RKU
+			months = 20
+		}
+
+		war = {
+		target = RUS
+		attacker_goal = {
+			casus_belli = general_plan_ost
+		}
+		
+		defender_goal = {
+			casus_belli = dismantle_cb
+		}
+		call_ally = yes
+		}
+		
+		clr_country_flag = barbarosa_planning
+		set_global_flag = barbarossa_launched
+		set_country_flag = general_plan_ost
+
+		ai_chance = {factor = 1}
+	}	
+}
+
+country_event = {
+	id = 3400107
+	title = "EVTNAME3400107" #Operation Barbarossa Stalls
+	desc = "EVTDESC3400107"
+	picture = "blitzkrieg"
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = GER
+		has_global_flag = barbarossa_launched
+		NOT = { controls = 1412 } # Stalingrad
+		NOT = { controls = 1207 } # Leningrad
+		NOT = { controls = 1239 } # Moscow
+		NOT = { has_country_modifier = extended_mission }
+		war_with = RUS
+	}
+
+	mean_time_to_happen = {
+		months = 6
+	}
+
+	option = {
+		name = "EVT3400107OPTA" #The mission drags on...
+		add_country_modifier = {
+			name = extended_mission
+			duration = 120
+		}
+		prestige = -20
+		war_exhaustion = 10
+	}
+}
+
+country_event = {
+	id = 3400108
+	title = "EVTNAME3400108" #Russian Winter
+	desc = "EVTDESC3400108"
+	picture = "russian_winter"
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = GER
+		war_with = RUS
+		year = 1942
+		NOT = { year = 1943 }
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = "EVT3400108OPTA" #The harsh Russian winter sets in!
+		add_country_modifier = {
+			name = russian_winter
+			duration = 90
+		}
+		prestige = -10
+		war_exhaustion = 5
+	}
+}
+
+country_event = {
+	id = 3400109
+	title = "EVTNAME3400109" #kristallnacht
+	desc = "EVTDESC3400109"
+	picture = "kristallnacht"
+
+	trigger = {
+		tag = GER
+		has_global_flag = state_pogrom
+		NOT = { has_country_modifier = kristallnacht }
+	}
+
+	fire_only_once = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = "EVT3400109OPTA" #The mission drags on...
+		any_pop = { 
+			limit = { 
+				is_primary_culture = no
+				is_accepted_culture = no
+			} 
+			militancy = 8
+		}
+		add_country_modifier = { 
+			name = kristallnacht
+			duration = 1
+		}
+	}
+}
+
+###################################### OPERATION ACHSE ######################################
+#Invasion of USSR
+country_event = {
+
+	id = 3700002
+	title = "EVTNAME3700002" #Launching of the Operation in Italy
+	desc = "EVTDESC3700002"
+	picture = "cassibile"
+	
+	major = yes
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "EVT3700002OPTA" #We'll launch a full operation right there!
+		
+		#German Invasion of Italy
+		casus_belli = {
+			target = ITA
+			type = dismantle_cb
+			months = 20
+		}
+
+		war = {
+		target = ITA
+		attacker_goal = {
+			casus_belli = dismantle_cb
+		}
+		
+		defender_goal = {
+			casus_belli = dismantle_cb
+		}
+		call_ally = yes
+		}
+		
+		set_global_flag = operation_achse
+		ai_chance = {factor = 1}
+	}
+
+	option = {
+		name = "EVT3700002OPTB" #Let them be, we have enough fronts already!
+		
+		ai_chance = {factor = 0}
+	}	
+}
+
+############################################# GERMAN CLEANSING ##################################################
+
+#Invasion of USSR
+country_event = {
+
+	id = 4000001
+	title = "EVTNAME4000001" #Launching of the Operation in Italy
+	desc = "EVTDESC4000001"
+	picture = "cassibile"
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = GER
+		government = fascist_dictatorship
+		has_country_modifier = poland
+	}
+	
+	option = {
+		name = "EVT3700002OPTA" #We'll launch a full operation right there!
+		
+		#German Invasion of Italy
+		casus_belli = {
+			target = ITA
+			type = dismantle_cb
+			months = 20
+		}
+
+		war = {
+		target = ITA
+		attacker_goal = {
+			casus_belli = dismantle_cb
+		}
+		
+		defender_goal = {
+			casus_belli = dismantle_cb
+		}
+		call_ally = yes
+		}
+		
+		set_global_flag = operation_achse
+		ai_chance = {factor = 1}
+	}	
+}
+
+#Destroyed Province
+country_event = {
+	id = 4000001
+	title = "EVTNAME4000001"
+	desc = "EVTDESC4000001"
+	picture = "wehrmacht_burn_village"
+	
+	trigger = {
+		tag = GER
+		has_global_flag = germany_invades_poland
+		has_country_flag = nuremberg_laws_enacted
+	}
+	
+	mean_time_to_happen = {
+		days = 30
+	}
+	
+	option = {
+		name = "EVTOPTA4000001"
+
+		random_owned = {
+			limit = {
+				is_core = POL
+			}
+			any_pop = {
+				limit = {
+					NOT = { culture = german }
+				}
+				reduce_pop = 0.99
+			}
+		}
+	}	
+	
+	option = {
+		name = "EVTOPTB4000002"
+
+		soldiers = {
+			limit = {
+				ideology = fascism
+			}
+			militancy = 4
+			consciousness = 6
+		}
+	}
+}

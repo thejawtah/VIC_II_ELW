@@ -1,0 +1,47 @@
+#Troopship
+clipper_transport = {
+	icon = 6
+	naval_icon = 3
+	
+	sail = yes
+	
+	type = naval
+	sprite = Steam_Transport
+	unit_type = transport
+	transport = yes
+	floating_flag = no
+
+	#Core Abilities
+	priority = 25
+	max_strength = 100
+	default_organisation = 30
+	maximum_speed = 20
+	weighted_value = 1.0
+	can_build_overseas = yes
+
+
+	#Building Costs
+	build_time = 90
+	build_cost = {
+		steamer_convoy = 5
+		small_arms = 6
+		canned_food = 5
+	}
+	min_port_level = 0
+	limit_per_port = -1
+	supply_consumption_score = 1
+
+	supply_consumption = 1.0
+	supply_cost = {
+		steamer_convoy = 0.10
+		fuel = 0.1
+	}
+	
+	#Naval Abilties
+	hull = 20
+	gun_power = 1
+	fire_range = 1
+	evasion = 0.8
+	torpedo_attack = 1
+}
+

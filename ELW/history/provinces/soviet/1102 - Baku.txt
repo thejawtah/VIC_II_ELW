@@ -1,0 +1,12 @@
+owner = RUS
+controller = RUS
+add_core = RUS
+add_core = AZB
+trade_goods = grain
+life_rating = 35
+terrain = urban_baku
+1870.1.1 = { trade_goods = oil } 
+1912.10.7 = { railroad = 2 fort = 4 } 
+1920.5.5 = { owner = AZB controller = AZB } 
+1920.11.29 = { owner = RUS controller = RUS } 
+1936.1.1 = { railroad = 4 state_building = { level = 5 building = fuel_refinery upgrade = yes } } 

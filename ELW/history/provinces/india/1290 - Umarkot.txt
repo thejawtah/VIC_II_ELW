@@ -1,0 +1,10 @@
+owner = SIN
+controller = SIN
+add_core = PAK
+add_core = SIN
+add_core = HND
+trade_goods = tea
+life_rating = 32
+1861.1.1 = { owner = ENG controller = ENG } 
+1912.10.7 = { owner = HND controller = HND colonial = 0 } 
+1936.1.1 = { owner = BRJ controller = BRJ add_core = BRJ }

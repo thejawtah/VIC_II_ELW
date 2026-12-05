@@ -1,0 +1,471 @@
+jun 17, 2024 1:10:17 PM editor.Main main
+INFORMAÇÕES: Java version: 1.8.0_361
+jun 17, 2024 1:10:18 PM editor.Main main
+INFORMAÇÕES: Editor version: 0.9.12
+jun 17, 2024 1:10:18 PM editor.Main listMods
+INFORMAÇÕES: Checking for mods in C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod
+jun 17, 2024 1:10:18 PM editor.Main listMods
+INFORMAÇÕES: Mod: Historical Flavour Mod v1.27I; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\HFM.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/HFM
+jun 17, 2024 1:10:18 PM editor.Main listMods
+INFORMAÇÕES: Mod: Leaders Portraits; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\LDS.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/LDS
+jun 17, 2024 1:10:18 PM editor.Main listMods
+INFORMAÇÕES: Mod: Modern Warfare's; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\MW.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/MW
+jun 17, 2024 1:10:18 PM editor.Main listMods
+INFORMAÇÕES: Mod: New Era Mod 2.0; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\NEM 2.0.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/NEM 2.0
+jun 17, 2024 1:10:18 PM editor.Main listMods
+INFORMAÇÕES: Mod: New Era Mod; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\NEM.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/NEM
+jun 17, 2024 1:10:18 PM editor.Main listMods
+INFORMAÇÕES: Mod: POPs of Darkness; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\PDM.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/PDM
+jun 17, 2024 1:10:18 PM editor.Main listMods
+INFORMAÇÕES: Mod: Polar Armagedon; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\POL.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/POL
+jun 17, 2024 1:10:18 PM editor.Main listMods
+INFORMAÇÕES: Mod: Back to the Glory; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\Text Document of the Mod Beutiful.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/Back to the Glory MOD
+jun 17, 2024 1:10:18 PM editor.Main listMods
+INFORMAÇÕES: Mod: Mapas Bonitos; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\Text Document of the Mod.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/Mapas Bonitos
+jun 17, 2024 1:10:19 PM editor.Main listMods
+INFORMAÇÕES: Checking for mods in C:\Users\Usuário\Documents\Paradox Interactive\Victoria 2\mod
+jun 17, 2024 1:10:19 PM editor.Main listMods
+INFORMAÇÕES: Checking for mods in C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod
+jun 17, 2024 1:10:19 PM editor.Main listMods
+INFORMAÇÕES: Mod: Historical Flavour Mod v1.27I; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\HFM.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/HFM
+jun 17, 2024 1:10:19 PM editor.Main listMods
+INFORMAÇÕES: Mod: Leaders Portraits; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\LDS.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/LDS
+jun 17, 2024 1:10:19 PM editor.Main listMods
+INFORMAÇÕES: Mod: Modern Warfare's; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\MW.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/MW
+jun 17, 2024 1:10:19 PM editor.Main listMods
+INFORMAÇÕES: Mod: New Era Mod 2.0; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\NEM 2.0.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/NEM 2.0
+jun 17, 2024 1:10:19 PM editor.Main listMods
+INFORMAÇÕES: Mod: New Era Mod; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\NEM.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/NEM
+jun 17, 2024 1:10:19 PM editor.Main listMods
+INFORMAÇÕES: Mod: POPs of Darkness; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\PDM.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/PDM
+jun 17, 2024 1:10:19 PM editor.Main listMods
+INFORMAÇÕES: Mod: Polar Armagedon; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\POL.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/POL
+jun 17, 2024 1:10:19 PM editor.Main listMods
+INFORMAÇÕES: Mod: Back to the Glory; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\Text Document of the Mod Beutiful.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/Back to the Glory MOD
+jun 17, 2024 1:10:19 PM editor.Main listMods
+INFORMAÇÕES: Mod: Mapas Bonitos; file path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod\Text Document of the Mod.mod; mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/Mapas Bonitos
+jun 17, 2024 1:10:19 PM editor.Main listMods
+INFORMAÇÕES: Checking for mods in C:\Users\Usuário\Documents\Paradox Interactive\Victoria 2\mod
+jun 17, 2024 1:10:23 PM editor.Main$5 actionPerformed
+INFORMAÇÕES: **************************************************
+jun 17, 2024 1:10:23 PM editor.Main$5 actionPerformed
+INFORMAÇÕES: Loading Victoria 2: A House Divided. Mod: Polar Armagedon
+jun 17, 2024 1:10:23 PM editor.Main$5 actionPerformed
+INFORMAÇÕES: Game path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs
+jun 17, 2024 1:10:23 PM editor.Main$5 actionPerformed
+INFORMAÇÕES: Mod path: C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/POL
+jun 17, 2024 1:10:23 PM editor.Text processFilesCsv
+INFORMAÇÕES: Reading CSV text files
+jun 17, 2024 1:10:23 PM editor.Map loadData
+INFORMAÇÕES: Reading map data from C:\Victoria.II que eu talvez não tenha estragado\Victoria.II.v3.04.Incl.All.DLCs\mod/POL\map\default.map
+jun 17, 2024 1:10:24 PM editor.MapPanel initialize
+INFORMAÇÕES: Reading map from image...
+jun 17, 2024 1:10:25 PM editor.MapPanel initialize
+INFORMAÇÕES: Done in 1.781 ms.
+jun 17, 2024 1:10:25 PM editor.EditorUI setDataSource
+INFORMAÇÕES: Loading province history...
+jun 17, 2024 1:10:27 PM editor.EditorUI setDataSource
+INFORMAÇÕES: Done in 1.422 ms.
+jun 17, 2024 1:10:27 PM editor.EditorUI addFilters
+INFORMAÇÕES: Initializing mapmodes...
+jun 17, 2024 1:10:27 PM editor.EditorUI addFilters
+INFORMAÇÕES: Done in 515 ms.
+jun 17, 2024 1:10:27 PM editor.EditorUI$4 doInBackground
+INFORMAÇÕES: Checking for new versions
+jun 17, 2024 1:10:42 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:10:42 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:10:42 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:10:42 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:11:51 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:11:51 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:11:51 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:11:51 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:11:52 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:11:52 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:11:52 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:11:59 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:11:59 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:11:59 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:13:53 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 224,128,33
+jun 17, 2024 1:14:07 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:07 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:10 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:10 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:10 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:10 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:10 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:11 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:12 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:12 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:12 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:12 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:13 PM editor.Main lambda$main$0
+GRAVE: Uncaught exception
+java.lang.NullPointerException
+	at editor.EditorUI.lambda$flashCurrentProvinces$1(EditorUI.java:1043)
+	at java.util.stream.ReferencePipeline$3$1.accept(Unknown Source)
+	at java.util.ArrayList$ArrayListSpliterator.forEachRemaining(Unknown Source)
+	at java.util.stream.AbstractPipeline.copyInto(Unknown Source)
+	at java.util.stream.AbstractPipeline.wrapAndCopyInto(Unknown Source)
+	at java.util.stream.ReduceOps$ReduceOp.evaluateSequential(Unknown Source)
+	at java.util.stream.AbstractPipeline.evaluate(Unknown Source)
+	at java.util.stream.ReferencePipeline.collect(Unknown Source)
+	at editor.EditorUI.flashCurrentProvinces(EditorUI.java:1044)
+	at editor.EditorUI.doMouseClick(EditorUI.java:877)
+	at editor.EditorUI.lambda$mapPanelMouseClicked$0(EditorUI.java:750)
+	at java.awt.event.InvocationEvent.dispatch(Unknown Source)
+	at java.awt.EventQueue.dispatchEventImpl(Unknown Source)
+	at java.awt.EventQueue.access$500(Unknown Source)
+	at java.awt.EventQueue$3.run(Unknown Source)
+	at java.awt.EventQueue$3.run(Unknown Source)
+	at java.security.AccessController.doPrivileged(Native Method)
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(Unknown Source)
+	at java.awt.EventQueue.dispatchEvent(Unknown Source)
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEventsForFilter(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.awt.EventDispatchThread.run(Unknown Source)
+
+jun 17, 2024 1:14:14 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:14 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:14 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:14 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:14 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:14 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:14 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:14 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:14 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:14 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:16 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:16 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:16 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:16 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:16 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:16 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:16 PM editor.Main lambda$main$0
+GRAVE: Uncaught exception
+java.lang.NullPointerException
+	at editor.EditorUI.lambda$flashCurrentProvinces$1(EditorUI.java:1043)
+	at java.util.stream.ReferencePipeline$3$1.accept(Unknown Source)
+	at java.util.ArrayList$ArrayListSpliterator.forEachRemaining(Unknown Source)
+	at java.util.stream.AbstractPipeline.copyInto(Unknown Source)
+	at java.util.stream.AbstractPipeline.wrapAndCopyInto(Unknown Source)
+	at java.util.stream.ReduceOps$ReduceOp.evaluateSequential(Unknown Source)
+	at java.util.stream.AbstractPipeline.evaluate(Unknown Source)
+	at java.util.stream.ReferencePipeline.collect(Unknown Source)
+	at editor.EditorUI.flashCurrentProvinces(EditorUI.java:1044)
+	at editor.EditorUI.doMouseClick(EditorUI.java:877)
+	at editor.EditorUI.lambda$mapPanelMouseClicked$0(EditorUI.java:750)
+	at java.awt.event.InvocationEvent.dispatch(Unknown Source)
+	at java.awt.EventQueue.dispatchEventImpl(Unknown Source)
+	at java.awt.EventQueue.access$500(Unknown Source)
+	at java.awt.EventQueue$3.run(Unknown Source)
+	at java.awt.EventQueue$3.run(Unknown Source)
+	at java.security.AccessController.doPrivileged(Native Method)
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(Unknown Source)
+	at java.awt.EventQueue.dispatchEvent(Unknown Source)
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEventsForFilter(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.awt.EventDispatchThread.run(Unknown Source)
+
+jun 17, 2024 1:14:44 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:44 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:44 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:45 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:45 PM editor.Main lambda$main$0
+GRAVE: Uncaught exception
+java.lang.NullPointerException
+	at editor.EditorUI.lambda$flashCurrentProvinces$1(EditorUI.java:1043)
+	at java.util.stream.ReferencePipeline$3$1.accept(Unknown Source)
+	at java.util.ArrayList$ArrayListSpliterator.forEachRemaining(Unknown Source)
+	at java.util.stream.AbstractPipeline.copyInto(Unknown Source)
+	at java.util.stream.AbstractPipeline.wrapAndCopyInto(Unknown Source)
+	at java.util.stream.ReduceOps$ReduceOp.evaluateSequential(Unknown Source)
+	at java.util.stream.AbstractPipeline.evaluate(Unknown Source)
+	at java.util.stream.ReferencePipeline.collect(Unknown Source)
+	at editor.EditorUI.flashCurrentProvinces(EditorUI.java:1044)
+	at editor.EditorUI.doMouseClick(EditorUI.java:877)
+	at editor.EditorUI.lambda$mapPanelMouseClicked$0(EditorUI.java:750)
+	at java.awt.event.InvocationEvent.dispatch(Unknown Source)
+	at java.awt.EventQueue.dispatchEventImpl(Unknown Source)
+	at java.awt.EventQueue.access$500(Unknown Source)
+	at java.awt.EventQueue$3.run(Unknown Source)
+	at java.awt.EventQueue$3.run(Unknown Source)
+	at java.security.AccessController.doPrivileged(Native Method)
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(Unknown Source)
+	at java.awt.EventQueue.dispatchEvent(Unknown Source)
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEventsForFilter(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.awt.EventDispatchThread.run(Unknown Source)
+
+jun 17, 2024 1:14:46 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:46 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:46 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:46 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:46 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:46 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:46 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:46 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:46 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:47 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:47 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:47 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:47 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:47 PM editor.Main lambda$main$0
+GRAVE: Uncaught exception
+java.lang.NullPointerException
+	at editor.EditorUI.lambda$flashCurrentProvinces$1(EditorUI.java:1043)
+	at java.util.stream.ReferencePipeline$3$1.accept(Unknown Source)
+	at java.util.ArrayList$ArrayListSpliterator.forEachRemaining(Unknown Source)
+	at java.util.stream.AbstractPipeline.copyInto(Unknown Source)
+	at java.util.stream.AbstractPipeline.wrapAndCopyInto(Unknown Source)
+	at java.util.stream.ReduceOps$ReduceOp.evaluateSequential(Unknown Source)
+	at java.util.stream.AbstractPipeline.evaluate(Unknown Source)
+	at java.util.stream.ReferencePipeline.collect(Unknown Source)
+	at editor.EditorUI.flashCurrentProvinces(EditorUI.java:1044)
+	at editor.EditorUI.doMouseClick(EditorUI.java:877)
+	at editor.EditorUI.lambda$mapPanelMouseClicked$0(EditorUI.java:750)
+	at java.awt.event.InvocationEvent.dispatch(Unknown Source)
+	at java.awt.EventQueue.dispatchEventImpl(Unknown Source)
+	at java.awt.EventQueue.access$500(Unknown Source)
+	at java.awt.EventQueue$3.run(Unknown Source)
+	at java.awt.EventQueue$3.run(Unknown Source)
+	at java.security.AccessController.doPrivileged(Native Method)
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(Unknown Source)
+	at java.awt.EventQueue.dispatchEvent(Unknown Source)
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEventsForFilter(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.awt.EventDispatchThread.run(Unknown Source)
+
+jun 17, 2024 1:14:48 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:48 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:48 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:48 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:48 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:14:48 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:15:26 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:15:26 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:15:46 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:09 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 128,65,97
+jun 17, 2024 1:16:11 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:11 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:11 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:11 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:11 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:11 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:11 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:11 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:11 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:11 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:11 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:14 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:15 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:15 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:15 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:15 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:19 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:19 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:19 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:19 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:36 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:36 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:36 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:36 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:16:36 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:19:33 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:19:33 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:19:33 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:19:33 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:19:33 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:19:33 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:19:33 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:19:33 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:19:35 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:20:18 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:20:18 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:20:18 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:20:18 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:20:18 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:20:19 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:20:19 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:21:14 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:21:44 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:22:16 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:27:48 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 17,20,233
+jun 17, 2024 1:27:48 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 17,20,233
+jun 17, 2024 1:29:07 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:29:07 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:29:07 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:29:07 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:29:07 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:29:07 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:29:07 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:29:07 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:29:07 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:29:07 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:29:45 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 1,222,200
+jun 17, 2024 1:38:21 PM editor.Main lambda$main$0
+GRAVE: Uncaught exception
+java.lang.IllegalStateException: cannot open system clipboard
+	at sun.awt.windows.WClipboard.openClipboard(Native Method)
+	at sun.awt.datatransfer.SunClipboard.getClipboardFormatsOpenClose(Unknown Source)
+	at sun.awt.datatransfer.SunClipboard.isDataFlavorAvailable(Unknown Source)
+	at editor.EditorDialog.lambda$setup$1(EditorDialog.java:129)
+	at sun.awt.datatransfer.SunClipboard$1SunFlavorChangeNotifier.run(Unknown Source)
+	at java.awt.event.InvocationEvent.dispatch(Unknown Source)
+	at java.awt.EventQueue.dispatchEventImpl(Unknown Source)
+	at java.awt.EventQueue.access$500(Unknown Source)
+	at java.awt.EventQueue$3.run(Unknown Source)
+	at java.awt.EventQueue$3.run(Unknown Source)
+	at java.security.AccessController.doPrivileged(Native Method)
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(Unknown Source)
+	at java.awt.EventQueue.dispatchEvent(Unknown Source)
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEventsForFilter(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.awt.EventDispatchThread.run(Unknown Source)
+
+jun 17, 2024 1:40:53 PM editor.MapPanel getProvinceAt
+ADVERTÊNCIA: No province registered for 224,128,33
+jun 17, 2024 1:41:02 PM editor.EditorUI doClose
+INFORMAÇÕES: Exiting...

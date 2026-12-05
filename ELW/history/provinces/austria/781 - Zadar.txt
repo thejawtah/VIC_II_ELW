@@ -1,0 +1,25 @@
+owner = AUS
+controller = AUS
+add_core = AUS
+add_core = CRO
+trade_goods = fruit
+life_rating = 35
+1867.3.30 = {
+	owner = KUK
+        add_core = KUK
+	controller = KUK
+}
+1920.5.5 = {
+	owner = ITA
+	controller = ITA
+	remove_core = AUS
+	remove_core = KUK
+        add_core = ITA
+	fort = 3
+}
+1946.1.1 = {
+		add_core = YUG
+        owner = YUG
+	controller = YUG
+	remove_core = ITA
+}

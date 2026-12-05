@@ -1,0 +1,14 @@
+owner = KOR
+controller = KOR
+add_core = KOR
+trade_goods = grain
+life_rating = 35
+1912.10.7 = {
+	owner = JAP
+	controller = JAP
+}
+1947.1.1 = {
+	owner = USA
+	controller = USA
+}
+

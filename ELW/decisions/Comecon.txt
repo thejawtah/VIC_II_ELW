@@ -1,0 +1,52 @@
+political_decisions = {
+
+	all_comecon = {
+		picture = "all_comecon"
+		potential = {
+			year = 1950
+			OR = {
+				has_country_flag = joincomm
+				has_country_flag = warsaw_pact
+			}
+			NOT = { has_country_modifier = foreign_loan_requested }
+			investment_banks = 1
+			#Must have a friendly Communist GP with money
+			any_greater_power = {
+				OR = {
+					has_country_flag = joincomm
+					has_country_flag = warsaw_pact
+				}
+				NOT = { war_with = THIS } 
+				money = 100000
+				relation = { who = THIS value = 50 }
+			}
+		}
+		
+		allow = {
+			is_vassal = no
+			state_n_government = 1
+			OR = { ai = no NOT = { money = 50000 } }		
+		}
+			
+		effect = {
+			prestige = -10
+			add_country_modifier = { name = foreign_loan_requested duration = 913 }
+			any_country = { 
+				limit = { 
+					OR = {
+						has_country_flag = joincomm
+						has_country_flag = warsaw_pact
+					}
+					NOT = { war_with = THIS } 
+					money = 100000 
+					relation = { who = THIS value = 50 } 
+				} 
+				country_event = 15610
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

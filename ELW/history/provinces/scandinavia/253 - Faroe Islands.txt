@@ -1,0 +1,11 @@
+owner = DEN
+controller = DEN
+add_core = DEN
+add_core = FRO
+add_core = SCA
+trade_goods = fish
+life_rating = 35
+1912.1.1 = {
+	fort = 2
+}
+

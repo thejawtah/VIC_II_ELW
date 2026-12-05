@@ -1,0 +1,10 @@
+owner = EGY
+controller = EGY
+add_core = EGY
+trade_goods = fruit
+life_rating = 35
+1912.10.7 = {
+        fort = 3
+        railroad = 3
+}
+

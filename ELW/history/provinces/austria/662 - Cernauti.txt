@@ -1,0 +1,26 @@
+owner = AUS
+controller = AUS
+add_core = AUS
+#add_core = UKR
+add_core = MOL
+add_core = RUT
+add_core = ROM
+trade_goods = fruit
+life_rating = 35
+1867.3.30 = {
+	owner = KUK
+        add_core = KUK
+	controller = KUK
+        railroad = 3
+	fort = 3
+}
+1920.5.5 = {
+	owner = ROM
+        remove_core = KUK
+	remove_core = AUS
+	controller = ROM
+}
+1941.5.15 = {
+	owner = RUS
+	controller = RUS
+}

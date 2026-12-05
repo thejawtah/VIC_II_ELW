@@ -1,0 +1,1477 @@
+political_decisions = {
+
+	tanzimat_reforms = {
+		potential = {
+			NOT = { year = 1900 }
+			tag = TUR
+			NOT = { has_country_flag = tanzimat_reforms_enacted }
+			has_country_modifier = ottoman_oppression
+			OR = {
+				government = absolute_monarchy
+				government = prussian_constitutionalism
+				government = hms_government
+			}
+		}
+		
+		allow = {
+			OR = {
+				AND = {
+					average_militancy = 3
+					average_consciousness = 4
+				}
+				nationalism_n_imperialism = 1
+			}
+		}
+		
+		effect = {
+			set_country_flag = tanzimat_reforms_enacted
+			set_country_flag = secularized_muslim_society
+			add_country_modifier = {  name = tanzimat_land_reform duration = 365 }
+			remove_country_modifier = ottoman_oppression
+			political_reform = open_borders
+			random_owned = {
+				limit = { owner = { slavery = yes_slavery } }
+				owner = { political_reform = no_slavery }
+			}
+			
+			random_owned = {
+				limit = { owner = { slavery = freedom_of_womb } }
+				owner = { political_reform = no_slavery }
+			}
+			
+			any_pop = {
+				limit = { is_primary_culture = no }
+				militancy = -3
+				consciousness = 2
+			}
+			any_pop = {
+				limit = { is_primary_culture = yes }
+				ideology = {
+					value = liberal
+					factor = 0.05
+				}
+				scaled_consciousness = {
+					ideology = liberal
+					factor = 3
+				}
+			}
+		}
+	}
+	
+	hatt_i_humayun = {
+		picture = kanun_i_esasi
+		potential = {
+			tag = TUR
+			OR = {
+				government = absolute_monarchy
+				government = prussian_constitutionalism
+				government = hms_government
+			}
+			has_country_flag = tanzimat_reforms_enacted
+			NOT = {
+				has_country_flag = ottoman_constitution_refused
+				has_country_flag = enacted_ottomanism
+				has_country_flag = ottomans_to_turks
+			}
+		}
+		
+		allow = {
+			government = hms_government
+			revolution_n_counterrevolution = 1
+			NOT = { citizenship_policy = residency }
+			citizens_rights = all_voting_pops
+			OR = {
+				liberal = 30
+				socialist = 30
+				AND = {
+					liberal = 15
+					socialist = 15
+				}
+			}
+		}
+		
+		effect = {
+			set_country_flag = enacted_ottomanism
+			random_owned = {
+				limit = {
+					owner = { any_owned_province = { is_core = ALB } }
+				}
+				owner = { add_accepted_culture = albanian }
+			}
+			random_owned = {
+				limit = {
+					owner = { any_owned_province = { is_core = BOS } }
+				}
+				owner = { add_accepted_culture = bosniak }
+			}
+			random_owned = {
+				limit = {
+					owner = { any_owned_province = { is_core = EGY } NOT = { has_global_flag = arab_nationalism_encouraged } }
+				}
+				owner = { add_accepted_culture = misri }
+			}
+			random_owned = {
+				limit = {
+					owner = { any_owned_province = { is_core = AZB } }
+				}
+				owner = { add_accepted_culture = azerbaijani }
+			}
+			random_owned = {
+				limit = {
+					owner = { any_owned_province = { is_core = PLS } NOT = { has_global_flag = arab_nationalism_encouraged } }
+				}
+				owner = { add_accepted_culture = mashriqi }
+			}
+			add_country_modifier = {
+				name = ottomanism_reform
+				duration = -1
+			}
+			any_pop = {
+				scaled_militancy = {
+					ideology = liberal
+					factor = -6
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	republican_reforms = {
+		potential = {
+			tag = TUR
+			government = democracy
+			NOT = { has_country_flag = had_ataturk_reforms }
+		}
+		
+		allow = {
+			election = no
+			ruling_party_ideology = socialist
+			year = 1919
+		}
+		
+		effect = {
+			set_country_flag = had_ataturk_reforms
+			add_country_modifier = {
+				name = republican_reforms
+				duration = 3650
+			}
+		}
+	}
+	
+	conquer_montenegro = {
+		picture = montenegro_map
+		potential = {
+			NOT = { has_country_flag = montenegro_claims }
+			tag = TUR
+			exists = MON
+			NOT = { year = 1860 }
+		}
+		
+		allow = {
+			state_n_government = 1
+			war_policy = jingoism
+			NOT = { year = 1860 }
+		}
+		
+		effect = {
+			badboy = 5
+			set_country_flag = montenegro_claims
+			relation = {
+				who = MON
+				value = -400
+			}
+			diplomatic_influence = {
+				who = MON
+				value = -400
+			}
+			
+			casus_belli = {
+				target = MON
+				type = conquest
+				months = 120
+			}
+		}
+		ai_will_do = {
+			factor = 1 
+			modifier = {
+				factor = 0
+				NOT = {
+					has_country_flag = wallachia_annexed
+					has_country_flag = moldavia_annexed
+				}
+			}
+		}
+	}		
+		
+	become_kurdistan = {
+		picture = old_kurdistan_map
+		potential = {
+			NOT = { tag = KDS }
+			NOT = { has_country_flag = yazidi_country }
+			NOT = { has_country_flag = became_kurdistan }
+			KDS = { exists = no }
+			primary_culture = kurdish
+		}
+		
+		allow = {
+			nationalism_n_imperialism = 1
+			civilized = yes
+			is_vassal = no
+			war = no
+		}
+		
+		effect = {
+			set_country_flag = became_kurdistan
+			prestige = 5
+			change_tag = KDS
+			any_country = { 
+				limit = { 
+					primary_culture = kurdish 
+					OR = {
+						vassal_of = THIS
+						in_sphere = THIS
+					}
+				}
+			annex_to = THIS
+			}
+			any_owned = {
+					remove_core = BHT
+					remove_core = MKN
+					remove_core = SRN
+					remove_core = BNB
+					remove_core = BDN
+					remove_core = BTL
+					remove_core = RDL
+				}
+		}
+		
+		ai_will_do = { factor = 1 }
+		}
+
+	renamed_istanbul_constantinople = {
+		picture = constantinople
+		alert = no
+		potential = {
+			OR = {
+				is_culture_group = pan_albanian
+				is_culture_group = pan_romanian
+				is_culture_group = south_slavic
+				is_culture_group = east_slavic
+				is_culture_group = levantine
+				is_culture_group = czecho_slovak_culture_group
+			}
+			owns = 860
+			NOT = { has_global_flag = istanbul_named_constantinople }
+			NOT = { has_country_flag = istanbul_renamed }
+		}
+		
+		allow = {
+			war = no
+		}
+		
+		effect = {
+			set_global_flag = istanbul_named_constantinople
+			clr_global_flag = istanbul_named_tsargrad
+			any_country = { clr_country_flag = istanbul_renamed }
+			set_country_flag = istanbul_renamed
+			prestige = 2
+			860 = {
+				change_province_name = "Constantinople"
+				any_pop = { limit = { is_culture_group = levantine } militancy = -1 }
+			}
+		}
+		
+		ai_will_do = { factor = 1 }
+	}
+	
+	renamed_istanbul_tsargrad = {
+		picture = constantinople
+		alert = no
+		potential = {
+			OR = {
+				is_culture_group = pan_albanian
+				is_culture_group = pan_romanian
+				is_culture_group = south_slavic
+				is_culture_group = east_slavic
+				is_culture_group = czecho_slovak_culture_group
+			}
+			owns = 860
+			NOT = { has_global_flag = istanbul_named_tsargrad }
+			NOT = { has_country_flag = istanbul_renamed }
+		}
+		
+		allow = {
+			war = no
+			state_n_government = 1
+		}
+		
+		effect = {
+			clr_global_flag = istanbul_named_constantinople
+			set_global_flag = istanbul_named_tsargrad
+			any_country = { clr_country_flag = istanbul_renamed }
+			set_country_flag = istanbul_renamed
+			prestige = 2
+			860 = {
+				change_province_name = "Tsargrad"
+				any_pop = {
+				limit = {
+					OR = {
+					is_culture_group = south_slavic
+					is_culture_group = east_slavic
+						}
+					}
+				militancy = -1
+				}
+			}
+		}
+		
+		ai_will_do = { factor = 1 }
+	}
+	
+	renamed_istanbul_back = {
+		picture = constantinople
+		potential = {
+			is_culture_group = turko_semitic
+			owns = 860
+				OR = {
+					has_global_flag = istanbul_named_constantinople
+					has_global_flag = istanbul_named_tsargrad
+				}
+			}
+		
+		allow = {
+			war = no
+			state_n_government = 1
+		}
+		
+		effect = {
+			clr_global_flag = istanbul_named_constantinople
+			clr_global_flag = istanbul_named_tsargrad
+			any_country = { clr_country_flag = istanbul_renamed }
+			prestige = 2
+			860 = {
+				change_province_name = "Istanbul"
+				any_pop = { limit = { has_pop_culture = turkish } militancy = -4 }
+			}
+		}
+		
+		ai_will_do = { factor = 1 }
+	}
+	
+	turkish_tea = {
+		picture = turkish_coffee_house
+		potential = {
+			tag = TUR
+			NOT = { has_country_flag = turkish_tea_in_turkey }
+		}
+		
+		allow = {
+			war = no
+			owns = 884
+			owns = 882
+			owns = 879
+			owns = 877
+			owns = 878
+			OR = {
+				year = 1915
+				organizational_development = 1
+			}
+		}
+		
+		effect = {
+			set_country_flag = turkish_tea_in_turkey
+			884 = { trade_goods = tea }
+			882 = { trade_goods = tea }
+			relation = { who = ENG value = -50 }
+		}
+		
+		ai_will_do = { factor = 1 }
+	}
+	
+	authorize_bulgarian_exarchate = {
+		picture = bulgarian_orthodox_church
+		potential = {
+			tag = TUR
+			year = 1870
+			any_owned_province = {
+				is_core = BUL
+			}
+			NOT = { exists = BUL }
+			NOT = { has_country_flag = bulgarian_exarchate }
+		}
+			
+		allow = {
+			war = no
+			nationalism_n_imperialism = 1
+			NOT = { religious_policy = moralism }
+		}
+			
+		effect = {
+			any_pop = {
+				limit = {
+					location = { continent = europe }
+					has_pop_culture = bulgarian
+					has_pop_religion = orthodox
+				}
+				militancy = -2
+			}
+				
+			any_pop = {
+				limit = {
+					location = { continent = europe }
+					NOT = { has_pop_culture = bulgarian }
+					has_pop_religion = orthodox
+					type = clergymen
+				}
+				consciousness = 1
+			}
+			set_country_flag = bulgarian_exarchate
+		}
+			
+		ai_will_do = { factor = 1 }
+	}
+	
+	claim_bahrain = {
+		picture = bahrain_trade
+		potential = {
+			tag = TUR
+			has_country_flag = qatar_protection
+			year = 1880
+			NOT = { has_country_flag = claimed_the_persian_gulf }
+			NOT = { owns = 1165 }
+			NOT = { owns = 1162 }
+			1165 = { is_core = THIS }
+			NOT = { 1162 = { is_core = THIS } }
+		}
+
+		allow = {
+			war = no
+			revolution_n_counterrevolution = 1
+			is_greater_power = yes
+			OR = {
+				owns = 1164
+				owns = 1071
+				owns = 1167
+			}
+		}
+
+		effect = {
+			set_country_flag = claimed_the_persian_gulf
+			badboy = 2
+			1162 = { add_core = THIS }
+			}
+		ai_will_do = { factor = 1 }
+	}
+
+	remove_non_muslims = {
+		picture = pontian_genocide
+		potential = {
+			tag = TUR			
+			NOT = { has_country_flag = remove_non_muslims }
+			NOT = { has_country_flag = turks_expelled }
+
+			NOT = { year = 1936 }
+		}
+		
+		allow = {
+			is_secondary_power = yes
+			ideological_thought = 1
+			war = no
+			owns = 869
+			owns = 828
+			owns = 882
+			owns = 888
+			owns = 890
+		}
+		
+		effect = {
+			prestige = 10
+			badboy = 15
+			TUR = {
+			any_pop = {
+				limit = {
+					culture = greek
+				}
+				reduce_pop = 0.2
+				militancy = 9
+				consciousness = 6
+			}
+			any_pop = {
+				limit = {
+					culture = armenian
+				}
+				reduce_pop = 0.1
+				militancy = 9
+				consciousness = 6
+			}				
+			any_pop = {
+				limit = {
+					religion = orthodox
+				}
+				reduce_pop = 0.3
+				militancy = 1
+				consciousness = 3
+				}
+			}
+			any_pop = {
+				limit = {
+					culture = greek
+				}
+				move_pop = 860
+			}
+			GRE = {
+			TUR_805 = {
+				any_pop = {
+				limit = {
+					culture = greek
+				}
+				reduce_pop = 1.3
+				}
+			}
+			GRE_837 = {
+				any_pop = {
+				limit = {
+					culture = greek
+				}
+				reduce_pop = 1.2
+				}
+			    }
+			}
+			TUR = { 
+				TUR_860 = {
+					remove_core = GRE
+				}
+				TUR_863 = {
+					remove_core = GRE
+				}
+				TUR_869 = {
+					remove_core = GRE
+				}
+				all_core = { remove_core = ARM }
+				all_core = { remove_core = PNT }
+				all_core = { remove_core = CLC }
+			}
+			set_country_flag = remove_non_muslims
+			clr_global_flag = greece_has_got_a_brand_new_bag
+
+		}
+	}
+
+	claim_arab_coast = {
+		picture = nejd_sanjak
+		potential = {
+			tag = TUR
+			NOT = { has_country_flag = claimed_arab_coast }
+			NOT = { 1163 = { is_core = THIS } }
+			NOT = { 1164 = { is_core = THIS } }
+			owns = 935#Kuwait
+			is_canal_enabled = 2#Suez
+		}
+
+		allow = {
+			war = no
+			nationalism_n_imperialism = 1
+			is_greater_power = yes
+		}
+
+		effect = {
+			set_country_flag = claimed_arab_coast
+			badboy = 5
+			1163 = { add_core = THIS }
+			1164 = { add_core = THIS }
+			}
+		ai_will_do = { factor = 1 }
+	}
+
+	amele_taburlari = {
+		picture = "amele_taburlari"
+		potential = {
+			tag = TUR
+			NOT = { year = 1922 }
+			NOT = { any_owned_province = { has_province_modifier = amele_taburlari } }
+		}
+
+		allow = {
+			election = no
+		}
+
+		effect = {
+			prestige = -5
+			badboy = 5
+			any_pop = {
+				limit = { is_primary_culture = no is_accepted_culture = no }
+				militancy = 3
+				consciousness = 4
+			}
+			
+			any_pop = {
+				limit = { agree_with_ruling_party = 0.70 }
+				militancy = -5
+			}
+			any_owned = { limit = { total_pops = 40000 } add_province_modifier = { name = amele_taburlari duration = 578 } }
+		}
+		ai_will_do = { 
+			factor = 1 
+			}
+	}
+
+	peace_at_home = {
+		picture = "turkish_izmir"
+		potential = {
+			tag = TUR
+			year = 1920
+			NOT = { has_country_flag = peace_at_home }
+		}
+		
+		allow = {
+			war = no
+			owns = 860
+			owns = 869
+			owns = 887
+			owns = 893
+			owns = 882	
+		}
+
+		effect = {
+			set_country_flag = peace_at_home
+			prestige = 50
+			add_country_modifier = {
+				name = peace_at_home
+				duration = 3650
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	learning_from_the_great_war = {
+		picture = "turkey_great_war"
+		potential = {
+			tag = TUR
+			year = 1920
+			NOT = { year = 1936 }
+			NOT = { has_country_flag = learning_from_the_great_war }
+		}
+		
+		allow = {
+			war = yes
+		}
+
+		effect = {
+			set_country_flag = learning_from_the_great_war
+			add_country_modifier = {
+				name = learning_from_the_great_war
+				duration = 1095
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	continue_the_policy_of_etatism = {
+		picture = "etatism"
+		potential = {
+			tag = TUR
+			year = 1920
+			has_country_flag = peace_at_home
+			NOT = { has_country_flag = policy_of_etatism }
+		}
+		
+		allow = {
+			war = no	
+		}
+
+		effect = {
+			set_country_flag = policy_of_etatism
+			prestige = 10
+			any_pop = {
+        			ideology = {
+        				value = socialist
+        				factor = 0.2
+        			}
+       			}
+			add_country_modifier = {
+				name = policy_of_etatism
+				duration = 3650
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	kemalism_and_the_modern_movement = {
+		picture = "kemal_ataturk"
+		potential = {
+			tag = TUR
+			has_country_flag = peace_at_home
+			has_country_flag = death_of_kemal
+			NOT = { has_country_flag = pivot_to_the_past }
+			NOT = { has_country_flag = kemalism_and_the_modern_movement }
+		}
+		
+		allow = {
+			war = no
+		}
+
+		effect = {
+			set_country_flag = kemalism_and_the_modern_movement
+			prestige = 35
+			any_pop = {
+        			ideology = {
+        				value = socialist
+        				factor = 0.2
+        			}
+       			}
+			any_pop = {
+        			ideology = {
+        				value = fascist
+        				factor = 0.07
+        			}
+       			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	fatherland_first = {
+		picture = "fatherland_first"
+		potential = {
+			tag = TUR
+			has_country_flag = kemalism_and_the_modern_movement
+			NOT = { has_country_flag = fatherland_first }
+		}
+		
+		allow = {
+			war = no
+			army_risk_management = 1
+			organic_chemistry = 1	
+		}
+
+		effect = {
+			set_country_flag = fatherland_first
+			prestige = 35
+			any_pop = {
+        			ideology = {
+        				value = socialist
+        				factor = 0.1
+        			}
+       			}
+			any_pop = {
+        			ideology = {
+        				value = fascist
+        				factor = 0.05
+        			}
+       			}
+			add_country_modifier = {
+				name = fatherland_first
+				duration = -1
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	patriotism_over_internationalism = {
+		picture = "patriotism_over_internationalism"
+		potential = {
+			tag = TUR
+			has_country_flag = fatherland_first
+			NOT = { has_country_flag = patriotism_over_internationalism }
+		}
+		
+		allow = {
+			war = no
+			empiricism = 1
+			biologism = 1
+		}
+
+		effect = {
+			set_country_flag = patriotism_over_internationalism
+			prestige = 50
+			add_country_modifier = {
+				name = patriotism_over_internationalism
+				duration = -1
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	neo_ottomanism = {
+		picture = "neo_ottomanism"
+		potential = {
+			tag = TUR
+			NOT = { has_country_flag = pivot_to_the_past }
+			NOT = { has_country_flag = neo_ottomanism }
+		}
+		
+		allow = {
+			is_greater_power = yes
+			has_country_flag = patriotism_over_internationalism
+			revolution_n_counterrevolution = 1
+			OR = {
+				government = presidential_dictatorship
+				government = fascist_dictatorship
+			}
+		}
+		
+		effect = {
+			prestige = 25
+			badboy = 15
+			EGY_897 = {
+				add_core = TUR
+			}
+			923 = {
+				add_core = TUR
+			}
+			924 = {
+				add_core = TUR
+			}
+			925 = {
+				add_core = TUR
+			}
+			1096 = {
+				add_core = TUR
+			}
+			1101 = {
+				add_core = TUR
+			}
+			1109 = {
+				add_core = TUR
+			}
+			830 = {
+				add_core = TUR
+			}
+			829 = {
+				add_core = TUR
+			}
+			815 = {
+				add_core = TUR
+			}
+			816 = {
+				add_core = TUR
+			}
+			817 = {
+				add_core = TUR
+			}
+			843 = {
+				add_core = TUR
+			}
+			844 = {
+				add_core = TUR
+			}
+			set_country_flag = neo_ottomanism
+		}
+	}
+
+	pivot_to_the_past = {
+		picture = "ottomanism"
+		potential = {
+			tag = TUR
+			has_country_flag = peace_at_home
+			has_country_flag = death_of_kemal
+			NOT = { has_country_flag = kemalism_and_the_modern_movement }
+			NOT = { has_country_flag = pivot_to_the_past }
+		}
+		
+		allow = {
+			war = no
+		}
+
+		effect = {
+			set_country_flag = pivot_to_the_past
+			prestige = 35
+			any_pop = {
+        			ideology = {
+        				value = conservative
+        				factor = 0.2
+        			}
+       			}
+			any_pop = {
+        			ideology = {
+        				value = reactionary
+        				factor = 0.07
+        			}
+       			}
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	purge_the_kemalists = {
+		picture = "purge_the_kemalists"
+		potential = {
+			tag = TUR
+			has_country_flag = pivot_to_the_past
+			NOT = { has_country_flag = purge_the_kemalists }
+		}
+		
+		allow = {
+			war = no
+			army_risk_management = 1
+			organic_chemistry = 1
+		}
+
+		effect = {
+			set_country_flag = purge_the_kemalists
+			prestige = 10
+			any_pop = {
+        			ideology = {
+        				value = conservative
+        				factor = 0.1
+        			}
+       			}
+			any_pop = {
+        			ideology = {
+        				value = reactionary
+        				factor = 0.05
+        			}
+       			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	return_of_the_sultan = {
+		picture = "return_of_the_sultan"
+		potential = {
+			tag = TUR
+			has_country_flag = purge_the_kemalists
+			NOT = { has_country_flag = return_of_the_sultan }
+		}
+		
+		allow = {
+			war = no
+			empiricism = 1
+		}
+
+		effect = {
+			set_country_flag = return_of_the_sultan
+			prestige = 50
+			add_country_modifier = {
+				name = return_of_the_sultan
+				duration = -1
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	misak_i_milli = {
+		picture = "neo_ottomanism"
+		potential = {
+			tag = TUR
+			government = hms_government
+			has_country_flag = the_fallen_empire
+			NOT = { has_country_flag = misak_i_milli }
+		}
+		
+		allow = {
+			war = no
+			revolution_n_counterrevolution = 1
+		}
+
+		effect = {
+			set_country_flag = misak_i_milli
+			prestige = 35
+			badboy = 3
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	rebuke_the_treaty_of_lausanne = {
+		picture = "rebuke_the_treaty_of_lausanne"
+		potential = {
+			tag = TUR
+			government = hms_government
+			has_country_flag = misak_i_milli
+			NOT = { has_country_flag = rebuke_the_treaty_of_lausanne }
+		}
+		
+		allow = {
+			war = no
+			is_greater_power = yes
+			revolution_n_counterrevolution = 1
+		}
+
+		effect = {
+			set_country_flag = rebuke_the_treaty_of_lausanne
+			prestige = 40
+			badboy = 10
+			TUR_823 = {
+				add_core = TUR
+			}
+			TUR_805 = {
+				add_core = TUR
+			}
+			843 = {
+				add_core = TUR
+			}
+			844 = {
+				add_core = TUR
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	avenge_the_treaty_of_sevres = {
+		picture = "avenge_the_treaty_of_sevres"
+		potential = {
+			tag = TUR
+			government = hms_government
+			has_country_flag = misak_i_milli
+			NOT = { has_country_flag = avenge_the_treaty_of_sevres }
+		}
+		
+		allow = {
+			war = no
+			revolution_n_counterrevolution = 1
+		}
+
+		effect = {
+			set_country_flag = avenge_the_treaty_of_sevres
+			prestige = 50
+			badboy = 5
+			casus_belli = {
+				target = FRA
+				type = cut_down_to_size
+				months = 72
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				badboy = 0.2
+			}
+		}
+	}
+
+	recover_the_dogu_rumeli = {
+		picture = "dogu_rumeli"
+		potential = {
+			tag = TUR
+			government = hms_government
+			has_country_flag = misak_i_milli
+			NOT = { has_country_flag = recover_the_dogu_rumeli }
+		}
+		
+		allow = {
+			war = no
+			is_greater_power = yes
+			revolution_n_counterrevolution = 1
+		}
+
+		effect = {
+			set_country_flag = recover_the_dogu_rumeli 
+			prestige = 20
+			badboy = 5
+			TUR_809 = {
+				add_core = TUR
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				badboy = 10
+			}
+		}
+	}
+
+	recapture_of_aleppo = {
+		picture = "aleppo_map"
+		potential = {
+			tag = TUR
+			government = hms_government
+			has_country_flag = misak_i_milli
+			NOT = { has_country_flag = recapture_of_aleppo }
+		}
+		
+		allow = {
+			war = no
+			is_greater_power = yes
+			revolution_n_counterrevolution = 1
+		}
+
+		effect = {
+			set_country_flag = recapture_of_aleppo
+			prestige = 10
+			badboy = 3
+			EGY_897 = {
+				add_core = TUR
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	secure_the_iraqi_oil = {
+		picture = "iraqi_oil"
+		potential = {
+			tag = TUR
+			government = hms_government
+			has_country_flag = recapture_of_aleppo
+			NOT = { has_country_flag = secure_the_iraqi_oil }
+		}
+		
+		allow = {
+			war = no
+			is_greater_power = yes
+			revolution_n_counterrevolution = 1
+		}
+
+		effect = {
+			set_country_flag = secure_the_iraqi_oil
+			prestige = 20
+			badboy = 15
+			TUR_923 = {
+				add_core = TUR
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				badboy = 0.2
+			}
+		}
+	}
+
+	reinvigorate_turkish_nationalism = {
+		picture = "turkish_nationalism"
+		potential = {
+			tag = TUR
+			year = 1920
+			NOT = { has_country_flag = reinvigorate_turkish_nationalism }
+		}
+		
+		allow = {
+			war = no
+			nationalism_n_imperialism = 1
+			central_bank_money_bill_printing = 1
+		}
+
+		effect = {
+			set_country_flag = reinvigorate_turkish_nationalism
+			prestige = 30
+			any_pop = {
+				ideology = {
+        				value = reactionary
+        				factor = 0.3
+        			}
+			}
+			any_pop = {
+				dominant_issue = {
+					value = jingoism
+					factor = 0.1
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	loosen_the_laws_on_secularism = {
+		picture = "loosen_the_laws_on_secularism"
+		potential = {
+			tag = TUR
+			year = 1920
+			NOT = { has_country_flag = loosen_the_laws_on_secularism }
+		}
+		
+		allow = {
+			war = no
+			central_bank_money_bill_printing = 1
+			economic_responsibility = 1
+		}
+
+		effect = {
+			set_country_flag = loosen_the_laws_on_secularism
+			prestige = 10
+			any_pop = {
+				scaled_militancy = {
+					issue = secularized
+					factor = 4
+				}
+				scaled_militancy = {
+					issue = pro_atheism
+					factor = 7
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	modernizing_the_army = {
+		picture = "modernizing_the_army"
+		potential = {
+			tag = TUR
+			year = 1920
+			NOT = { has_country_flag = modernizing_the_army }
+		}
+		
+		allow = {
+			war = no
+			machine_guns = 1
+			military_logistics = 1
+		}
+
+		effect = {
+			set_country_flag = modernizing_the_army
+			prestige = 45
+			add_country_modifier = {
+				name = modernizing_the_army
+				duration = -1
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	ayasofya_muzesi = {
+		picture = constantinople
+		potential = {
+			tag = TUR
+			owns = 860
+			ruling_party_ideology = socialist
+			year = 1930
+			860 = { NOT = {  has_province_modifier = ayasofya_muzesi } }
+		}
+		allow = {
+			war = no
+			idealism = 1
+		}
+		
+		effect = {
+			prestige = 20
+			860 = {
+				remove_province_modifier = hagia_sophia
+				add_province_modifier = {
+					name = ayasofya_muzesi
+					duration = -1
+				}
+				any_pop = { limit = { has_pop_religion = sunni } militancy = 2 }
+				any_pop = {
+				scaled_militancy = { ideology = socialist factor = -2 }
+				}
+			}
+		}
+		
+		ai_will_do = { factor = 1 }
+	}
+
+	restore_hagia_sophia = {
+		picture = constantinople
+		potential = {
+			OR = {
+				is_culture_group = pan_romanian
+				is_culture_group = south_slavic
+				is_culture_group = east_slavic
+				is_culture_group = levantine
+				is_culture_group = czecho_slovak_culture_group
+			}
+			owns = 860
+			860 = { NOT = {  has_province_modifier = hagia_sophia } }
+		
+		allow = {
+			war = no
+		}
+		
+		effect = {
+			prestige = 20
+			860 = {
+				remove_province_modifier = ayasofya_muzesi
+				add_province_modifier = {
+					name = hagia_sophia
+					duration = -1
+				}
+				any_pop = { limit = { is_culture_group = levantine } militancy = -1 }
+			}
+		}
+		
+		ai_will_do = { factor = 1 }
+	}
+
+	turks_settlers_in_cyprus = {
+		picture = "turks_settlers"
+		potential = {
+			tag = NCY
+			NCY = { exists = yes }
+			CYP = { has_country_flag = turkcypriots_removed }
+			NOT = { has_country_flag = settlers_from_turkey }
+		}
+
+		allow = {
+			war = no
+		}
+
+		effect = {
+			set_country_flag = settlers_from_turkey
+			any_pop = {
+				limit = {
+					culture = greek
+				}
+				reduce_pop = 0.8
+			}
+			any_pop = { limit = { location = { province_id = 857 } culture = greek } move_pop = 855 } # Famagusta -> Nicosia
+			857 = { remove_core = GRE }
+		}
+
+		ai_will_do = { factor = 1 }
+	}
+
+	make_northern_cyprus_vassal = {
+		picture = northern_cyprus
+		potential = {
+			tag = TUR
+			NCY = { exists = yes }
+			NOT = { has_country_flag = northern_cyprus_vassalized }
+		}
+		
+		allow = {
+			NCY = { exists = yes }
+			NOT = { is_our_vassal = NCY }
+		}
+		
+		effect = {
+			set_country_flag = northern_cyprus_vassalized
+			create_alliance = NCY
+			create_vassal = NCY
+			diplomatic_influence = { who = NCY value = 300 }
+		}
+		
+		ai_will_do = { factor = 1 }
+	}
+
+	renovate_istanbul = {
+		picture = istanbul_city
+		potential = {
+			tag = TUR
+			860 = { #Istanbul
+				owned_by = THIS
+				NOT = { life_rating = 38 }
+			}
+			NOT = { has_country_flag = istanbul_renovated }
+		}
+		
+		allow = {
+			war = no
+			money = 200000
+			state_n_government = 1
+			central_bank_money_bill_printing = 1
+			860 = { has_building = railroad }
+		}
+		
+		effect = {
+			set_country_flag = istanbul_renovated
+			treasury = -200000
+			860 = {
+				life_rating = 5
+				add_province_modifier = { name = recently_built_city duration = 1825 }
+			}
+		}
+		
+		ai_will_do = { factor = 1 }
+	}
+
+	renovate_izmir = {
+		picture = izmir_city
+		potential = {
+			tag = TUR
+			869 = { #Izmir
+				owned_by = THIS
+				NOT = { life_rating = 38 }
+			}
+			NOT = { has_country_flag = izmir_renovated }
+		}
+		
+		allow = {
+			war = no
+			money = 150000
+			state_n_government = 1
+			central_bank_money_bill_printing = 1
+			869 = { has_building = railroad }
+		}
+		
+		effect = {
+			set_country_flag = izmir_renovated
+			treasury = -150000
+			869 = {
+				add_province_modifier = { name = recently_built_city duration = 1825 }
+			}
+		}
+		
+		ai_will_do = { factor = 1 }
+	}
+
+	renovate_bursa = {
+		picture = bursa_city
+		potential = {
+			tag = TUR
+			863 = { #Bursa
+				owned_by = THIS
+				NOT = { life_rating = 38 }
+			}
+			NOT = { has_country_flag = bursa_renovated }
+		}
+		
+		allow = {
+			war = no
+			money = 100000
+			state_n_government = 1
+			central_bank_money_bill_printing = 1
+			863 = { has_building = railroad }
+		}
+		
+		effect = {
+			set_country_flag = bursa_renovated
+			treasury = -100000
+			863 = {
+				add_province_modifier = { name = recently_built_city duration = 1825 }
+			}
+		}
+		
+		ai_will_do = { factor = 1 }
+	}
+
+}

@@ -1,0 +1,63 @@
+owner = JAP
+controller = JAP
+add_core = JAP
+trade_goods = grain
+life_rating = 35
+terrain = urban_tokyo
+fort = 1
+1868.9.3 = {
+change_province_name = Tokyo
+}
+
+1936.1.1 = {
+naval_base = 5
+
+	state_building = {
+		level = 3
+		building = steel_factory
+		upgrade = yes
+	}
+	
+	state_building = {
+		level = 3
+		building = fertilizer_factory
+		upgrade = yes
+	}
+	
+	state_building = {
+		level = 3
+		building = small_arms_factory
+		upgrade = yes
+	}
+	
+	state_building = {
+		level = 2
+		building = aeroplane_factory
+		upgrade = yes
+	}
+	
+	state_building = {
+		level = 2
+		building = regular_clothes_factory
+		upgrade = yes
+	}
+	
+	state_building = {
+		level = 2
+		building = furniture_factory
+		upgrade = yes
+	}
+	
+	state_building = {
+		level = 2
+		building = luxury_furniture_factory
+		upgrade = yes
+	}
+	
+	state_building = {
+		level = 1
+		building = luxury_clothes_factory
+		upgrade = yes
+	}
+	
+}

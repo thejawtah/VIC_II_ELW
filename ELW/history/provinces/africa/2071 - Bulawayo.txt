@@ -1,0 +1,4 @@
+trade_goods = iron
+life_rating = 15
+1912.10.7 = { owner = ENG controller = ENG colonial = 2 } 
+1923.1.1 = { owner = RHO controller = RHO add_core = RHO }

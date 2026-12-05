@@ -1,0 +1,8194 @@
+#Independence of Nigeria
+country_event = {
+
+	id = 41000
+
+	title = "EVTNAME41000"
+	desc = "EVTDESC41000"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = NGR }
+		NOT = { tag = NGR }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = NGR_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = NGR }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = NGR }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = NGR }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = NGR }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = NGR_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = NGR_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = NGR } }
+			militancy = -10
+		}
+		NGR = { all_core = { remove_core = ENG } }
+		any_owned = { limit = { is_core = NGR }
+			secede_province = NGR
+			}
+		release_vassal = NGR
+		relation = {
+			who = NGR
+			value = 200
+		}
+		diplomatic_influence = {
+			who = NGR
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = NGR_independence_refused
+		any_owned = {
+			limit = { is_core = NGR }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Ethiopia
+country_event = {
+
+	id = 41001
+
+	title = "EVTNAME41001"
+	desc = "EVTDESC41001"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1944
+		any_owned_province = { is_core = ETH }
+		NOT = { tag = ETH }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = ETH_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = ETH }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = ETH }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = ETH }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = ETH }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = ETH_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = ETH_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = ETH } }
+			militancy = -10
+		}
+		ETH = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = ETH }
+			secede_province = ETH
+			}
+		release_vassal = ETH
+		relation = {
+			who = ETH
+			value = 200
+		}
+		diplomatic_influence = {
+			who = ETH
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = ETH_independence_refused
+		any_owned = {
+			limit = { is_core = ETH }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Libya
+country_event = {
+
+	id = 41002
+
+	title = "EVTNAME41002"
+	desc = "EVTDESC41002"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1951
+		any_owned_province = { is_core = LBY }
+		NOT = { tag = LBY }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = LBY_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = LBY }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = LBY }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = LBY }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = LBY }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = LBY_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = LBY_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = LBY } }
+			militancy = -10
+		}
+		LBY = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = LBY }
+			secede_province = LBY
+			}
+		release_vassal = LBY
+		relation = {
+			who = LBY
+			value = 200
+		}
+		diplomatic_influence = {
+			who = LBY
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = LBY_independence_refused
+		any_owned = {
+			limit = { is_core = LBY }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Sudan
+country_event = {
+
+	id = 41003
+
+	title = "EVTNAME41003"
+	desc = "EVTDESC41003"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1956
+		any_owned_province = { is_core = SUD }
+		NOT = { tag = SUD }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = SUD_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = SUD }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = SUD }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = SUD }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = SUD }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = SUD_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = SUD_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = SUD } }
+			militancy = -10
+		}
+		SUD = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = SUD }
+			secede_province = SUD
+			}
+		release_vassal = SUD
+		relation = {
+			who = SUD
+			value = 200
+		}
+		diplomatic_influence = {
+			who = SUD
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = SUD_independence_refused
+		any_owned = {
+			limit = { is_core = SUD }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Tunisia
+country_event = {
+
+	id = 41004
+
+	title = "EVTNAME41004"
+	desc = "EVTDESC41004"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1956
+		any_owned_province = { is_core = TUN }
+		NOT = { tag = TUN }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = TUN_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = TUN }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = TUN }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = TUN }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = TUN }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = TUN_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = TUN_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = TUN } }
+			militancy = -10
+		}
+		TUN = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = TUN }
+			secede_province = TUN
+			}
+		release_vassal = TUN
+		relation = {
+			who = TUN
+			value = 200
+		}
+		diplomatic_influence = {
+			who = TUN
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = TUN_independence_refused
+		any_owned = {
+			limit = { is_core = TUN }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Morocco
+country_event = {
+
+	id = 41005
+
+	title = "EVTNAME41005"
+	desc = "EVTDESC41005"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1956
+		any_owned_province = { is_core = MOR }
+		NOT = { tag = MOR }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = MOR_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = MOR }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = MOR }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = MOR }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = MOR }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = MOR_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = MOR_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = MOR } }
+			militancy = -10
+		}
+		MOR = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = MOR }
+			secede_province = MOR
+			}
+		release_vassal = MOR
+		relation = {
+			who = MOR
+			value = 200
+		}
+		diplomatic_influence = {
+			who = MOR
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = MOR_independence_refused
+		any_owned = {
+			limit = { is_core = MOR }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Ghana
+country_event = {
+
+	id = 41006
+
+	title = "EVTNAME41006"
+	desc = "EVTDESC41006"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1957
+		any_owned_province = { is_core = GHA }
+		NOT = { tag = GHA }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = GHA_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = GHA }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = GHA }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = GHA }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = GHA }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = GHA_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = GHA_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = GHA } }
+			militancy = -10
+		}
+		GHA = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = GHA }
+			secede_province = GHA
+			}
+		release_vassal = GHA
+		relation = {
+			who = GHA
+			value = 200
+		}
+		diplomatic_influence = {
+			who = GHA
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = GHA_independence_refused
+		any_owned = {
+			limit = { is_core = GHA }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Guinea
+country_event = {
+
+	id = 41007
+
+	title = "EVTNAME41007"
+	desc = "EVTDESC41007"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1958
+		any_owned_province = { is_core = GNE }
+		NOT = { tag = GNE }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = GNE_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = GNE }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = GNE }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = GNE }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = GNE }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = GNE_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = GNE_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = GNE } }
+			militancy = -10
+		}
+		GNE = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = GNE }
+			secede_province = GNE
+			}
+		release_vassal = GNE
+		relation = {
+			who = GNE
+			value = 200
+		}
+		diplomatic_influence = {
+			who = GNE
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = GNE_independence_refused
+		any_owned = {
+			limit = { is_core = GNE }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Cameroon
+country_event = {
+
+	id = 41008
+
+	title = "EVTNAME41008"
+	desc = "EVTDESC41008"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = CMR }
+		NOT = { tag = CMR }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = CMR_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = CMR }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = CMR }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = CMR }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = CMR }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = CMR_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = CMR_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = CMR } }
+			militancy = -10
+		}
+		CMR = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = CMR }
+			secede_province = CMR
+			}
+		release_vassal = CMR
+		relation = {
+			who = CMR
+			value = 200
+		}
+		diplomatic_influence = {
+			who = CMR
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = CMR_independence_refused
+		any_owned = {
+			limit = { is_core = CMR }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Togo
+country_event = {
+
+	id = 41009
+
+	title = "EVTNAME41009"
+	desc = "EVTDESC41009"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = TOG }
+		NOT = { tag = TOG }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = TOG_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = TOG }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = TOG }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = TOG }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = TOG }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = TOG_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = TOG_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = TOG } }
+			militancy = -10
+		}
+		TOG = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = TOG }
+			secede_province = TOG
+			}
+		release_vassal = TOG
+		relation = {
+			who = TOG
+			value = 200
+		}
+		diplomatic_influence = {
+			who = TOG
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = TOG_independence_refused
+		any_owned = {
+			limit = { is_core = TOG }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Mali
+country_event = {
+
+	id = 41010
+
+	title = "EVTNAME41010"
+	desc = "EVTDESC41010"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = MLI }
+		NOT = { tag = MLI }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = MLI_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = MLI }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = MLI }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = MLI }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = MLI }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = MLI_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = MLI_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = MLI } }
+			militancy = -10
+		}
+		MLI = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = MLI }
+			secede_province = MLI
+			}
+		release_vassal = MLI
+		relation = {
+			who = MLI
+			value = 200
+		}
+		diplomatic_influence = {
+			who = MLI
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = MLI_independence_refused
+		any_owned = {
+			limit = { is_core = MLI }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Senegal
+country_event = {
+
+	id = 41011
+
+	title = "EVTNAME41011"
+	desc = "EVTDESC41011"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = SNG }
+		NOT = { tag = SNG }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = SNG_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = SNG }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = SNG }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = SNG }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = SNG }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = SNG_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = SNG_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = SNG } }
+			militancy = -10
+		}
+		SNG = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = SNG }
+			secede_province = SNG
+			}
+		release_vassal = SNG
+		relation = {
+			who = SNG
+			value = 200
+		}
+		diplomatic_influence = {
+			who = SNG
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = SNG_independence_refused
+		any_owned = {
+			limit = { is_core = SNG }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Madagascar
+country_event = {
+
+	id = 41012
+
+	title = "EVTNAME41012"
+	desc = "EVTDESC41012"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = MAD }
+		NOT = { tag = MAD }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = MAD_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = MAD }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = MAD }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = MAD }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = MAD }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = MAD_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = MAD_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = MAD } }
+			militancy = -10
+		}
+		MAD = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = MAD }
+			secede_province = MAD
+			}
+		release_vassal = MAD
+		relation = {
+			who = MAD
+			value = 200
+		}
+		diplomatic_influence = {
+			who = MAD
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = MAD_independence_refused
+		any_owned = {
+			limit = { is_core = MAD }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Democratic Republic of Congo
+country_event = {
+
+	id = 41013
+
+	title = "EVTNAME41013"
+	desc = "EVTDESC41013"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = CNG }
+		NOT = { tag = CNG }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = CNG_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = CNG }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = CNG }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = CNG }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = CNG }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = CNG_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = CNG_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = CNG } }
+			militancy = -10
+		}
+		CNG = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = CNG }
+			secede_province = CNG
+			}
+		release_vassal = CNG
+		relation = {
+			who = CNG
+			value = 200
+		}
+		diplomatic_influence = {
+			who = CNG
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = CNG_independence_refused
+		any_owned = {
+			limit = { is_core = CNG }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Somalia
+country_event = {
+
+	id = 41014
+
+	title = "EVTNAME41014"
+	desc = "EVTDESC41014"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = SOM }
+		NOT = { tag = SOM }
+		NOT = { 
+			AND = {
+				tag = ENG
+				KNY = { exists = no }
+			}
+		}
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = SOM_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = SOM }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = SOM }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = SOM }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = SOM }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = SOM_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = SOM_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = SOM } }
+			militancy = -10
+		}
+		SOM = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = SOM }
+			secede_province = SOM
+			}
+		release_vassal = SOM
+		relation = {
+			who = SOM
+			value = 200
+		}
+		diplomatic_influence = {
+			who = SOM
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = SOM_independence_refused
+		any_owned = {
+			limit = { is_core = SOM }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Dahomey
+country_event = {
+
+	id = 41015
+
+	title = "EVTNAME41015"
+	desc = "EVTDESC41015"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = DAH }
+		NOT = { tag = DAH }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = DAH_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = DAH }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = DAH }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = DAH }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = DAH }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = DAH_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = DAH_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = DAH } }
+			militancy = -10
+		}
+		DAH = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = DAH }
+			secede_province = DAH
+			}
+		release_vassal = DAH
+		relation = {
+			who = DAH
+			value = 200
+		}
+		diplomatic_influence = {
+			who = DAH
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = DAH_independence_refused
+		any_owned = {
+			limit = { is_core = DAH }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Benin
+country_event = {
+
+	id = 41016
+
+	title = "EVTNAME41016"
+	desc = "EVTDESC41016"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = BEN }
+		NOT = { tag = BEN }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = BEN_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = BEN }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = BEN }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = BEN }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = BEN }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = BEN_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = BEN_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = BEN } }
+			militancy = -10
+		}
+		BEN = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = BEN }
+			secede_province = BEN
+			}
+		release_vassal = BEN
+		relation = {
+			who = BEN
+			value = 200
+		}
+		diplomatic_influence = {
+			who = BEN
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = BEN_independence_refused
+		any_owned = {
+			limit = { is_core = BEN }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Niger
+country_event = {
+
+	id = 41017
+
+	title = "EVTNAME41017"
+	desc = "EVTDESC41017"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = NIG }
+		NOT = { tag = NIG }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = NIG_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = NIG }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = NIG }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = NIG }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = NIG }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = NIG_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = NIG_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = NIG } }
+			militancy = -10
+		}
+		NIG = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = NIG }
+			secede_province = NIG
+			}
+		release_vassal = NIG
+		relation = {
+			who = NIG
+			value = 200
+		}
+		diplomatic_influence = {
+			who = NIG
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = NIG_independence_refused
+		any_owned = {
+			limit = { is_core = NIG }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Burkina Faso
+country_event = {
+
+	id = 41018
+
+	title = "EVTNAME41018"
+	desc = "EVTDESC41018"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = BKF }
+		NOT = { tag = BKF }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = BKF_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = BKF }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = BKF }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = BKF }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = BKF }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = BKF_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = BKF_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = BKF } }
+			militancy = -10
+		}
+		BKF = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = BKF }
+			secede_province = BKF
+			}
+		release_vassal = BKF
+		relation = {
+			who = BKF
+			value = 200
+		}
+		diplomatic_influence = {
+			who = BKF
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = BKF_independence_refused
+		any_owned = {
+			limit = { is_core = BKF }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Ivory Coast
+country_event = {
+
+	id = 41019
+
+	title = "EVTNAME41019"
+	desc = "EVTDESC41019"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = IVC }
+		NOT = { tag = IVC }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = IVC_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = IVC }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = IVC }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = IVC }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = IVC }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = IVC_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = IVC_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = IVC } }
+			militancy = -10
+		}
+		IVC = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = IVC }
+			secede_province = IVC
+			}
+		release_vassal = IVC
+		relation = {
+			who = IVC
+			value = 200
+		}
+		diplomatic_influence = {
+			who = IVC
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = IVC_independence_refused
+		any_owned = {
+			limit = { is_core = IVC }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Chad
+country_event = {
+
+	id = 41020
+
+	title = "EVTNAME41020"
+	desc = "EVTDESC41020"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = CHD }
+		NOT = { tag = CHD }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = CHD_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = CHD }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = CHD }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = CHD }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = CHD }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = CHD_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = CHD_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = CHD } }
+			militancy = -10
+		}
+		CHD = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = CHD }
+			secede_province = CHD
+			}
+		release_vassal = CHD
+		relation = {
+			who = CHD
+			value = 200
+		}
+		diplomatic_influence = {
+			who = CHD
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = CHD_independence_refused
+		any_owned = {
+			limit = { is_core = CHD }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Central African Republic
+country_event = {
+
+	id = 41021
+
+	title = "EVTNAME41021"
+	desc = "EVTDESC41021"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = CAR }
+		NOT = { tag = CAR }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = CAR_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = CAR }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = CAR }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = CAR }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = CAR }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = CAR_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = CAR_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = CAR } }
+			militancy = -10
+		}
+		CAR = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = CAR }
+			secede_province = CAR
+			}
+		release_vassal = CAR
+		relation = {
+			who = CAR
+			value = 200
+		}
+		diplomatic_influence = {
+			who = CAR
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = CAR_independence_refused
+		any_owned = {
+			limit = { is_core = CAR }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Republic of the Congo
+country_event = {
+
+	id = 41022
+
+	title = "EVTNAME41022"
+	desc = "EVTDESC41022"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = CGO }
+		NOT = { tag = CGO }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = CGO_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = CGO }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = CGO }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = CGO }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = CGO }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = CGO_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = CGO_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = CGO } }
+			militancy = -10
+		}
+		CGO = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = CGO }
+			secede_province = CGO
+			}
+		release_vassal = CGO
+		relation = {
+			who = CGO
+			value = 200
+		}
+		diplomatic_influence = {
+			who = CGO
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = CGO_independence_refused
+		any_owned = {
+			limit = { is_core = CGO }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Gabon
+country_event = {
+
+	id = 41023
+
+	title = "EVTNAME41023"
+	desc = "EVTDESC41023"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = GAB }
+		NOT = { tag = GAB }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = GAB_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = GAB }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = GAB }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = GAB }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = GAB }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = GAB_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = GAB_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = GAB } }
+			militancy = -10
+		}
+		GAB = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = GAB }
+			secede_province = GAB
+			}
+		release_vassal = GAB
+		relation = {
+			who = GAB
+			value = 200
+		}
+		diplomatic_influence = {
+			who = GAB
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = GAB_independence_refused
+		any_owned = {
+			limit = { is_core = GAB }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Mauritania
+country_event = {
+
+	id = 41024
+
+	title = "EVTNAME41024"
+	desc = "EVTDESC41024"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1960
+		any_owned_province = { is_core = TRZ }
+		NOT = { tag = TRZ }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = TRZ_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = TRZ }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = TRZ }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = TRZ }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = TRZ }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = TRZ_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = TRZ_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = TRZ } }
+			militancy = -10
+		}
+		TRZ = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = TRZ }
+			secede_province = TRZ
+			}
+		release_vassal = TRZ
+		relation = {
+			who = TRZ
+			value = 200
+		}
+		diplomatic_influence = {
+			who = TRZ
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = TRZ_independence_refused
+		any_owned = {
+			limit = { is_core = TRZ }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Sierra Leone
+country_event = {
+
+	id = 41025
+
+	title = "EVTNAME41025"
+	desc = "EVTDESC41025"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1961
+		any_owned_province = { is_core = SLE }
+		NOT = { tag = SLE }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = SLE_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = SLE }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = SLE }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = SLE }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = SLE }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = SLE_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = SLE_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = SLE } }
+			militancy = -10
+		}
+		SLE = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = SLE }
+			secede_province = SLE
+			}
+		release_vassal = SLE
+		relation = {
+			who = SLE
+			value = 200
+		}
+		diplomatic_influence = {
+			who = SLE
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = SLE_independence_refused
+		any_owned = {
+			limit = { is_core = SLE }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Tanganyika
+country_event = {
+
+	id = 41026
+
+	title = "EVTNAME41026"
+	desc = "EVTDESC41026"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1961
+		any_owned_province = { is_core = TNZ }
+		NOT = { tag = TNZ }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = TNZ_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = TNZ }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = TNZ }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = TNZ }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = TNZ }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = TNZ_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = TNZ_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = TNZ } }
+			militancy = -10
+		}
+		TNZ = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = TNZ }
+			secede_province = TNZ
+			}
+		release_vassal = TNZ
+		relation = {
+			who = TNZ
+			value = 200
+		}
+		diplomatic_influence = {
+			who = TNZ
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = TNZ_independence_refused
+		any_owned = {
+			limit = { is_core = TNZ }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Burundi
+country_event = {
+
+	id = 41027
+
+	title = "EVTNAME41027"
+	desc = "EVTDESC41027"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1962
+		any_owned_province = { is_core = BRD }
+		NOT = { tag = BRD }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = BRD_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = BRD }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = BRD }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = BRD }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = BRD }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = BRD_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = BRD_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = BRD } }
+			militancy = -10
+		}
+		BRD = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = BRD }
+			secede_province = BRD
+			}
+		release_vassal = BRD
+		relation = {
+			who = BRD
+			value = 200
+		}
+		diplomatic_influence = {
+			who = BRD
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = BRD_independence_refused
+		any_owned = {
+			limit = { is_core = BRD }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Rwanda
+country_event = {
+
+	id = 41028
+
+	title = "EVTNAME41028"
+	desc = "EVTDESC41028"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1962
+		any_owned_province = { is_core = RWA }
+		NOT = { tag = RWA }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = RWA_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = RWA }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = RWA }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = RWA }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = RWA }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = RWA_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = RWA_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = RWA } }
+			militancy = -10
+		}
+		RWA = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = RWA }
+			secede_province = RWA
+			}
+		release_vassal = RWA
+		relation = {
+			who = RWA
+			value = 200
+		}
+		diplomatic_influence = {
+			who = RWA
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = RWA_independence_refused
+		any_owned = {
+			limit = { is_core = RWA }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Algeria
+country_event = {
+
+	id = 41029
+
+	title = "EVTNAME41029"
+	desc = "EVTDESC41029"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1962
+		any_owned_province = { is_core = ALD }
+		NOT = { tag = ALD }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = ALD_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = ALD }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = ALD }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = ALD }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = ALD }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = ALD_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = ALD_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = ALD } }
+			militancy = -10
+		}
+		ALD = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = ALD }
+			secede_province = ALD
+			}
+		release_vassal = ALD
+		relation = {
+			who = ALD
+			value = 200
+		}
+		diplomatic_influence = {
+			who = ALD
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = ALD_independence_refused
+		any_owned = {
+			limit = { is_core = ALD }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Uganda
+country_event = {
+
+	id = 41030
+
+	title = "EVTNAME41030"
+	desc = "EVTDESC41030"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1962
+		any_owned_province = { is_core = UGA }
+		NOT = { tag = UGA }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = UGA_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = UGA }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = UGA }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = UGA }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = UGA }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = UGA_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = UGA_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = UGA } }
+			militancy = -10
+		}
+		UGA = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = UGA }
+			secede_province = UGA
+			}
+		release_vassal = UGA
+		relation = {
+			who = UGA
+			value = 200
+		}
+		diplomatic_influence = {
+			who = UGA
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = UGA_independence_refused
+		any_owned = {
+			limit = { is_core = UGA }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Kenya
+country_event = {
+
+	id = 41031
+
+	title = "EVTNAME41031"
+	desc = "EVTDESC41031"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1963
+		any_owned_province = { is_core = KNY }
+		NOT = { tag = KNY }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = KNY_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = KNY }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = KNY }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = KNY }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = KNY }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = KNY_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = KNY_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = KNY } }
+			militancy = -10
+		}
+		KNY = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = KNY }
+			secede_province = KNY
+			}
+		release_vassal = KNY
+		relation = {
+			who = KNY
+			value = 200
+		}
+		diplomatic_influence = {
+			who = KNY
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = KNY_independence_refused
+		any_owned = {
+			limit = { is_core = KNY }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Zanzibar
+country_event = {
+
+	id = 41032
+
+	title = "EVTNAME41032"
+	desc = "EVTDESC41032"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1963
+		any_owned_province = { is_core = ZAN }
+		NOT = { tag = ZAN }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = ZAN_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = ZAN }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = ZAN }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = ZAN }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = ZAN }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = ZAN_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = ZAN_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = ZAN } }
+			militancy = -10
+		}
+		ZAN = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = ZAN }
+			secede_province = ZAN
+			}
+		release_vassal = ZAN
+		relation = {
+			who = ZAN
+			value = 200
+		}
+		diplomatic_influence = {
+			who = ZAN
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = ZAN_independence_refused
+		any_owned = {
+			limit = { is_core = ZAN }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Malawi
+country_event = {
+
+	id = 41033
+
+	title = "EVTNAME41033"
+	desc = "EVTDESC41033"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1964
+		any_owned_province = { is_core = MLW }
+		NOT = { tag = MLW }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = MLW_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = MLW }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = MLW }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = MLW }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = MLW }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = MLW_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = MLW_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = MLW } }
+			militancy = -10
+		}
+		MLW = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = MLW }
+			secede_province = MLW
+			}
+		release_vassal = MLW
+		relation = {
+			who = MLW
+			value = 200
+		}
+		diplomatic_influence = {
+			who = MLW
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = MLW_independence_refused
+		any_owned = {
+			limit = { is_core = MLW }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Zambia
+country_event = {
+
+	id = 41034
+
+	title = "EVTNAME41034"
+	desc = "EVTDESC41034"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1964
+		any_owned_province = { is_core = ZAM }
+		NOT = { tag = ZAM }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = ZAM_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = ZAM }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = ZAM }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = ZAM }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = ZAM }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = ZAM_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = ZAM_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = ZAM } }
+			militancy = -10
+		}
+		ZAM = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = ZAM }
+			secede_province = ZAM
+			}
+		release_vassal = ZAM
+		relation = {
+			who = ZAM
+			value = 200
+		}
+		diplomatic_influence = {
+			who = ZAM
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = ZAM_independence_refused
+		any_owned = {
+			limit = { is_core = ZAM }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of The Gambia
+country_event = {
+
+	id = 41035
+
+	title = "EVTNAME41035"
+	desc = "EVTDESC41035"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1965
+		any_owned_province = { is_core = GMB }
+		NOT = { tag = GMB }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = GMB_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = GMB }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = GMB }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = GMB }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = GMB }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = GMB_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = GMB_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = GMB } }
+			militancy = -10
+		}
+		GMB = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = GMB }
+			secede_province = GMB
+			}
+		release_vassal = GMB
+		relation = {
+			who = GMB
+			value = 200
+		}
+		diplomatic_influence = {
+			who = GMB
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = GMB_independence_refused
+		any_owned = {
+			limit = { is_core = GMB }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Botswana
+country_event = {
+
+	id = 41036
+
+	title = "EVTNAME41036"
+	desc = "EVTDESC41036"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1966
+		any_owned_province = { is_core = TSW }
+		NOT = { tag = TSW }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = TSW_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = TSW }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = TSW }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = TSW }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = TSW }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = TSW_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = TSW_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = TSW } }
+			militancy = -10
+		}
+		TSW = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = TSW }
+			secede_province = TSW
+			}
+		release_vassal = TSW
+		relation = {
+			who = TSW
+			value = 200
+		}
+		diplomatic_influence = {
+			who = TSW
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = TSW_independence_refused
+		any_owned = {
+			limit = { is_core = TSW }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Lesotho
+country_event = {
+
+	id = 41037
+
+	title = "EVTNAME41037"
+	desc = "EVTDESC41037"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1966
+		any_owned_province = { is_core = BSH }
+		NOT = { tag = BSH }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = BSH_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = BSH }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = BSH }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = BSH }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = BSH }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = BSH_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = BSH_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = BSH } }
+			militancy = -10
+		}
+		BSH = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = BSH }
+			secede_province = BSH
+			}
+		release_vassal = BSH
+		relation = {
+			who = BSH
+			value = 200
+		}
+		diplomatic_influence = {
+			who = BSH
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = BSH_independence_refused
+		any_owned = {
+			limit = { is_core = BSH }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Equatorial Guinea
+country_event = {
+
+	id = 41038
+
+	title = "EVTNAME41038"
+	desc = "EVTDESC41038"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1968
+		any_owned_province = { is_core = EQG }
+		NOT = { tag = EQG }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = EQG_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = EQG }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = EQG }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = EQG }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = EQG }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = EQG_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = EQG_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = EQG } }
+			militancy = -10
+		}
+		EQG = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = EQG }
+			secede_province = EQG
+			}
+		release_vassal = EQG
+		relation = {
+			who = EQG
+			value = 200
+		}
+		diplomatic_influence = {
+			who = EQG
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = EQG_independence_refused
+		any_owned = {
+			limit = { is_core = EQG }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Mozambique
+country_event = {
+
+	id = 41039
+
+	title = "EVTNAME41039"
+	desc = "EVTDESC41039"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1975
+		any_owned_province = { is_core = MOZ }
+		NOT = { tag = MOZ }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = MOZ_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = MOZ }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = MOZ }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = MOZ }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = MOZ }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = MOZ_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = MOZ_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = MOZ } }
+			militancy = -10
+		}
+		MOZ = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = MOZ }
+			secede_province = MOZ
+			}
+		release_vassal = MOZ
+		relation = {
+			who = MOZ
+			value = 200
+		}
+		diplomatic_influence = {
+			who = MOZ
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = MOZ_independence_refused
+		any_owned = {
+			limit = { is_core = MOZ }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Angola
+country_event = {
+
+	id = 41040
+
+	title = "EVTNAME41040"
+	desc = "EVTDESC41040"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1975
+		any_owned_province = { is_core = ANG }
+		NOT = { tag = ANG }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = ANG_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = ANG }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = ANG }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = ANG }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = ANG }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = ANG_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = ANG_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = ANG } }
+			militancy = -10
+		}
+		ANG = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = ANG }
+			secede_province = ANG
+			}
+		release_vassal = ANG
+		relation = {
+			who = ANG
+			value = 200
+		}
+		diplomatic_influence = {
+			who = ANG
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = ANG_independence_refused
+		any_owned = {
+			limit = { is_core = ANG }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Djibouti
+country_event = {
+
+	id = 41041
+
+	title = "EVTNAME41041"
+	desc = "EVTDESC41041"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1977
+		any_owned_province = { is_core = DJI }
+		NOT = { tag = DJI }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = DJI_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = DJI }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = DJI }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = DJI }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = DJI }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = DJI_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = DJI_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = DJI } }
+			militancy = -10
+		}
+		DJI = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = DJI }
+			secede_province = DJI
+			}
+		release_vassal = DJI
+		relation = {
+			who = DJI
+			value = 200
+		}
+		diplomatic_influence = {
+			who = DJI
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = DJI_independence_refused
+		any_owned = {
+			limit = { is_core = DJI }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Western Sahara
+country_event = {
+
+	id = 41042
+
+	title = "EVTNAME41042"
+	desc = "EVTDESC41042"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1976
+		any_owned_province = { is_core = WSA }
+		NOT = { tag = WSA }
+		NOT = { capital_scope = { continent = africa } }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = WSA_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = WSA }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = WSA }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = WSA }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = WSA }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = WSA_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = WSA_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = WSA } }
+			militancy = -10
+		}
+		WSA = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = WSA }
+			secede_province = WSA
+			}
+		release_vassal = WSA
+		relation = {
+			who = WSA
+			value = 200
+		}
+		diplomatic_influence = {
+			who = WSA
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = WSA_independence_refused
+		any_owned = {
+			limit = { is_core = WSA }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Malta
+country_event = {
+
+	id = 41043
+
+	title = "EVTNAME41043"
+	desc = "EVTDESC41043"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1964
+		any_owned_province = { is_core = MLT }
+		NOT = { tag = MLT }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = MLT_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = MLT }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = MLT }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = MLT }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = MLT }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = MLT_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = MLT_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = MLT } }
+			militancy = -10
+		}
+		MLT = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = MLT }
+			secede_province = MLT
+			}
+		release_vassal = MLT
+		relation = {
+			who = MLT
+			value = 200
+		}
+		diplomatic_influence = {
+			who = MLT
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = MLT_independence_refused
+		any_owned = {
+			limit = { is_core = MLT }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+
+#Independence of Namibia
+country_event = {
+
+	id = 41044
+
+	title = "EVTNAME41044"
+	desc = "EVTDESC41044"
+	picture = "decolonization_map"
+
+	trigger = {
+		war = no
+		year = 1990
+		any_owned_province = { is_core = NMB }
+		NOT = { tag = NMB }
+	}
+
+	mean_time_to_happen = {
+		months = 3
+		modifier = {
+			factor = 10
+			has_country_flag = NMB_independence_refused
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = NMB }
+				average_militancy = 3
+			}
+		}
+		modifier = {
+			factor = 0.8
+			any_state = {
+				any_owned_province = { is_core = NMB }
+				average_militancy = 4
+			}
+		}
+		modifier = {
+			factor = 0.9
+			any_state = {
+				any_owned_province = { is_core = NMB }
+				average_militancy = 5
+			}
+		}
+		modifier = {
+			factor = 1
+			any_state = {
+				any_owned_province = { is_core = NMB }
+				average_militancy = 6
+			}
+		}
+		modifier = {
+			factor = 1
+			phenomenalism = 1
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = human_rights
+			NOT = { has_country_flag = NMB_independence_refused }
+		}
+	}
+
+	option = {
+		name = "EVT44330OPTA"
+		clr_country_flag = NMB_independence_refused
+		prestige = -20
+		badboy = -5
+		any_pop = {
+			limit = { location = { is_core = NMB } }
+			militancy = -10
+		}
+		NMB = { all_core = { remove_core = THIS } }
+		any_owned = { limit = { is_core = NMB }
+			secede_province = NMB
+			}
+		release_vassal = NMB
+		relation = {
+			who = NMB
+			value = 200
+		}
+		diplomatic_influence = {
+			who = NMB
+			value = 200
+		}
+		any_pop = {
+			consciousness = 1
+		}
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				OR = {
+					government = fascist_dictatorship
+					government = presidential_dictatorship
+				}
+			}
+			modifier = {
+				factor = 0.25
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 1.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				government = hms_government
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 3
+			}
+			modifier = {
+				factor = 1.2
+				militancy = 5
+			}
+			
+		}	
+	}
+	option = {
+		name = "EVT44330OPTB"
+		set_country_flag = NMB_independence_refused
+		any_owned = {
+			limit = { is_core = NMB }
+			any_pop = {
+				militancy = 3
+			}
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 1.75
+				government = absolute_monarchy
+			}
+			modifier = {
+				factor = 0.5
+				government = democracy
+			}
+			modifier = {
+				factor = 1.5
+				war_policy = jingoism
+			}
+			modifier = {
+				factor = 1.25
+				war_policy = pro_military
+			}
+			modifier = {
+				factor = 0.75
+				war_policy = anti_military
+			}
+			modifier = {
+				factor = 0.5
+				war_policy = pacifism
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 3
+			}
+			modifier = {
+				factor = 0.8
+				militancy = 5
+			}
+		}
+	}
+}
+

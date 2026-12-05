@@ -1,0 +1,986 @@
+#Sphere of Influence
+SYR = {
+	value = 150		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+}
+CZH = {
+	value = 150		#relation
+	level = 4		#3=cordial, 4 = friendly, 5 sphere
+}
+ROM = {
+	value = 125	#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+}
+POL = {
+	value = 145		#relation
+	level = 4		#3=cordial, 4 = friendly, 5 sphere
+}
+BEL = {
+	value = 150		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+GRE = {
+	value = 125		#relation
+	level = 4		#3=cordial, 4 = friendly, 5 sphere
+}
+
+FIN = {
+	value = 125		#relation
+	level = 4		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 5
+}
+
+YUG = {
+	value = 125		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+}
+
+LUX = {
+	value = 125		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+SWI = {
+	value = 125		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+ITA = {
+	value = 125		#relation
+}
+
+YNN = {
+	value = 75
+	influence_value = 25
+}
+
+GXI = {
+	value = 75
+	influence_value = 25
+}GER = {
+	value = -200
+}
+
+KUK = {
+	value = -150
+	}RUS = {
+	value = 200
+	}NET = {
+	value = 150
+	}TUR = {
+	value = -100	}
+
+
+army = {
+    name = "Arm�e du Nord"
+    leader = {
+        name = "Charles De Gaulle"
+        date = 1936.1.1
+        type = land
+        personality = disciplined
+        background = elderly
+        prestige = 0.1
+		picture = "european_general_26"
+    }
+    location = 399  #Lillie
+
+    regiment = {
+        name = "1�re Division d'Infanterie"
+        type = infantry
+        home = 425
+    }
+    regiment = {
+        name = "1�re Division d'Artillerie"
+        type = artillery
+        home = 425
+    }
+    regiment = {
+        name = "1�re Division d'Ing�nieurs"
+        type = engineer
+        home = 425
+    }
+    regiment = {
+        name = "1�re Division de Cavalerie"
+        type = cavalry
+        home = 425
+    }
+	regiment = {
+        name = "1�re Division Blind�e"
+        type = tank
+        home = 404
+    }
+}
+
+army = {
+    name = "Arm�e de l'Est"
+    leader = {
+        name = "Maxime Weygand"
+        date = 1936.1.1
+        type = land
+        personality = cautious
+        background = old_school
+        prestige = 0.1
+		picture = "european_general_20"
+    }
+    location = 409  #Strasbourg
+
+    regiment = {
+        name = "2�me Division d'Infanterie"
+        type = infantry
+        home = 409
+    }
+    regiment = {
+        name = "2�me Division d'Artillerie"
+        type = artillery
+        home = 411
+    }
+	regiment = {
+        name = "2�me Division d'Artillerie"
+        type = artillery
+        home = 412
+    }
+    regiment = {
+        name = "2�me Division d'Ing�nieurs"
+        type = engineer
+        home = 432
+    }
+	 regiment = {
+        name = "2�me Division d'Ing�nieurs"
+        type = engineer
+        home = 432
+    }
+    regiment = {
+        name = "2�me Division de Cavalerie"
+        type = cavalry
+        home = 480
+    }
+	regiment = {
+        name = "2�me Division Blind�e"
+        type = tank
+        home = 409
+    }
+}
+
+army = {
+    name = "Arm�e du Sud"
+    leader = {
+        name = "Jean-Baptiste Estienne"
+        date = 1936.1.1
+        type = land
+        personality = aggressive
+        background = drillmaster
+        prestige = 0.1
+		picture = "european_general_21"
+    }
+    location = 467  #Marseille
+
+    regiment = {
+        name = "3�me Division d'Infanterie"
+        type = infantry
+        home = 461
+    }
+	 regiment = {
+        name = "3�me Division d'Infanterie"
+        type = infantry
+        home = 467
+    }
+    regiment = {
+        name = "3�me Division d'Artillerie"
+        type = artillery
+        home = 467
+    }
+	regiment = {
+        name = "3�me Division d'Artillerie"
+        type = artillery
+        home = 467
+    }
+    regiment = {
+        name = "3�me Division d'Ing�nieurs"
+        type = engineer
+        home = 470
+    }
+	regiment = {
+        name = "3�me Division d'Ing�nieurs"
+        type = engineer
+        home = 467
+    }
+    regiment = {
+        name = "3�me Division de Cavalerie"
+        type = cavalry
+        home = 500
+    }
+	regiment = {
+        name = "2�me Division Blind�e"
+        type = tank
+        home = 472
+    }
+}
+
+army = {
+    name = "Arm�e de l'Ouest"
+    leader = {
+        name = "Louis Franchet d'Esp�rey"
+        date = 1936.1.1
+        type = land
+        personality = balanced
+        background = experienced
+        prestige = 0.1
+		picture = "european_general_27"
+    }
+    location = 424  #Rennes
+
+    regiment = {
+        name = "4�me Division d'Infanterie"
+        type = infantry
+        home = 420
+    }
+	regiment = {
+        name = "4�me Division d'Infanterie"
+        type = infantry
+        home = 421
+    }
+    regiment = {
+        name = "4�me Division d'Artillerie"
+        type = artillery
+        home = 421
+    }
+	regiment = {
+        name = "4�me Division d'Artillerie"
+        type = artillery
+        home = 424
+    }
+    regiment = {
+        name = "4�me Division d'Ing�nieurs"
+        type = engineer
+        home = 422
+    }
+	regiment = {
+        name = "4�me Division d'Ing�nieurs"
+        type = engineer
+        home = 424
+    }
+	regiment = {
+        name = "1er Groupe de Chasse"
+        type = plane
+        home = 424
+    }
+	regiment = {
+        name = "1er Groupe de Chasse"
+        type = plane
+        home = 434
+    }
+}
+
+army = {
+    name = "Arm�e du Centre"
+    leader = {
+        name = "Joseph Joffre"
+        date = 1936.1.1
+        type = land
+        personality = calm
+        background = old_school
+        prestige = 0.1
+		picture = "european_general_63"
+    }
+    location = 448  # Clermont-Ferrand
+
+    regiment = {
+        name = "5�me Division d'Infanterie"
+        type = infantry
+        home = 425
+    }
+	regiment = {
+        name = "5�me Division d'Infanterie"
+        type = infantry
+        home = 448
+    }
+	regiment = {
+        name = "5�me Division d'Infanterie"
+        type = infantry
+        home = 451
+    }
+	regiment = {
+        name = "5�me Division d'Infanterie"
+        type = infantry
+        home = 451
+    }
+	regiment = {
+        name = "5�me Division d'Infanterie"
+        type = infantry
+        home = 451
+    }
+    regiment = {
+        name = "5�me Division d'Artillerie"
+        type = artillery
+        home = 451
+    }
+	regiment = {
+        name = "5�me Division d'Artillerie"
+        type = artillery
+        home = 458
+    }
+	regiment = {
+        name = "5�me Division d'Artillerie"
+        type = artillery
+        home = 455
+    }
+    regiment = {
+        name = "5�me Division d'Ing�nieurs"
+        type = engineer
+        home = 454
+    }
+	regiment = {
+        name = "5�me Division d'Ing�nieurs"
+        type = engineer
+        home = 459
+    }
+}
+
+army = {
+    name = "Arm�e de Paris"
+     leader = {
+        name = "Maurice Gamelin"
+        date = 1936.1.1
+        type = land
+        personality = cautious
+        background = aristocrat
+        prestige = 0.2
+		picture = "european_general_30"
+    }
+    location = 425  #Paris
+
+    regiment = {
+        name = "6�me Division d'Infanterie"
+        type = infantry
+        home = 425
+    }
+	regiment = {
+        name = "5�me Division d'Infanterie"
+        type = infantry
+        home = 425
+    }
+	regiment = {
+        name = "5�me Division d'Infanterie"
+        type = infantry
+        home = 425
+    }
+    regiment = {
+        name = "6�me Division d'Artillerie"
+        type = artillery
+        home = 425
+    }
+	regiment = {
+        name = "5�me Division d'Artillerie"
+        type = artillery
+        home = 425
+    }
+    regiment = {
+        name = "6�me Division d'Ing�nieurs"
+        type = engineer
+        home = 425
+    }
+	regiment = {
+        name = "5�me Division d'Ing�nieurs"
+        type = engineer
+        home = 425
+    }
+	regiment = {
+        name = "2�me Groupe de Chasse"
+        type = plane
+        home = 425
+    }
+	regiment = {
+        name = "2�me Groupe de Chasse"
+        type = plane
+        home = 425
+    }
+	regiment = {
+        name = "3�me Division Blind�e"
+        type = tank
+        home = 425
+    }
+	regiment = {
+        name = "3�me Division Blind�e"
+        type = tank
+        home = 425
+    }
+}
+
+army = {
+	name = "Troupes d'Afrique" #done
+	location = 1706
+	regiment = {
+		name= "1.La Legion Etranger"
+		type = infantry
+		home = 415
+	}
+
+	regiment = {
+		name= "2.La Legion Etranger"
+		type = infantry
+		home = 415
+	}
+
+	regiment = {
+		name= "3.La Legion Etranger"
+		type = infantry
+		home = 416
+	}
+
+	regiment = {
+		name= "1.1�re Division  d'Afrique"
+		type = infantry
+		home = 1700
+	}
+
+	regiment = {
+		name= "2.1�re Division  d'Afrique"
+		type = infantry
+		home = 1709
+	}
+
+	regiment = {
+		name= "3.1�re Division  d'Afrique"
+		type = infantry
+		home = 1705
+	}
+
+}
+
+army = {
+	name = "Troupes d'Indochine"
+	location = 1380
+	regiment = {
+		name= "1.11�me Division d'Infanterie"
+		type = infantry
+		home = 399
+	}
+
+	regiment = {
+		name= "2.11�me Division d'Infanterie"
+		type = infantry
+		home = 399
+	}
+
+	regiment = {
+		name= "3.11�me Division d'Infanterie"
+		type = infantry
+		home = 399
+	}
+
+	regiment = {
+		name= "1.12�me Division d'Infanterie"
+		type = infantry
+		home = 401
+	}
+
+	regiment = {
+		name= "2.12�me Division d'Infanterie"
+		type = infantry
+		home = 401
+	}
+
+	regiment = {
+		name= "3.12�me Division d'Infanterie"
+		type = engineer
+		home = 401
+	}
+
+}
+
+navy = {
+	name = "Escadre du Nord"
+	location = 420
+	ship = {
+		name = "Gloire"
+		type = ironclad
+	}
+	
+	ship = {
+		name = "Renomm�e"
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "Imp�ratrice Eug�nie"
+		type = commerce_raider
+	}
+	
+	ship = {
+		name = "Foudre"
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "Audacieuse"
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "Ardente"
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "Imp�tueuse"
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "Souveraine"
+		type = commerce_raider
+	}
+	
+	ship = {
+		name = "Alg�siras"
+		type = manowar
+	}
+
+	ship = {
+		name = "Redoubtable"
+		type = manowar
+	}
+	
+	ship = {
+		name = "Imp�rial"
+		type = manowar
+	}
+
+	ship = {
+		name = "Ville de Nantes"
+		type = manowar
+	}
+
+	ship = {
+		name = "Jean Bart"
+		type = manowar
+	}
+
+	ship = {
+		name = "Duquesne"
+		type = manowar
+	}
+
+	ship = {
+		name = "Tourville"
+		type = manowar
+	}
+
+	ship = {
+		name = "Breslaw"
+		type = manowar
+	}
+
+	ship = {
+		name = "Tilsitt"
+		type = manowar
+	}
+	
+	ship = {
+		name = "Donawerth"
+		type = manowar
+	}
+
+	ship = {
+		name = "Andromaque"
+		type = frigate
+	}
+
+	ship = {
+		name = "Forte"
+		type = frigate
+	}
+
+	ship = {
+		name = "Didon"
+		type = frigate
+	}
+
+}
+
+navy = {
+	name = "Escadre de la M�diterran�e"
+	location = 470	
+	ship = {
+		name = "Saint Louis"
+		type = manowar
+	}
+
+	ship = {
+		name = "Bayard"
+		type = manowar
+	}
+	
+	ship = {
+		name = "Fontenoy"
+		type = manowar
+	}
+
+	ship = {
+		name = "Alexandre"
+		type = manowar
+	}
+
+	ship = {
+		name = "Massena"
+		type = manowar
+	}
+	
+	ship = {
+		name = "Ville de Bordeaux"
+		type = manowar
+	}
+
+	ship = {
+		name = "Charlemagne"
+		type = manowar
+	}
+
+	ship = {
+		name = "Guerri�re "
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "Dana�"
+		type = commerce_raider
+	}
+	
+	ship = {
+		name = "Z�nobie"
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "Bellone"
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "Pandore"
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "Hermione"
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "P�n�lope"
+		type = frigate
+	}
+	
+	ship = {
+		name = "Africaine"
+		type = frigate
+	}
+	
+}
+
+navy = {
+	name = "Flotte de r�serve"
+	location = 418
+	ship = {
+		name = "Souverain"
+		type = manowar
+	}
+
+	ship = {
+		name = "Ville de Paris"
+		type = manowar
+	}
+
+	ship = {
+		name = "Bretagne"
+		type = manowar
+	}
+
+	ship = {
+		name = "Austerlitz"
+		type = manowar
+	}
+	
+	ship = {
+		name = "Fleurus"
+		type = manowar
+	}
+	
+	ship = {
+		name = "Navarin"
+		type = manowar
+	}
+
+	ship = {
+		name = "Ulm"
+		type = manowar
+	}
+	
+	ship = {
+		name = "Prince J�r�me"
+		type = manowar
+	}
+
+	ship = {
+		name = "Wagram"
+		type = manowar
+	}
+
+	ship = {
+		name = "Tage"
+		type = manowar
+	}
+
+	ship = {
+		name = "Duguay-Trouin"
+		type = manowar
+	}
+
+	ship = {
+		name = "Turenne"
+		type = manowar
+	}
+
+	ship = {
+		name = "Eylau"
+		type = manowar
+	}
+	
+	ship = {
+		name = "Napol�on"
+		type = manowar
+	}
+
+	ship = {
+		name = "Arcole"
+		type = manowar
+	}
+
+	ship = {
+		name = "Pers�v�rante"
+		type = frigate
+	}
+
+	ship = {
+		name = "Vengeance"
+		type = frigate
+	}
+
+	ship = {
+		name = "N�reide"
+		type = frigate
+	}
+	
+	ship = {
+		name = "Cl�op�tre"
+		type = frigate
+	}
+	
+	ship = {
+		name = "Virginie"
+		type = frigate
+	}
+	
+	ship = {
+		name = "Sybille"
+		type = frigate
+	}
+
+	ship = {
+		name = "N�m�sis"
+		type = frigate
+	}
+
+	ship = {
+		name = "Alceste"
+		type = frigate
+	}
+
+}
+	
+navy = {
+	name = "1st Transport Squadron"
+	location = 442	
+
+	ship = {
+		name= "Saone"
+		type = steam_transport
+	}
+
+	ship = {
+		name= "Marne"
+		type = steam_transport
+	}
+
+	ship = {
+		name= "Meuse"
+		type = steam_transport
+	}
+
+	ship = {
+		name= "Nievre"
+		type = steam_transport
+	}
+	
+	ship = {
+		name= "Meurthe"
+		type = steam_transport
+	}
+
+	ship = {
+		name= "Yonne"
+		type = steam_transport
+	}
+	
+	ship = {
+		name= "Europ�en"
+		type = steam_transport
+	}
+
+	ship = {
+		name= "Japon"
+		type = steam_transport
+	}
+}
+
+navy = {
+	name = "2nd Transport Squadron"
+	location = 470	
+	ship = {
+		name= "Isis"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "Oise"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name= "Caravane"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "Eg�rie"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name= "Fortune"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "Perdrix"
+		type = clipper_transport
+	}
+	
+}
+
+navy = {
+	name = "Exp�dition d'Indochine"
+	location = 1380
+	ship = {
+		name = "Junon"
+		type = commerce_raider
+	}
+	
+	ship = {
+		name = "Astr�e"
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "Pomone"
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "Isly"
+		type = commerce_raider
+	}
+	
+	ship = {
+		name = "Charte"
+		type = frigate
+	}
+
+	ship = {
+		name= "H�liopolis"
+		type = frigate
+	}
+
+	ship = {
+		name= "Psyche"
+		type = frigate
+	}
+	
+	ship = {
+		name= "Alg�rie"
+		type = frigate
+	}
+	
+	ship = {
+		name= "Armide"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "Proven�ale"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "Loire"
+		type = steam_transport
+	}
+	
+	ship = {
+		name= "Durance"
+		type = steam_transport
+	}
+	
+	ship = {
+		name= "Gironde"
+		type = steam_transport
+	}
+
+	ship = {
+		name= "Rhin"
+		type = steam_transport
+	}
+
+}
+
+navy = {
+	name = "Station de l'Afrique de l'ouest"
+	location = 1783
+	ship = {
+		name = "Poursuivante" 
+		type = frigate
+	}
+	
+}
+
+navy = {
+	name = "Station des Antilles"
+	location = 1783
+	ship = {
+		name = "Erigone"
+		type = frigate
+	}
+	
+}
+
+ 	
+navy = {
+	name = "Station de l'Inde"
+	location = 2228
+	ship = {
+		name = "Jeanne d'Arc"
+		type = frigate
+	}
+	
+}

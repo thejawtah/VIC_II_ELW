@@ -1,0 +1,147 @@
+army = { 
+
+name = "Stratia Mikras Asias" location = 869 
+
+leader = {
+	name = "Anastasios Papoulas"
+	date = "1919.1.1"
+        prestige = 0.025
+        picture ="gre_gen_papoulas"
+	type = land
+	personality = careless
+	background = exranker
+  }
+
+regiment = { name = "Merarchia Ippikou" type = cavalry home = 805 } 
+regiment = { name = "Merarchia Ippikou" type = cavalry home = 819 } 
+regiment = { name = "Merarchia Pyrobolikou" type = artillery home = 820 } 
+regiment = { name = "Merarchia Pyrobolikou" type = artillery home = 821 } 
+regiment = { name = "Merarchia Pezikou" type = infantry home = 822 } 
+regiment = { name = "Merarchia Pezikou" type = infantry home = 823 } 
+regiment = { name = "Merarchia Pezikou" type = infantry home = 824 } 
+regiment = { name = "Merarchia Pezikou" type = infantry home = 825 } 
+regiment = { name = "Merarchia Pezikou" type = infantry home = 826 } 
+regiment = { name = "Merarchia Pezikou" type = infantry home = 827 }
+}
+
+army = {
+
+name = "Ellinikos Stratos" location = 858
+
+leader = {
+	name = "Leonidas Paraskevopoulos"
+	date = "1919.1.1"
+        prestige = 0.025
+        picture ="gre_gen_paraskevopoulos"
+	type = land
+	personality = balanced_p
+	background = artillerist
+  }
+
+regiment = { name = "Merarchia Ippikou" type = cavalry home = 834 } 
+regiment = { name = "Merarchia Ippikou" type = cavalry home = 831 } 
+regiment = { name = "Merarchia Pyrobolikou" type = artillery home = 869 } 
+regiment = { name = "Merarchia Pyrobolikou" type = artillery home = 869 } 
+regiment = { name = "Merarchia Pezikou" type = infantry home = 835 } 
+regiment = { name = "Merarchia Pezikou" type = infantry home = 836 } 
+regiment = { name = "Merarchia Pezikou" type = infantry home = 837 } 
+regiment = { name = "Merarchia Pezikou" type = infantry home = 837 } 
+regiment = { name = "Merarchia Pezikou" type = infantry home = 839 } 
+regiment = { name = "Merarchia Pezikou" type = infantry home = 840 }
+}
+
+leader = {
+	name = "Prince Andrew of Greece"
+	date = "1919.1.1"
+        prestige = 0.050
+        picture ="gre_gen_andrew"
+	type = land
+	personality = undisciplined
+	background = debutante
+   }
+
+leader = {
+	name = "Georgios Hatzianestes"
+	date = "1919.1.1"
+        prestige = 0.015
+        picture ="gre_gen_hatzianestes"
+	type = land
+	personality = inept
+	background = unqualified
+   }
+
+
+navy = {
+
+name = "Basiliko Nautiko" location = 805
+
+        ship = {
+		name= "Leon"
+		type = frigate
+	}
+
+	ship = {
+		name= "Ierax"
+		type = frigate
+	}
+
+        ship = {
+		name= "Ellas"
+		type = frigate
+	}
+
+	ship = {
+		name= "Artemis"
+		type = frigate
+	}
+
+        ship = {
+		name= "Deimos"
+		type = manowar
+	}
+
+        ship = {
+		name= "Phobos"
+		type = manowar
+	}
+
+
+        ship = {
+		name= "Kanaris"
+		type = steam_transport
+	}
+
+        ship = {
+		name= "Naxos"
+		type = steam_transport
+	}
+
+        ship = {
+		name= "Kipros"
+		type = steam_transport
+	}
+
+        ship = {
+		name= "Argos"
+		type = steam_transport
+	}
+
+        ship = {
+		name= "Alexandros"
+		type = steam_transport
+	}
+
+        ship = {
+		name= "Psara"
+		type = steam_transport
+	}	
+
+        leader = {
+	name = "Alexandros Sakellariou"
+	date = "1919.1.1"
+        prestige = 0.050
+        picture ="european_admiral_29"
+	type = sea
+	personality = heroic
+	background = natural_born_leader
+  }

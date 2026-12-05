@@ -1,0 +1,235 @@
+# Netherlands 1936 - European & Colonial Armies
+
+# Dutch European Army - Netherlands
+army = {
+	name = "Koninklijke Landmacht"
+	location = 375 #Amsterdam
+	leader = {
+		name = "Henri Winkelman"
+		date = 1936.1.1
+		type = land
+		personality = competent
+		background = war_college
+		prestige = 0.01
+	}
+	regiment = {
+		name = "1e Infanterieregiment"
+		type = infantry
+		home = 375
+	}
+	regiment = {
+		name = "1e Artillerieregiment"
+		type = artillery
+		home = 378
+	}
+	regiment = {
+		name = "1e Cavalerie Regiment"
+		type = cavalry
+		home = 376
+	}
+	regiment = {
+		name = "Genie Bataljon"
+		type = engineer
+		home = 381
+	}
+}
+
+# Dutch Colonial Army - Dutch East Indies (Indonesia)
+army = {
+	name = "Koninklijk Nederlands-Indisch Leger"
+	location = 1413 #Batavia
+	leader = {
+		name = "Simon Spoor"
+		date = 1936.1.1
+		type = land
+		personality = competent
+		background = colonial_b
+		prestige = 0.05
+	}
+	# Colonial infantry - mostly irregulars
+	regiment = {
+		name = "1e Koloniaal Infanteriebataljon"
+		type = irregular
+		home = 1413
+	}
+	regiment = {
+		name = "2e Koloniaal Infanteriebataljon"
+		type = irregular
+		home = 1413
+	}
+	regiment = {
+		name = "3e Koloniaal Infanteriebataljon"
+		type = irregular
+		home = 1413
+	}
+	# Minimal support
+	regiment = {
+		name = "Koloniale Artillerie Afdeling"
+		type = artillery
+		home = 1414
+	}
+}
+
+# Dutch Colonial Army - Sumatra
+army = {
+	name = "Sumatra Garnizoen"
+	location = 1421 #Medan
+	leader = {
+		name = "Pieter van der Veen"
+		date = 1936.1.1
+		type = land
+		personality = competent
+		background = colonial_b
+		prestige = 0.03
+	}
+	regiment = {
+		name = "Sumatra Infanteriebataljon"
+		type = irregular
+		home = 1421
+	}
+	regiment = {
+		name = "Sumatra Infanteriebataljon 2"
+		type = irregular
+		home = 1421
+	}
+}
+
+# Dutch Colonial Army - Borneo
+army = {
+	name = "Borneo Garnizoen"
+	location = 1432 #Banjarmasin
+	leader = {
+		name = "Major Willem van Lier"
+		date = 1936.1.1
+		type = land
+		personality = competent
+		background = colonial_b
+		prestige = 0.03
+	}
+	regiment = {
+		name = "Borneo Infanteriebataljon"
+		type = irregular
+		home = 1432
+	}
+	regiment = {
+		name = "Borneo Infanteriebataljon 2"
+		type = irregular
+		home = 1432
+	}
+}
+
+navy = {
+	name = "Dutch Fleet"
+	location = 375 #Amsterdam 
+	ship = {
+		name= "William of Orange"
+		type = manowar
+	}
+
+	ship = {
+		name= "Tromp"
+		type = manowar
+	}
+
+	ship = {
+		name= "Zeven Provincien"
+		type = manowar
+	}
+
+	ship = {
+		name= "de Ruyter"
+		type = frigate
+	}
+
+	ship = {
+		name= "Zeeland"
+		type = frigate
+	}
+
+	ship = {
+		name= "Rotterdam"
+		type = frigate
+	}
+
+	ship = {
+		name= "Maastricht"
+		type = frigate
+	}
+
+	ship = {
+		name= "Curacao"
+		type = frigate
+	}
+
+	ship = {
+		name= "Batavia"
+		type = commerce_raider
+	}
+
+}
+
+navy = {
+	name = "1st Transport Squadron"
+	location = 375
+	ship = {
+		name= "1st Transport Flotilla"
+		type = steam_transport
+	}
+
+	ship = {
+		name= "2nd Transport Flotilla"
+		type = steam_transport
+	}
+
+}
+
+navy = {
+	name = "East Indies Squadron"
+	location = 1418
+	ship = {
+		name= "Admiraal van Wassenaer"
+		type = frigate
+	}
+
+	ship = {
+		name= "Adolf Hertog van Nassau"
+		type = frigate
+	}
+
+	ship = {
+		name= "Evertsen"
+		type = frigate
+	}
+
+	ship = {
+		name= "Breda"
+		type = frigate
+	}
+
+	ship = {
+		name= "Zwolle"
+		type = frigate
+	}
+
+	ship = {
+		name= "Groningen"
+		type = frigate
+	}
+
+	ship = {
+		name= "Leeuwarden"
+		type = frigate
+	}
+
+}
+
+navy = {
+	name = "2nd Transport Squadron"
+	location = 1418
+	ship = {
+		name= "3rd Transport Flotilla"
+		type = clipper_transport
+	}
+
+}
+

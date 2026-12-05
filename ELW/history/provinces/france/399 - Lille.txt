@@ -1,0 +1,44 @@
+owner = FRA
+controller = FRA
+add_core = FRA
+trade_goods = iron
+life_rating = 30
+#state_building = {
+#	level = 1
+#	building = steel_factory
+#	upgrade = yes
+#}
+1861.1.1 = {
+	state_building = {
+		level = 1
+		building = canned_food_factory
+		upgrade = yes
+	}
+}
+1861.1.1 = { railroad = 3 }
+
+1912.1.1 = {
+        railroad = 5
+	fort = 5
+}
+
+
+1920.5.5 = {
+state_building = {
+	level = 1
+	building = steamer_shipyard
+	upgrade = yes
+}
+state_building = {
+	level = 1
+	building = steel_factory
+	upgrade = yes
+}
+}
+1936.1.1 = {
+state_building = {
+	level = 2
+	building = automobile_factory
+	upgrade = yes
+}
+}

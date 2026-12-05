@@ -1,0 +1,8 @@
+trade_goods = wool
+life_rating = 10
+1912.10.7 = {
+	owner = SPA
+	controller = SPA
+        add_core = WSA
+        colonial = 2
+}

@@ -1,0 +1,21 @@
+owner = ENG
+controller = ENG
+add_core = NZL
+trade_goods = cattle
+life_rating = 30
+1912.10.7 = {
+	owner = NZL
+	controller = NZL
+state_building = {
+	level = 1
+	building = glass_factory
+	upgrade = yes
+}
+}
+1936.1.1 = {
+state_building = {
+	level = 1
+	building = canned_food_factory
+	upgrade = yes
+}
+}

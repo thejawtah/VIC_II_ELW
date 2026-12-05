@@ -1,0 +1,2449 @@
+#Sphere of Influence
+
+POL = {
+	value = 115		#relation
+	level = 4		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+EGY = {
+	value = 150		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+PER = {
+	value = 50		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+
+
+PNT = {
+	value = 75		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+AFG = {
+	value = 125		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+BUR = {
+	value = -25		#relation
+	level = 1		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+JOH = { 
+	value = -25
+}
+
+SIA = { 
+	value = 125
+	level = 4		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25	
+}
+
+YEM = {
+	value = 75
+	level = 4
+	influence_value = 50
+}
+
+NET = {
+	value = 200		#relation
+
+	level = 4
+		#3=cordial, 4 = friendly, 5 sphere
+
+	influence_value = 25
+
+}
+
+DEN = {
+	value = 5		#relation
+	level = 2		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 5
+}
+SWE = {
+	value = 125		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 30
+}
+VNZ = {
+	value = 125		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+ARG = {
+	value = 125		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+BEL = {
+	value = 180
+	level = 5
+	influence_value = 25
+}
+GRE = {
+	value = 125		#relation
+	level = 4		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+FIN = {
+	value = 125		#relation
+	level = 4		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 5
+}
+
+CYP = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+IRE = {
+	value = 0		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+JOR = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 5
+}
+
+IRQ = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 5
+}
+
+SAF = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 5
+}
+
+BRJ = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 50
+}
+
+CAN = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+AST = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+NZL = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 5
+}
+
+NEP = {
+	value = 125
+	influence_value = 25
+}
+
+YNN = {
+	value = 75
+	influence_value = 25
+}
+
+GXI = {
+	value = 75
+	influence_value = 25
+}CAN = { 
+	value = 200
+}GER = { 
+	value = -50
+}FRA = { 
+	value = 200
+}TUR = { 
+	value = -160
+}SAF = { 
+	value = 200
+}BRJ = { 
+	value = 200
+}KUK = { 
+	value = -50
+}ITA = { 
+	value = 0
+}
+JAP = { 
+	value = -75
+}
+USA = { 
+	value = 150
+}
+
+army = {
+	leader = {
+        name = "Bernard Montgomery"
+        date = 1936.1.1
+        type = land
+        personality = disciplined
+        background = school_of_defense
+        prestige = 0.5
+		picture = "european_general_22"
+    }
+	name = "Royal Army"
+	location = 300
+	regiment = {
+		name= "1.1. Division"
+		type = infantry
+		home = 278
+	}
+
+	regiment = {
+		name= "2.1. Division"
+		type = infantry
+		home = 277
+	}
+
+	regiment = {
+		name= "3.1. Division"
+		type = infantry
+		home = 284
+	}
+
+	regiment = {
+		name= "1.2. Division"
+		type = infantry
+		home = 291
+	}
+
+	regiment = {
+		name= "2.2. Division"
+		type = infantry
+		home = 292
+	}
+
+	regiment = {
+		name= "3.2. Division"
+		type = infantry
+		home = 295
+	}
+
+	regiment = {
+		name= "1.3. Division"
+		type = infantry
+		home = 287
+	}
+
+	regiment = {
+		name= "2.3. Division"
+		type = artillery
+		home = 294
+	}
+
+	regiment = {
+		name= "3.3. Division"
+		type = infantry
+		home = 300
+	}
+
+	regiment = {
+		name= "1.4. Division"
+		type = cavalry
+		home = 271
+	}
+
+	regiment = {
+		name= "2.4. Division"
+		type = cavalry
+		home = 270
+	}
+
+	regiment = {
+		name= "3.4. Division"
+		type = infantry
+		home = 280
+	}
+
+	regiment = {
+		name= "1.5. Division"
+		type = cavalry
+		home = 282
+	}
+
+	regiment = {
+		name= "2.5. Division"
+		type = infantry
+		home = 283
+	}
+
+	regiment = {
+		name= "3.5. Division"
+		type = cavalry
+		home = 281
+	}
+
+	regiment = {
+		name= "1.6. Division"
+		type = engineer
+		home = 289
+	}
+
+	regiment = {
+		name= "2.6. Division"
+		type = engineer
+		home = 288
+	}
+
+	regiment = {
+		name= "3.6. Division"
+		type = artillery
+		home = 290
+	}
+}
+
+army = {
+	leader = {
+        name = "Archibald Wavell"
+        date = 1936.1.1
+        type = land
+        personality = resourceful
+        background = school_of_firepower
+        prestige = 0.4
+    }
+	name = "Home Army"
+	location = 293
+	regiment = {
+		name= "1.1. Division"
+		type = tank
+		home = 278
+	}
+
+	regiment = {
+		name= "2.1. Division"
+		type = tank		home = 277
+	}
+
+	regiment = {
+		name= "3.1. Division"
+		type = infantry		home = 284
+	}
+
+	regiment = {
+		name= "1.2. Division"
+		type = tank		home = 291
+	}
+
+	regiment = {
+		name= "2.2. Division"
+		type = infantry		home = 292
+	}
+
+	regiment = {
+		name= "3.2. Division"
+		type = tank
+		home = 295
+	}
+
+	regiment = {
+		name= "1.3. Division"
+		type = infantry		home = 287
+	}
+
+	regiment = {
+		name= "2.3. Division"
+		type = artillery
+		home = 294
+	}
+
+	regiment = {
+		name= "3.3. Division"
+		type = tank		home = 300
+	}
+
+	regiment = {
+		name= "1.4. Division"
+		type = infantry	home = 271
+	}
+
+	regiment = {
+		name= "2.4. Division"
+		type = infantry		home = 270
+	}
+
+	regiment = {
+		name= "3.4. Division"
+		type = infantry
+		home = 280
+	}
+
+	regiment = {
+		name= "1.5. Division"
+		type = artillery		home = 282
+	}
+
+	regiment = {
+		name= "2.5. Division"
+		type = infantry		home = 283
+	}
+
+	regiment = {
+		name= "3.5. Division"
+		type = infantry
+		home = 281
+	}
+
+	regiment = {
+		name= "1.6. Division"
+		type = infantry		home = 289
+	}
+
+	regiment = {
+		name= "2.6. Division"
+		type = engineer
+		home = 288
+	}
+
+	regiment = {
+		name= "3.6. Division"
+		type = artillery
+		home = 290
+	}
+}
+
+army = {
+	 leader = {
+        name = "Claude Auchinleck"
+        date = 1936.1.1
+        type = land
+        personality = calm
+        background = colonial_b
+        prestige = 0.4
+    }
+	name = "1st Indian Army"
+	location = 1239
+	regiment = {
+		name= "1.8. Division"
+		type = tank
+		home = 303
+	}
+
+	regiment = {
+		name= "2.8. Division"
+		type = infantry		home = 284
+	}
+
+	regiment = {
+		name= "3.8. Division"
+		type = infantry
+		home = 273
+	}
+
+	regiment = {
+		name= "1.12. Division"
+		type = infantry
+		home = 266
+	}
+
+	regiment = {
+		name= "2.12. Division"
+		type = engineer
+		home = 267
+	}
+
+	regiment = {
+		name= "3.12. Division"
+		type = artillery
+		home = 268
+	}
+
+	regiment = {
+		name= "1.1. Indian Division"
+		type = infantry		home = 1251
+	}
+
+	regiment = {
+		name= "2.1. Indian Division"
+		type = infantry		home = 1254
+	}
+
+	regiment = {
+		name= "3.1. Indian Division"
+		type = infantry
+		home = 1257
+	}
+
+	regiment = {
+		name= "1.2. Indian Division"
+		type = infantry
+		home = 1227
+	}
+
+	regiment = {
+		name= "2.2. Indian Division"
+		type = infantry
+		home = 1233
+	}
+
+	regiment = {
+		name= "3.2. Indian Division"
+		type = infantry
+		home = 1228
+	}
+
+	regiment = {
+		name= "1.1. Indian Cavalry Division"
+		type = cavalry
+		home = 1239
+	}
+}
+
+army = {
+	leader = {
+        name = "Harold Alexander"
+        date = 1936.1.1
+        type = land
+        personality = inspiring
+        background = cavalry_school
+        prestige = 0.5
+    }
+	name = "2nd Indian Army"
+	location = 1304
+	regiment = {
+		name= "1.9. Division"
+		type = infantry
+		home = 296
+	}
+
+	regiment = {
+		name= "2.9. Division"
+		type = engineer
+		home = 286
+	}
+
+	regiment = {
+		name= "3.9. Division"
+		type = artillery
+		home = 274
+	}
+	regiment = {
+		name= "1.3. Indian Division"
+		type = infantry
+		home = 1304
+	}
+
+	regiment = {
+		name= "2.3. Indian Division"
+		type = infantry
+		home = 1310
+	}
+
+	regiment = {
+		name= "3.3. Indian Division"
+		type = engineer
+		home = 1307
+	}
+	
+	regiment = {
+		name= "2.1. Indian Cavalry Division"
+		type = cavalry
+		home = 1240
+	}
+}
+
+army = {
+	leader = {
+        name = "William Slim"
+        date = 1936.1.1
+        type = land
+        personality = daring
+        background = school_of_the_bayonet
+        prestige = 0.3
+    }
+	name = "3rd Indian Army"
+	location = 1297
+	regiment = {
+		name= "1.10. Division"
+		type = infantry		home = 299
+	}
+
+	regiment = {
+		name= "2.10. Division"
+		type = infantry
+		home = 298
+	}
+
+	regiment = {
+		name= "3.10. Division"
+		type = artillery
+		home = 297
+	}
+
+	regiment = {
+		name= "1.11. Division"
+		type = infantry
+		home = 278
+	}
+
+	regiment = {
+		name= "2.11. Division"
+		type = engineer
+		home = 277
+	}
+
+	regiment = {
+		name= "3.11. Division"
+		type = tank
+		home = 285
+	}
+	
+	regiment = {
+		name= "1.4. Indian Division"
+		type = infantry
+		home = 1297
+	}
+
+	regiment = {
+		name= "2.4. Indian Division"
+		type = infantry	home = 1296
+	}
+
+	regiment = {
+		name= "3.4. Indian Division"
+		type = infantry
+		home = 1299
+	}
+	
+	regiment = {
+		name= "3.1. Indian Cavalry Division"
+		type = cavalry
+		home = 1236
+	}
+}
+
+army = {
+	leader = {
+        name = "Thomas Blamey"
+        date = 1936.1.1
+        type = land
+        personality = relentless
+        background = school_of_offense
+        prestige = 0.4
+    }
+	name = "Royal Australian Army"
+	location = 2468
+	regiment = {
+		name= "1.1. Australian Division"
+		type = artillery
+		home = 2468
+	}
+
+	regiment = {
+		name= "2.1. Australian Division"
+		type = infantry		home = 2482
+	}
+
+	regiment = {
+		name= "3.1. Australian Division"
+		type = engineer		home = 302
+	}
+
+}
+
+army = {
+	 leader = {
+        name = "Andrew McNaughton"
+        date = 1936.1.1
+        type = land
+        personality = meticulous
+        background = engineer
+        prestige = 0.5
+    }
+	name = "Royal Canadian Army"
+	location = 57
+	regiment = {
+		name= "1.1. Canadian Division"
+		type = infantry
+		home = 46
+	}
+
+	regiment = {
+		name= "2.1. Canadian Division"
+		type = infantry		home = 56
+	}
+
+	regiment = {
+		name= "3.1. Canadian Division"
+		type = infantry
+		home = 301
+	}
+
+}
+
+army = {
+	leader = {
+        name = "Percival Wavell"
+        date = 1936.1.1
+        type = land
+        personality = defensive
+        background = colonial_b
+        prestige = 0.3
+    }
+	name = "Yemen Royal Army"
+	location = 1412
+	regiment = {
+		name= "1.Royal Guards Division"
+		type = infantry
+		home = 1412
+	}
+
+	regiment = {
+		name= "2.Royal Guards Division"
+		type = infantry
+		home = 269
+	}
+
+	regiment = {
+		name= "1.Royal Guards Cavalry Division"
+		type = cavalry
+		home = 269
+	}
+
+	regiment = {
+		name= "2.Royal Guards Cavalry Division"
+		type = cavalry
+		home = 271
+	}
+
+	regiment = {
+		name= "3.Royal Guards Cavalry Division"
+		type = cavalry
+		home = 293
+	}
+
+}
+
+army = {
+	leader = {
+        name = "Alan Brooke"
+        date = 1936.1.1
+        type = land
+        personality = intelligent
+        background = war_college
+        prestige = 0.6
+    }
+	
+	name = "Scotland Royal Army"
+	location = 269
+	regiment = {
+		name= "1.Royal Guards Division"
+		type = infantry
+		home = 1412
+	}
+
+	regiment = {
+		name= "2.Royal Guards Division"
+		type = infantry
+		home = 269
+	}
+
+	regiment = {
+		name= "2.Royal Guards Cavalry Division"
+		type = cavalry
+		home = 271
+	}
+
+}
+army = {
+	leader = {
+        name = "Arthur Cunningham"
+        date = 1936.1.1
+        type = land
+        personality = daring
+        background = colonial_b
+        prestige = 0.4
+    }
+	name = "Africa Royal Army"
+	location = 1846
+	regiment = {
+		name= "1.Royal Guards Division"
+		type = infantry
+		home = 1846
+	}
+
+	regiment = {
+		name= "2.Royal Guards Division"
+		type = infantry
+		home = 269
+	}
+
+	regiment = {
+		name= "1.Royal Guards Cavalry Division"
+		type = cavalry
+		home = 269
+	}
+
+	regiment = {
+		name= "2.Royal Guards Cavalry Division"
+		type = cavalry
+		home = 270
+	}
+
+	regiment = {
+		name= "3.Royal Guards Cavalry Division"
+		type = cavalry
+		home = 293
+	}
+
+}
+
+
+army = {
+	leader = {
+        name = "George Giffard"
+        date = 1936.1.1
+        type = land
+        personality = cautious
+        background = colonial_b
+        prestige = 0.4
+    }
+	name = "2.Africa Royal Army"
+	location = 2076
+	regiment = {
+		name= "1.Royal Guards Division"
+		type = infantry
+		home = 1846
+	}
+
+	regiment = {
+		name= "2.Royal Guards Division"
+		type = infantry
+		home = 269
+	}
+
+	regiment = {
+		name= "1.Royal Guards Cavalry Division"
+		type = cavalry
+		home = 269
+	}
+
+	regiment = {
+		name= "2.Royal Guards Cavalry Division"
+		type = cavalry
+		home = 270
+	}
+
+	regiment = {
+		name= "3.Royal Guards Cavalry Division"
+		type = cavalry
+		home = 293
+	}
+
+}
+
+army = {
+	leader = {
+        name = "John Gort"
+        date = 1936.1.1
+        type = land
+        personality = balanced
+        background = school_of_defense
+        prestige = 0.5
+    }
+	name = "British Expeditionary Forces"
+	location = 399
+	regiment = {
+		name= "1.1. Division"
+		type = infantry
+		home = 278
+	}
+
+	regiment = {
+		name= "2.1. Division"
+		type = infantry
+		home = 277
+	}
+
+	regiment = {
+		name= "3.1. Division"
+		type = infantry
+		home = 284
+	}
+
+	regiment = {
+		name= "1.2. Division"
+		type = cavalry
+		home = 291
+	}
+
+	regiment = {
+		name= "2.2. Division"
+		type = engineer
+		home = 292
+	}
+
+	regiment = {
+		name= "3.2. Division"
+		type = infantry
+		home = 295
+	}
+
+	regiment = {
+		name= "1.3. Division"
+		type = infantry
+		home = 287
+	}
+
+	regiment = {
+		name= "2.3. Division"
+		type = infantry
+		home = 294
+	}
+
+	regiment = {
+		name= "3.3. Division"
+		type = infantry
+		home = 300
+	}
+
+	regiment = {
+		name= "1.4. Division"
+		type = artillery
+		home = 271
+	}
+
+	regiment = {
+		name= "2.4. Division"
+		type = infantry
+		home = 270
+	}
+
+	regiment = {
+		name= "3.4. Division"
+		type = artillery
+		home = 280
+	}
+
+	regiment = {
+		name= "1.5. Division"
+		type = infantry
+		home = 282
+	}
+
+	regiment = {
+		name= "2.5. Division"
+		type = engineer
+		home = 283
+	}
+
+	regiment = {
+		name= "3.5. Division"
+		type = infantry
+		home = 281
+	}
+
+	regiment = {
+		name= "1.6. Division"
+		type = artillery
+		home = 289
+	}
+
+	regiment = {
+		name= "2.6. Division"
+		type = engineer
+		home = 288
+	}
+
+	regiment = {
+		name= "3.6. Division"
+		type = artillery
+		home = 290
+	}
+}
+
+army = {
+	leader = {
+        name = "Hugh Elles"
+        date = 1936.1.1
+        type = land
+        personality = meticulous
+        background = artillerist
+        prestige = 0.3
+    }
+	name = "Royal Irish Army"
+	location = 254
+	regiment = {
+		name= "1.7. Division"
+		type = infantry	
+		home = 300
+	}
+
+	regiment = {
+		name= "2.7. Division"
+		type = infantry	
+		home = 255
+	}
+
+	regiment = {
+		name= "3.7. Division"
+		type = cavalry
+		home = 259
+	}
+
+}
+
+navy = {
+	leader = {  
+    name = "Admiral Andrew Cunningham"  
+    date = 1936.1.1  
+    type = sea  
+    personality = brilliant  
+    background = war_college  
+    prestige = 0.1  
+	}  
+
+    name = "Home Fleet"
+    location = 303 #Southampton
+
+    ship = {
+        name = "HMS King George V"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Prince of Wales"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Rodney"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Nelson"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Javelin"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Jaguar"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Jersey"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kingston"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kashmir"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Keppel"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kent"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Ashanti"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Amazon"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Ardent"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Achates"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Cossack"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Triton"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Tuna"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Tigris"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Thrasher"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Thames"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Sturgeon"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Sealion"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Snapper"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Seawolf"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Swordfish"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Orkney"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS St. Helena"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Greenock"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Rosyth"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dunsley"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dundee"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dornoch"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Brackley"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Blenheim"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Brodick"
+        type = steam_transport
+    }
+}
+
+navy = {
+	leader = {  
+    name = "Admiral Dudley Pound"  
+    date = 1936.1.1  
+    type = sea  
+    personality = cautious  
+    background = school_of_defense  
+    prestige = 0.08  
+}  
+
+    name = "Mediterranean Fleet"
+    location = 854 #Malta
+
+    ship = {
+        name = "HMS Barham"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Valiant"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Warspite"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Royal Sovereign"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Javelin"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Jaguar"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Jersey"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kingston"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kashmir"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Keppel"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kent"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Ashanti"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Amazon"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Ardent"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Achates"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Cossack"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Snapper"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Sealion"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Thrasher"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Tuna"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Triton"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Sturgeon"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Thames"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Seawolf"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Tigris"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Swordfish"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Orkney"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS St. Helena"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Greenock"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Rosyth"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dunsley"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dundee"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dornoch"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Brackley"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Blenheim"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Brodick"
+        type = steam_transport
+    }
+}
+
+navy = {
+	leader = {  
+    name = "Charles Little"  
+    date = 1936.1.1  
+    type = sea  
+    personality = disciplined  
+    background = naval_strategist  
+    prestige = 0.07  
+}  
+
+    name = "East Indies Station"
+    location = 1251 #Calcutta
+
+    ship = {
+        name = "HMS Cornwallis"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Essex"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Euryalus"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Hibernia"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Javelin"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Jaguar"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Jersey"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kingston"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kashmir"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Keppel"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kent"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Ashanti"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Amazon"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Ardent"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Achates"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Cossack"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Triton"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Tuna"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Tigris"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Thrasher"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Thames"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Sturgeon"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Sealion"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Snapper"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Seawolf"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Swordfish"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Orkney"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS St. Helena"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Greenock"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Rosyth"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dunsley"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dundee"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dornoch"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Brackley"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Blenheim"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Brodick"
+        type = steam_transport
+    }
+}
+
+navy = {
+	leader = {  
+    name = "William Boyle"  
+    date = 1936.1.1  
+    type = sea  
+    personality = diplomatic  
+    background = colonial_b  
+    prestige = 0.06  
+}  
+
+    name = "China Station"
+    location = 1496 #Hong Kong
+
+    ship = {
+        name = "HMS Kent"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Gloucester"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Achilles"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Coventry"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Javelin"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Jaguar"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Jersey"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kingston"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kashmir"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Keppel"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Ashanti"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Amazon"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Ardent"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Achates"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Cossack"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Tiger"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Conqueror"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Vanguard"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Centurion"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS King George V"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Repulse"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Renown"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Resolution"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Warspite"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Hood"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Orkney"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS St. Helena"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Greenock"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Rosyth"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dunsley"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dundee"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dornoch"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Brackley"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Blenheim"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Brodick"
+        type = steam_transport
+    }
+}
+
+navy = {
+	leader = {  
+    name = "Percy Nelles"  
+    date = 1936.1.1  
+    type = sea  
+    personality = resourceful  
+    background = rising_star  
+    prestige = 0.05  
+}  
+
+    name = "North America and West Indies Station"
+    location = 71 #Halifax
+
+    ship = {
+        name = "HMS Lancaster"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Duke of Edinburgh"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Wessex"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Canada"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Javelin"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Jaguar"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Jersey"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kingston"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kashmir"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Keppel"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Ashanti"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Amazon"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Ardent"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Achates"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Cossack"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS King George V"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Duke of York"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Repulse"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Renown"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Resolution"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Vanguard"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Rodney"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Barham"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Warspite"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Hood"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Orkney"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS St. Helena"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Greenock"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Rosyth"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dunsley"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dundee"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dornoch"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Brackley"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Blenheim"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Brodick"
+        type = steam_transport
+    }
+}
+
+navy = {
+	leader = {  
+    name = "John Crace"  
+    date = 1936.1.1  
+    type = sea  
+    personality = gallant  
+    background = school_of_firepower  
+    prestige = 0.06  
+}  
+
+    name = "Australia Station"
+    location = 2468 #Sydney
+
+    ship = {
+        name = "HMS Australia"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Melbourne"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Perth"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Brisbane"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Javelin"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Jaguar"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Jersey"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kingston"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kashmir"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Keppel"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Ashanti"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Amazon"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Ardent"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Achates"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Cossack"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS King George V"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Duke of York"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Repulse"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Renown"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Resolution"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Vanguard"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Rodney"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Barham"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Warspite"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Hood"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Orkney"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS St. Helena"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Greenock"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Rosyth"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dunsley"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dundee"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dornoch"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Brackley"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Blenheim"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Brodick"
+        type = steam_transport
+    }
+}
+
+navy = {
+	leader = {  
+    name = "Alfred Evans"  
+    date = 1936.1.1  
+    type = sea  
+    personality = determined  
+    background = old_school  
+    prestige = 0.05  
+}  
+
+    name = "South America Station"
+    location = 2243 #Essequibo
+
+    ship = {
+        name = "HMS Javelin"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Jaguar"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Jersey"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kingston"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kashmir"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Ashanti"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Amazon"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Orkney"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS St. Helena"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Greenock"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Rosyth"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dunsley"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dundee"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dornoch"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Brackley"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Blenheim"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Brodick"
+        type = steam_transport
+    }
+}
+
+navy = {
+	leader = {  
+    name = "Victor Danckwerts"  
+    date = 1936.1.1  
+    type = sea  
+    personality = spirited  
+    background = generals_aide  
+    prestige = 0.05  
+}  
+
+    name = "South Africa Station"
+    location = 2087 #Cape Town
+
+    ship = {
+        name = "HMS Ceres"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Crescent"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Duncan"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Ganges"
+        type = manowar
+    }
+
+    ship = {
+        name = "HMS Javelin"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Jaguar"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Jersey"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kingston"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Kashmir"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Keppel"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Ashanti"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Amazon"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Ardent"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Achates"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS Cossack"
+        type = ironclad
+    }
+
+    ship = {
+        name = "HMS King George V"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Duke of York"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Repulse"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Renown"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Resolution"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Vanguard"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Rodney"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Barham"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Warspite"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Hood"
+        type = battleship
+    }
+
+    ship = {
+        name = "HMS Orkney"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS St. Helena"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Greenock"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Rosyth"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dunsley"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dundee"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Dornoch"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Brackley"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Blenheim"
+        type = steam_transport
+    }
+
+    ship = {
+        name = "HMS Brodick"
+        type = steam_transport
+    }
+}
+
+
+
+
+
+
+
+
+

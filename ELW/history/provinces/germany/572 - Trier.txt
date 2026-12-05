@@ -1,0 +1,42 @@
+owner = PRU
+controller = PRU
+add_core = PRU
+add_core = GER
+trade_goods = fruit
+life_rating = 40
+1861.1.1 = {
+	state_building = {
+		level = 1
+		building = small_arms_factory
+		upgrade = yes
+	}
+	state_building = {
+		level = 1
+		building = cement_factory
+		upgrade = yes
+	}
+	state_building = {
+		level = 1
+		building = winery
+		upgrade = yes
+	}
+}
+1861.1.1 = { railroad = 3 }
+1867.4.16 = { owner = NGF controller = NGF add_core = NGF } 1871.1.18 = { remove_core = NGF
+	owner = GER
+	controller = GER
+	remove_core = PRU
+        railroad = 4
+	fort = 5
+}
+1936.1.1 = {
+	state_building = {
+		level = 6
+		building = electric_gear_factory
+		upgrade = yes
+	}
+}
+1946.1.1 = {
+	owner = FRA
+	controller = FRA
+}

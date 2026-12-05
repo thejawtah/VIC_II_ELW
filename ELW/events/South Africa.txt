@@ -1,0 +1,77 @@
+#Namibian War of Independence
+country_event = {
+
+	id = 26000
+	title = "EVTNAME26000"
+	desc = "EVTDESC26000"
+	picture = "namibian_war"
+
+	trigger = {
+		tag = SAF
+		year = 1966
+		OR = {
+			owns = 2078
+			owns = 2084
+		}
+		NOT = { has_country_flag = namibian_war_of_independence }
+		NOT = { has_country_flag = namibian_independence }
+	}
+
+	mean_time_to_happen =  {
+		months = 1
+	}
+
+	option = {
+		name = "We will not allow it!"
+		ai_chance = { factor = 1 }
+		prestige = 10
+		badboy = 5
+		set_country_flag = namibian_war_of_independence
+		ENG_2078 = { secede_province = NMB	add_core = NMB }
+		ENG_2083 = { secede_province = NMB	add_core = NMB }
+		NMB = { 
+			civilized = yes
+			government = democracy
+			capital = 2078
+			political_reform = wealth_voting
+			political_reform = appointed
+			political_reform = non_secret_ballots
+			leadership = 80
+		} 
+		war = {
+			target = NMB
+			attacker_goal = {
+				casus_belli = conquest_any
+			}
+			defender_goal = {
+				casus_belli = status_quo
+			}
+		}
+	}
+	option = {
+		name = "Respect their decision."
+		prestige = -10
+		set_country_flag = namibian_independence
+		779 = { secede_province = NMB	add_core = NMB } 
+		793 = { secede_province = NMB	add_core = NMB }
+		777 = { secede_province = NMB	add_core = NMB }
+		771 = { secede_province = NMB	add_core = NMB }
+		772 = { secede_province = NMB	add_core = NMB }
+		773 = { secede_province = NMB	add_core = NMB }
+		775 = { secede_province = NMB	add_core = NMB }
+		776 = { secede_province = NMB	add_core = NMB }
+		780 = { secede_province = NMB	add_core = NMB }
+		781 = { secede_province = NMB	add_core = NMB }
+		782 = { secede_province = NMB	add_core = NMB }
+		774 = { secede_province = NMB	add_core = NMB }
+		NMB = { 
+			government = democracy
+			capital = 2078
+			political_reform = wealth_voting
+			political_reform = appointed
+			political_reform = non_secret_ballots
+			leadership = 30
+		} 
+		ai_chance = { factor = 0 }
+	}
+}

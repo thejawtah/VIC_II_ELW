@@ -1,0 +1,22 @@
+owner = AUS
+controller = AUS
+add_core = AUS
+add_core = CRO
+add_core = YUG
+trade_goods = fish
+life_rating = 35
+1867.3.30 = {
+	owner = KUK
+        add_core = KUK
+	controller = KUK
+        railroad = 2
+	fort = 3
+        naval_base = 4
+}
+1920.5.5 = {
+	owner = YUG
+        remove_core = KUK
+	remove_core = AUS
+	remove_core = HUN
+	controller = YUG
+}

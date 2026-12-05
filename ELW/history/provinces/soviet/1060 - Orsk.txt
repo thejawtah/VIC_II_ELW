@@ -1,0 +1,13 @@
+owner = RUS
+controller = RUS
+add_core = RUS
+trade_goods = iron
+life_rating = 35
+1920.5.5 = { 
+    state_building = { level = 3 building = small_arms_factory upgrade = yes } 
+    state_building = { level = 2 building = ammunition_factory upgrade = yes } 
+    state_building = { level = 2 building = liquor_distillery upgrade = yes } 
+    state_building = { level = 2 building = cement_factory upgrade = yes } 
+}
+
+1936.1.1 = { railroad = 5 state_building = { level = 2 building = steel_factory upgrade = yes } } 

@@ -1,0 +1,26 @@
+owner = OLD
+controller = OLD
+add_core = OLD
+add_core = GER
+trade_goods = fish
+life_rating = 40
+#state_building = {
+#	level = 1
+#	building = glass_factory
+#	upgrade = yes
+#}
+1861.1.1 = {
+	naval_base = 1 #Wilhelmshaven
+}
+1867.4.16 = { owner = NGF controller = NGF add_core = NGF } 1871.1.18 = { remove_core = NGF
+	owner = GER
+	controller = GER
+	remove_core = OLD
+        railroad = 4
+	fort = 3
+        naval_base = 4
+}
+1946.1.1 = {
+	owner = ENG
+	controller = ENG
+}

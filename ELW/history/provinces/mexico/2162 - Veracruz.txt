@@ -1,0 +1,16 @@
+owner = MEX
+controller = MEX
+add_core = MEX
+trade_goods = grain
+life_rating = 35
+naval_base = 1
+1896.1.1 = {
+	trade_goods = oil
+}
+1936.1.1 = {
+	state_building = {
+	level = 2
+	building = fuel_refinery
+	upgrade = yes
+}
+}

@@ -1,0 +1,35 @@
+owner = TUR
+controller = TUR
+add_core = TUR
+trade_goods = grain
+life_rating = 35
+#state_building = {
+#	level = 1
+#	building = glass_factory
+#	upgrade = yes
+#}
+1861.1.1 = {
+	naval_base = 1
+}
+1920.5.5 = {
+	add_core = GRE
+        railroad = 2
+	fort = 2
+}
+1923.10.29 = {
+	owner = TUR
+	controller = TUR
+        remove_core = GRE
+}
+1936.1.1 = {
+state_building = {
+	level = 2
+	building = clipper_shipyard
+	upgrade = yes
+}
+state_building = {
+	level = 2
+	building = steel_factory
+	upgrade = yes
+}
+}

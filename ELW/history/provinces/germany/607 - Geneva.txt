@@ -1,0 +1,11 @@
+owner = SWI
+controller = SWI
+add_core = SWI
+trade_goods = grain
+life_rating = 40
+1861.1.1 = { railroad = 1 }
+1912.1.1 = {
+        railroad = 5
+	fort = 3
+}
+

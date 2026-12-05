@@ -1,0 +1,1535 @@
+#Sphere of Influence
+MCK = {
+	value = 200		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+MJG = {
+	value = 200		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+}
+SIA = {
+	value = 50		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+}
+leader = {
+    name = "Hideki Tojo"
+    date = "1936.1.1"
+    type = land
+    personality = disciplined
+    background = school_of_offense
+    prestige = 0.3
+}
+
+leader = {
+    name = "Kanji Ishiwara"
+    date = "1936.1.1"
+    type = land
+    personality = brilliant
+    background = innovative_tactician
+    prestige = 0.2
+}
+
+leader = {
+    name = "Tomoyuki Yamashita"
+    date = "1936.1.1"
+    type = land
+    personality = daring
+    background = natural_born_leader
+    prestige = 0.25
+}
+
+leader = {
+    name = "Renya Mutaguchi"
+    date = "1936.1.1"
+    type = land
+    personality = aggressive
+    background = school_of_firepower
+    prestige = 0.15
+}
+
+leader = {
+    name = "Shizuichi Tanaka"
+    date = "1936.1.1"
+    type = land
+    personality = disciplined
+    background = war_college
+    prestige = 0.18
+}
+
+leader = {
+    name = "Isoroku Yamamoto"
+    date = "1936.1.1"
+    type = sea
+    personality = brilliant
+    background = school_of_firepower
+    prestige = 0.4
+}
+
+leader = {
+    name = "Chuichi Nagumo"
+    date = "1936.1.1"
+    type = sea
+    personality = cautious
+    background = school_of_defense
+    prestige = 0.25
+}
+
+leader = {
+    name = "Takeo Kurita"
+    date = "1936.1.1"
+    type = sea
+    personality = relentless
+    background = natural_born_leader
+    prestige = 0.2
+}
+
+leader = {
+    name = "Hiroaki Abe"
+    date = "1936.1.1"
+    type = sea
+    personality = meticulous
+    background = innovative_tactician
+    prestige = 0.18
+}
+
+leader = {
+    name = "Shigeyoshi Inoue"
+    date = "1936.1.1"
+    type = sea
+    personality = balanced
+    background = school_of_offense
+    prestige = 0.22
+}
+
+army = {
+	name = "1st Army"
+	location = 1649 #Tokyo
+	regiment = {
+		name= "Bakufu Cavalry"
+		type = cavalry
+		home = 1649
+	}
+	
+	regiment = {
+		name= "1.1 Imperial Army"
+		type = infantry		home = 1650
+	}
+
+	regiment = {
+		name= "2.1 Imperial Army"
+		type = infantry
+		home = 1651
+	}
+
+	regiment = {
+		name= "3.1 Imperial Army"
+		type = infantry
+		home = 1652
+	}
+
+	regiment = {
+		name= "1.2 Imperial Army"
+		type = cavalry		home = 1645
+	}
+
+	regiment = {
+		name= "2.2 Imperial Army"
+		type = artillery		home = 1646
+	}
+
+	regiment = {
+		name= "3.2 Imperial Army"
+		type = artillery		home = 1675
+	}
+
+	regiment = {
+		name= "1.3 Imperial Army"
+		type = artillery
+		home = 1669
+	}
+
+	regiment = {
+		name= "2.3 Imperial Army"
+		type = artillery
+		home = 1668
+	}
+
+	regiment = {
+		name= "3.3 Imperial Army"
+		type = engineer
+		home = 1674
+	}	regiment = {
+		name= "Bakufu Cavalry"
+		type = cavalry
+		home = 1655
+	}
+
+	regiment = {
+		name= "1.4 Imperial Army"
+		type = infantry
+		home = 1676
+	}
+	
+	regiment = {
+		name= "2.4 Imperial Army"
+		type = infantry
+		home = 1656
+	}
+
+	regiment = {
+		name= "3.4 Imperial Army"
+		type = infantry		home = 1657
+	}
+
+	regiment = {
+		name= "1.5 Imperial Army"
+		type = infantry		home = 1658
+	}
+
+	regiment = {
+		name= "2.5 Imperial Army"
+		type = cavalry
+		home = 1659
+	}
+
+	regiment = {
+		name= "3.5 Imperial Army"
+		type = artillery
+		home = 1677
+	}
+
+}
+
+army = {
+	name = "2nd Army"
+	location = 1479 #Mukden
+	regiment = {
+		name= "Choshu Cavalry"
+		type = cavalry
+		home = 1640
+	}
+	
+	regiment = {
+		name= "1.6 Imperial Army"
+		type = infantry
+		home = 1641
+	}
+
+	regiment = {
+		name= "2.6 Imperial Army"
+		type = infantry
+		home = 1639
+	}
+
+	regiment = {
+		name= "3.6 Imperial Army"
+		type = infantry
+		home = 1638
+	}
+
+	regiment = {
+		name= "1.7 Imperial Army"
+		type = cavalry		
+		home = 1665
+	}
+
+	regiment = {
+		name= "2.7 Imperial Army"
+		type = cavalry
+		home = 1667
+	}	
+	
+	regiment = {
+		name= "Satsuma Cavalry"
+		type = cavalry
+		home = 1662
+	}
+	
+	regiment = {
+		name= "1.23 Imperial Army"
+		type = infantry
+		home = 1664
+	}
+
+	regiment = {
+		name= "2.23 Imperial Army"
+		type = infantry
+		home = 1661
+	}
+
+	regiment = {
+		name= "3.23 Imperial Army"
+		type = cavalry
+		home = 1661
+	}
+
+	regiment = {
+		name= "1.24 Imperial Army"
+		type = artillery
+		home = 1660
+	}
+
+	regiment = {
+		name= "2.24 Imperial Army"
+		type = artillery
+		home = 1666
+	}
+
+	regiment = {
+		name= "3.24 Imperial Army"
+		type = artillery		
+		home = 1663
+	}
+	
+	regiment = {
+		name= "3.7 Imperial Army"
+		type = engineer
+		home = 1664
+	}
+}
+
+
+army = {
+	name = "1st Korean Army"
+	location = 1624
+	regiment = {
+		name= "1.Korean Cavarly"
+		type = cavalry
+		home = 1636
+	}	
+	
+	regiment = {
+		name= "2.Korean Cavarly"
+		type = cavalry
+		home = 1634	
+	}	
+	
+	regiment = {
+		name= "1.Korean infantry"
+		type = infantry		
+		home = 1624
+	}
+	regiment = {
+		name= "2.Korean infantry"
+		type = infantry		
+		home = 1628	
+	}	
+		
+	regiment = {
+		name= "3.Korean infantry"
+		type = infantry		
+		home = 1631	
+	}	
+	regiment = {
+		name= "1.Korean artillery"
+		type = artillery		
+		home = 1635
+	}	
+	regiment = {
+		name= "2.Korean artillery"
+		type = artillery		
+		home = 1632
+	}	
+}
+
+army = {
+	name = "3rd Army"
+	location = 1479
+	regiment = {
+		name= "1.6 Imperial Army"
+		type = infantry
+		home = 1641
+	}
+	
+	regiment = {
+		name= "1.6 Imperial Army"
+		type = infantry
+		home = 1641
+	}
+
+	regiment = {
+		name= "2.6 Imperial Army"
+		type = infantry
+		home = 1639
+	}
+
+	regiment = {
+		name= "3.6 Imperial Army"
+		type = infantry
+		home = 1638
+	}
+
+	regiment = {
+		name= "1.7 Imperial Army"
+		type = infantry
+		home = 1665
+	}
+
+	regiment = {
+		name= "2.7 Imperial Army"
+		type = infantry
+		home = 1667
+	}	
+	
+	regiment = {
+		name= "Satsuma Cavalry"
+		type = engineer
+		home = 1662
+	}
+	
+	regiment = {
+		name= "1.23 Imperial Army"
+		type = engineer
+		home = 1664
+	}
+
+	regiment = {
+		name= "1.24 Imperial Army"
+		type = artillery
+		home = 1660
+	}
+
+	regiment = {
+		name= "2.24 Imperial Army"
+		type = artillery
+		home = 1666
+	}
+	}
+	
+	army = {
+	name = "4th Army"
+	location = 1479
+	regiment = {
+		name= "1.6 Imperial Army"
+		type = infantry
+		home = 1641
+	}
+	
+	regiment = {
+		name= "1.6 Imperial Army"
+		type = infantry
+		home = 1641
+	}
+
+	regiment = {
+		name= "2.6 Imperial Army"
+		type = infantry
+		home = 1639
+	}
+
+	regiment = {
+		name= "3.6 Imperial Army"
+		type = infantry
+		home = 1638
+	}
+
+	regiment = {
+		name= "1.7 Imperial Army"
+		type = infantry
+		home = 1665
+	}
+
+	regiment = {
+		name= "2.7 Imperial Army"
+		type = infantry
+		home = 1667
+	}	
+	
+	regiment = {
+		name= "Satsuma Cavalry"
+		type = engineer
+		home = 1662
+	}
+	
+	regiment = {
+		name= "1.23 Imperial Army"
+		type = engineer
+		home = 1664
+	}
+
+	regiment = {
+		name= "1.24 Imperial Army"
+		type = artillery
+		home = 1660
+	}
+
+	regiment = {
+		name= "2.24 Imperial Army"
+		type = artillery
+		home = 1666
+	}
+	}
+	
+	army = {
+	name = "5th Army"
+	location = 1479
+	regiment = {
+		name= "1.6 Imperial Army"
+		type = infantry
+		home = 1641
+	}
+	
+	regiment = {
+		name= "1.6 Imperial Army"
+		type = infantry
+		home = 1641
+	}
+
+	regiment = {
+		name= "2.6 Imperial Army"
+		type = infantry
+		home = 1639
+	}
+
+	regiment = {
+		name= "3.6 Imperial Army"
+		type = infantry
+		home = 1638
+	}
+
+	regiment = {
+		name= "1.7 Imperial Army"
+		type = infantry
+		home = 1665
+	}
+
+	regiment = {
+		name= "2.7 Imperial Army"
+		type = infantry
+		home = 1667
+	}	
+	
+	regiment = {
+		name= "Satsuma Cavalry"
+		type = engineer
+		home = 1662
+	}
+	
+	regiment = {
+		name= "1.23 Imperial Army"
+		type = engineer
+		home = 1664
+	}
+
+	regiment = {
+		name= "1.24 Imperial Army"
+		type = artillery
+		home = 1660
+	}
+
+	regiment = {
+		name= "2.24 Imperial Army"
+		type = artillery
+		home = 1666
+	}
+	}
+	army = {
+	name = "6th Army"
+	location = 1479
+	regiment = {
+		name= "1.6 Imperial Army"
+		type = infantry
+		home = 1641
+	}
+	
+	regiment = {
+		name= "1.6 Imperial Army"
+		type = infantry
+		home = 1641
+	}
+
+	regiment = {
+		name= "2.6 Imperial Army"
+		type = infantry
+		home = 1639
+	}
+
+	regiment = {
+		name= "3.6 Imperial Army"
+		type = infantry
+		home = 1638
+	}
+
+	regiment = {
+		name= "1.7 Imperial Army"
+		type = infantry
+		home = 1665
+	}
+
+	regiment = {
+		name= "2.7 Imperial Army"
+		type = infantry
+		home = 1667
+	}	
+	
+	regiment = {
+		name= "Satsuma Cavalry"
+		type = engineer
+		home = 1662
+	}
+	
+	regiment = {
+		name= "1.23 Imperial Army"
+		type = engineer
+		home = 1664
+	}
+
+	regiment = {
+		name= "1.24 Imperial Army"
+		type = artillery
+		home = 1660
+	}
+
+	regiment = {
+		name= "2.24 Imperial Army"
+		type = artillery
+		home = 1666
+	}
+	}
+	army = {
+	name = "7th Army"
+	location = 1479
+	regiment = {
+		name= "1.6 Imperial Army"
+		type = infantry
+		home = 1641
+	}
+	
+	regiment = {
+		name= "1.6 Imperial Army"
+		type = infantry
+		home = 1641
+	}
+
+	regiment = {
+		name= "2.6 Imperial Army"
+		type = infantry
+		home = 1639
+	}
+
+	regiment = {
+		name= "3.6 Imperial Army"
+		type = infantry
+		home = 1638
+	}
+
+	regiment = {
+		name= "1.7 Imperial Army"
+		type = infantry
+		home = 1665
+	}
+
+	regiment = {
+		name= "2.7 Imperial Army"
+		type = infantry
+		home = 1667
+	}	
+	
+	regiment = {
+		name= "Satsuma Cavalry"
+		type = engineer
+		home = 1662
+	}
+	
+	regiment = {
+		name= "1.23 Imperial Army"
+		type = engineer
+		home = 1664
+	}
+
+	regiment = {
+		name= "1.24 Imperial Army"
+		type = artillery
+		home = 1660
+	}
+
+	regiment = {
+		name= "2.24 Imperial Army"
+		type = artillery
+		home = 1666
+	}
+	}
+	army = {
+	name = "8th Army"
+	location = 1479
+	regiment = {
+		name= "1.6 Imperial Army"
+		type = infantry
+		home = 1641
+	}
+	
+	regiment = {
+		name= "1.6 Imperial Army"
+		type = infantry
+		home = 1641
+	}
+
+	regiment = {
+		name= "2.6 Imperial Army"
+		type = infantry
+		home = 1639
+	}
+
+	regiment = {
+		name= "3.6 Imperial Army"
+		type = infantry
+		home = 1638
+	}
+
+	regiment = {
+		name= "1.7 Imperial Army"
+		type = infantry
+		home = 1665
+	}
+
+	regiment = {
+		name= "2.7 Imperial Army"
+		type = infantry
+		home = 1667
+	}	
+	
+	regiment = {
+		name= "Satsuma Cavalry"
+		type = engineer
+		home = 1662
+	}
+	
+	regiment = {
+		name= "1.23 Imperial Army"
+		type = engineer
+		home = 1664
+	}
+
+	regiment = {
+		name= "1.24 Imperial Army"
+		type = artillery
+		home = 1660
+	}
+
+	regiment = {
+		name= "2.24 Imperial Army"
+		type = artillery
+		home = 1666
+	}
+	}
+	army = {
+	name = "9th Army"
+	location = 1479
+	regiment = {
+		name= "1.6 Imperial Army"
+		type = infantry
+		home = 1641
+	}
+	
+	regiment = {
+		name= "1.6 Imperial Army"
+		type = infantry
+		home = 1641
+	}
+
+	regiment = {
+		name= "2.6 Imperial Army"
+		type = infantry
+		home = 1639
+	}
+
+	regiment = {
+		name= "3.6 Imperial Army"
+		type = infantry
+		home = 1638
+	}
+
+	regiment = {
+		name= "1.7 Imperial Army"
+		type = infantry
+		home = 1665
+	}
+
+	regiment = {
+		name= "2.7 Imperial Army"
+		type = infantry
+		home = 1667
+	}	
+	
+	regiment = {
+		name= "Satsuma Cavalry"
+		type = engineer
+		home = 1662
+	}
+	
+	regiment = {
+		name= "1.23 Imperial Army"
+		type = engineer
+		home = 1664
+	}
+
+	regiment = {
+		name= "1.24 Imperial Army"
+		type = artillery
+		home = 1660
+	}
+
+	regiment = {
+		name= "2.24 Imperial Army"
+		type = artillery
+		home = 1666
+	}
+
+	regiment = {
+		name= "3.24 Imperial Army"
+		type = artillery		
+		home = 1663
+	}
+	
+	regiment = {
+		name= "3.7 Imperial Army"
+		type = engineer
+		home = 1664
+	}
+}
+
+army = {
+	name = "10th Army"
+	location = 1663
+	
+	regiment = {
+		name= "1.1 Imperial Army"
+		type = infantry		
+		home = 1663
+	}
+
+	regiment = {
+		name= "2.1 Imperial Army"
+		type = infantry
+		home = 1663
+	}
+
+	regiment = {
+		name= "3.1 Imperial Army"
+		type = infantry
+		home = 1662
+	}
+
+	regiment = {
+		name= "1.2 Imperial Army"
+		type = engineer		
+		home = 1662
+	}
+
+	regiment = {
+		name= "2.2 Imperial Army"
+		type = artillery		
+		home = 1664
+	}
+
+	regiment = {
+		name= "3.2 Imperial Army"
+		type = artillery		
+		home = 1664
+	}
+
+	regiment = {
+		name= "1.3 Imperial Army"
+		type = artillery
+		home = 1660
+	}
+
+	regiment = {
+		name= "2.3 Imperial Army"
+		type = artillery
+		home = 1660
+	}
+
+	regiment = {
+		name= "3.3 Imperial Army"
+		type = engineer
+		home = 1640
+	}	
+	
+	regiment = {
+		name= "3.4 Imperial Army"
+		type = engineer
+		home = 1640
+	}
+
+	regiment = {
+		name= "1.4 Imperial Army"
+		type = infantry
+		home = 1666
+	}
+	
+	regiment = {
+		name= "2.4 Imperial Army"
+		type = infantry
+		home = 1666
+	}
+
+	regiment = {
+		name= "3.4 Imperial Army"
+		type = infantry		
+		home = 1665
+	}
+
+	regiment = {
+		name= "1.5 Imperial Army"
+		type = infantry		
+		home = 1665
+	}
+
+	regiment = {
+		name= "2.5 Imperial Army"
+		type = engineer
+		home = 1667
+	}
+
+	regiment = {
+		name= "3.5 Imperial Army"
+		type = artillery
+		home = 1667
+	}
+
+}
+
+
+
+
+army = {
+	name = "2nd Korean Army"
+	location = 1613
+	regiment = {
+		name= "1.Korean Cavarly"
+		type = cavalry
+		home = 1631	}	regiment = {
+		name= "2.Korean Cavarly"
+		type = cavalry
+		home = 2406	}	regiment = {
+		name= "2.Korean Cavarly"
+		type = cavalry
+		home = 1633	}	regiment = {
+		name= "1.Korean infantry"
+		type = infantry		home = 1621
+	}
+	regiment = {
+		name= "2.Korean infantry"
+		type = infantry		
+		home = 1622	
+		}	
+		
+		regiment = {
+		name= "3.Korean infantry"
+		type = infantry		
+		home = 1623
+	}	
+	
+	regiment = {
+		name= "4.Korean infantry"
+		type = infantry		
+		home = 1624
+	}	
+	
+	regiment = {
+		name= "5.Korean infantry"
+		type = infantry		
+		home = 1625
+	}	
+	
+	regiment = {
+		name= "1.Korean artillery"
+		type = artillery		
+		home = 1626	
+		
+	}	
+		
+		regiment = {
+		name= "2.Korean artillery"
+		type = artillery		
+		home = 1627
+	}		
+	
+	regiment = {
+		name= "Korean Armor"
+		type = tank		home = 1629
+	}	
+	
+	regiment = {
+		name= "Korean Engineer"
+		type = engineer		
+		home = 1630
+	}	
+	
+	regiment = {
+		name= "3. Korean Artillery"
+		type = artillery		
+		home = 2562	
+	}
+}
+
+navy = {
+	name = "Japanese Fleet"
+	location = 1650
+	ship = {
+		name= "Choyo Maru"
+		type = commerce_raider
+	}
+
+	ship = {
+		name= "Kanko Maru"
+		type = commerce_raider
+	}
+
+	ship = {
+		name= "Kanrin Maru"
+		type = commerce_raider
+	}	
+	ship = {
+		name= "1. Transport"
+		type = steam_transport
+		}	
+		
+	ship = {
+		name= "2. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "3. Transport"
+		type = steam_transport
+		}
+	ship = {
+		name= "4. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "5. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "6. Transport"
+		type = steam_transport
+		}		
+	ship = {
+		name= "7. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "8. Transport"
+		type = steam_transport
+		}	
+		ship = {
+		name= "9. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "10. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "11. Transport"
+		type = steam_transport
+		}
+	ship = {
+		name= "12. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "12. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "13. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "14. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "15. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "16. Transport"
+		type = steam_transport
+		}
+	ship = {
+		name= "17. Transport"
+		type = steam_transport
+		}	
+		
+	ship = {
+		name= "18. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "19. Transport"
+		type = steam_transport
+		}
+	ship = {
+		name= "20. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "21. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "22. Transport"
+		type = steam_transport
+		}		
+	ship = {
+		name= "23. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "24. Transport"
+		type = steam_transport
+		}	
+		ship = {
+		name= "25. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "26. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "27. Transport"
+		type = steam_transport
+		}
+	ship = {
+		name= "28. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "29. Transport"
+		type = steam_transport
+		}	
+	ship = {
+		name= "30. Transport"
+		type = steam_transport
+		}
+
+	ship = {
+		name= "I-1"
+		type = battleship
+	}
+	ship = {
+		name= "I-2"
+		type = battleship
+	}
+	ship = {
+		name= "I-3"
+		type = battleship
+	}
+	ship = {
+		name= "I-4"
+		type = battleship
+	}
+	ship = {
+		name= "I-5"
+		type = battleship
+	}
+	ship = {
+		name= "I-6"
+		type = battleship
+	}
+	ship = {
+		name= "I-7"
+		type = battleship
+	}
+	ship = {
+		name= "I-8"
+		type = battleship
+	}
+	ship = {
+		name= "I-9"
+		type = battleship
+	}
+	ship = {
+		name= "I-10"
+		type = battleship
+	}
+	ship = {
+		name= "I-11"
+		type = battleship
+	}
+	ship = {
+		name= "I-12"
+		type = battleship
+	}
+	ship = {
+		name= "I-13"
+		type = battleship
+	}
+	ship = {
+		name= "I-14"
+		type = battleship
+	}
+	ship = {
+		name= "I-15"
+		type = battleship
+	}
+	ship = {
+		name= "I-16"
+		type = battleship
+	}
+	ship = {
+		name= "I-17"
+		type = battleship
+	}
+	ship = {
+		name= "I-18"
+		type = battleship
+	}
+	ship = {
+		name= "I-19"
+		type = battleship
+	}
+	ship = {
+		name= "I-20"
+		type = battleship
+	}
+	ship = {
+		name= "I-21"
+		type = battleship
+	}
+	ship = {
+		name= "I-22 (1926)"
+		type = battleship
+	}
+	ship = {
+		name= "I-22 (1938)"
+		type = battleship
+	}
+	ship = {
+		name= "I-23"
+		type = battleship
+	}
+	ship = {
+		name= "I-24 (1939)"
+		type = battleship
+	}
+	ship = {
+		name= "I-25"
+		type = battleship
+	}
+	ship = {
+		name= "I-26"
+		type = battleship
+	}
+	ship = {
+		name= "I-27"
+		type = battleship
+	}
+	ship = {
+		name= "I-28"
+		type = battleship
+	}
+	ship = {
+		name= "I-29"
+		type = battleship
+	}
+	ship = {
+		name= "I-30"
+		type = battleship
+	}
+	ship = {
+		name= "I-31"
+		type = battleship
+	}
+	ship = {
+		name= "I-32"
+		type = battleship
+	}
+	ship = {
+		name= "I-33"
+		type = battleship
+	}
+	ship = {
+		name= "I-34"
+		type = battleship
+	}
+	ship = {
+		name= "I-35"
+		type = battleship
+	}
+	ship = {
+		name= "I-36"
+		type = battleship
+	}
+	ship = {
+		name= "I-37"
+		type = battleship
+	}
+	ship = {
+		name= "I-38"
+		type = battleship
+	}
+	ship = {
+		name= "I-39"
+		type = battleship
+	}
+	
+	ship = {
+		name= "Fubuki"
+		type = ironclad
+	}
+	ship = {
+		name= "Shirakumo"
+		type = ironclad
+	}
+	ship = {
+		name= "Shinonome"
+		type = ironclad
+	}
+	ship = {
+		name= "Ushio"
+		type = ironclad
+	}
+	ship = {
+		name= "Shiratsuyu"
+		type = ironclad
+	}
+	ship = {
+		name= "Shigure"
+		type = ironclad
+	}
+	ship = {
+		name= "Yukikaze"
+		type = ironclad
+	}
+	ship = {
+		name= "Hatsushimo"
+		type = ironclad
+	}
+	ship = {
+		name= "Kasumi"
+		type = ironclad
+	}
+	ship = {
+		name= "Kagero"
+		type = ironclad
+	}
+	ship = {
+		name= "Asashio"
+		type = ironclad
+	}
+	ship = {
+		name= "Arashi"
+		type = ironclad
+	}
+	ship = {
+		name= "Hatsuyuki"
+		type = ironclad
+	}
+	ship = {
+		name= "Hibiki"
+		type = ironclad
+	}
+	ship = {
+		name= "Akebono"
+		type = ironclad
+	}
+	ship = {
+		name= "Ariake"
+		type = ironclad
+	}
+	ship = {
+		name= "Amagiri"
+		type = ironclad
+	}
+	ship = {
+		name= "Asagumo"
+		type = ironclad
+	}
+	ship = {
+		name= "Yugumo"
+		type = ironclad
+	}
+	ship = {
+		name= "Hamakaze"
+		type = ironclad
+	}
+	ship = {
+		name= "Murasame"
+		type = ironclad
+	}
+	ship = {
+		name= "Harusame"
+		type = ironclad
+	}
+	ship = {
+		name= "Yamakaze"
+		type = ironclad
+	}
+	ship = {
+		name= "Isokaze"
+		type = ironclad
+	}
+	ship = {
+		name= "Arashio"
+		type = ironclad
+	}
+	ship = {
+		name= "Natsushio"
+		type = ironclad
+	}
+	ship = {
+		name= "Asakaze"
+		type = ironclad
+	}
+	ship = {
+		name= "Ayanami"
+		type = ironclad
+	}
+	ship = {
+		name= "Shikinami"
+		type = ironclad
+	}
+	ship = {
+		name= "Sazanami"
+		type = ironclad
+	}
+	ship = {
+		name= "Hagikaze"
+		type = ironclad
+	}
+	ship = {
+		name= "Makigumo"
+		type = ironclad
+	}
+	ship = {
+		name= "Minegumo"
+		type = ironclad
+	}
+	ship = {
+		name= "Akatsuki"
+		type = ironclad
+	}
+	ship = {
+		name= "Ikazuchi"
+		type = ironclad
+	}
+	ship = {
+		name= "Inazuma"
+		type = ironclad
+	}
+	ship = {
+		name= "Satsuki"
+		type = ironclad
+	}
+	ship = {
+		name= "Minazuki"
+		type = ironclad
+	}
+	ship = {
+		name= "Fumizuki"
+		type = ironclad
+	}
+	ship = {
+		name= "Nagatsuki"
+		type = ironclad
+	}
+	ship = {
+		name= "Sazanami"
+		type = ironclad
+	}
+	ship = {
+		name= "Takanami"
+		type = ironclad
+	}
+	ship = {
+		name= "Makinami"
+		type = ironclad
+	}
+	ship = {
+		name= "Okinami"
+		type = ironclad
+	}
+	ship = {
+		name= "Kawakaze"
+		type = ironclad
+	}
+	ship = {
+		name= "Suzukaze"
+		type = ironclad
+	}
+	ship = {
+		name= "Umikaze"
+		type = ironclad
+	}
+	ship = {
+		name= "Kishinami"
+		type = ironclad
+	}
+	ship = {
+		name= "Hayashio"
+		type = ironclad
+	}
+	ship = {
+    name= "Akagi"
+    type = monitor
+	}
+	ship = {
+		name= "Kaga"
+		type = monitor
+	}
+	ship = {
+		name= "Soryu"
+		type = monitor
+	}
+	ship = {
+		name= "Hiryu"
+		type = monitor
+	}
+	ship = {
+		name= "Shokaku"
+		type = monitor
+	}
+	ship = {
+		name= "Zuikaku"
+		type = monitor
+	}
+	ship = {
+    name= "Nagato"
+    type = manowar
+}
+	ship = {
+		name= "Mutsu"
+		type = manowar
+	}
+	ship = {
+		name= "Yamato"
+		type = manowar
+	}
+	ship = {
+		name= "Musashi"
+		type = manowar
+	}
+	ship = {
+		name= "Ise"
+		type = manowar
+	}
+	ship = {
+		name= "Hyuga"
+		type = manowar
+	}
+	ship = {
+		name= "Fuso"
+		type = manowar
+	}
+	ship = {
+		name= "Yamashiro"
+		type = manowar
+	}
+	ship = {
+		name= "Kongo"
+		type = manowar
+	}
+	ship = {
+		name= "Haruna"
+		type = manowar
+	}
+
+
+}

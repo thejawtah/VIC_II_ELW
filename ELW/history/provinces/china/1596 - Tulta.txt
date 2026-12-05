@@ -1,0 +1,23 @@
+
+add_core = CHI
+add_core = XIN
+trade_goods = cotton
+life_rating = 32
+
+owner = XIN
+controller = XIN
+1912.10.7 = {
+	owner = CHI
+	controller = CHI
+}
+1920.1.1 = {
+	owner = XIN
+	controller = XIN
+	add_core = KMT
+}
+1928.1.1 = {
+	owner = XIN
+	controller = XIN
+	add_core = PRC
+	remove_core = CHI
+}

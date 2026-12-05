@@ -1,0 +1,22 @@
+trade_goods = grain
+life_rating = 35
+1861.1.1 = {
+	owner = CSA
+	controller = CSA
+	add_core = CSA
+	add_core = CHE
+}
+1867.3.30 = {
+	controller = USA
+	owner = USA
+}
+1893.1.1 = {
+	trade_goods = oil
+}
+1936.1.1 = {
+	state_building = {
+	level = 8
+	building = fuel_refinery
+	upgrade = yes
+					}
+}

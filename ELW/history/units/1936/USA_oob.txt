@@ -1,0 +1,1032 @@
+#Sphere of Influence
+
+LIB = {
+	value = 200		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+MEX = {
+	value = 150		#relation 50 after game applies decrease from Manifest Destiny
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+COS = {
+	value = 75		#relation
+	level = 4		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+ELS = {
+	value = 75		#relation
+	level = 4		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+GUA = {
+	value = 75		#relation
+	level = 4		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+HON = {
+	value = 75		#relation
+	level = 4		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+NIC = {
+	value = 75		#relation
+	level = 4		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+BRZ = {
+	value = 100		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+}
+
+MOR = {
+	value = 75		#relation
+}
+
+SIA = {
+	value = 10		#relation
+}
+
+army = {
+    name = "1st Infantry Division"
+    leader = {
+        name = "Douglas MacArthur"
+        date = "1936.1.1"
+        type = land
+        personality = disciplined
+        background = school_of_defense
+        prestige = 0.10
+		picture = "american_general_1"
+    }
+    location = "2146"
+    regiment = {
+        name = "16th Infantry Regiment"
+        type = infantry
+        home = "232"
+    }
+    regiment = {
+        name = "18th Infantry Regiment"
+        type = infantry
+        home = "163"
+    }
+    regiment = {
+        name = "26th Infantry Regiment"
+        type = infantry
+        home = "89"
+    }
+    regiment = {
+        name = "5th Artillery Regiment"
+        type = artillery
+        home = "132"
+    }
+    regiment = {
+        name = "1st Engineer Battalion"
+        type = engineer
+        home = "149"
+    }
+}
+
+army = {
+    name = "2nd Infantry Division"
+    leader = {
+        name = "George S. Patton"
+        date = "1936.1.1"
+        type = land
+        personality = aggressive
+        background = school_of_offense
+        prestige = 0.12
+		picture = "american_general_0"
+    }
+    location = "149"
+    regiment = {
+        name = "9th Infantry Regiment"
+        type = infantry
+        home = "149"
+    }
+    regiment = {
+        name = "23rd Infantry Regiment"
+        type = infantry
+        home = "131"
+    }
+    regiment = {
+        name = "38th Infantry Regiment"
+        type = infantry
+        home = "143"
+    }
+    regiment = {
+        name = "2nd Artillery Regiment"
+        type = artillery
+        home = "192"
+    }
+    regiment = {
+        name = "2nd Engineer Battalion"
+        type = engineer
+        home = "184"
+    }
+}
+
+army = {
+    name = "3rd Infantry Division"
+    leader = {
+        name = "Omar Bradley"
+        date = "1936.1.1"
+        type = land
+        personality = intelligent
+        background = war_college
+        prestige = 0.11
+    }
+    location = "201"
+    regiment = {
+        name = "7th Infantry Regiment"
+        type = infantry
+        home = "201"
+    }
+    regiment = {
+        name = "15th Infantry Regiment"
+        type = infantry
+        home = "206"
+    }
+    regiment = {
+        name = "30th Infantry Regiment"
+        type = infantry
+        home = "200"
+    }
+    regiment = {
+        name = "10th Artillery Regiment"
+        type = artillery
+        home = "195"
+    }
+    regiment = {
+        name = "3rd Engineer Battalion"
+        type = engineer
+        home = "188"
+    }
+}
+
+army = {
+    name = "4th Infantry Division"
+    leader = {
+        name = "Mark W. Clark"
+        date = "1936.1.1"
+        type = land
+        personality = calm
+        background = school_of_defense
+        prestige = 0.09
+    }
+    location = "106"
+    regiment = {
+        name = "8th Infantry Regiment"
+        type = infantry
+        home = "106"
+    }
+    regiment = {
+        name = "12th Infantry Regiment"
+        type = infantry
+        home = "107"
+    }
+    regiment = {
+        name = "22nd Infantry Regiment"
+        type = infantry
+        home = "97"
+    }
+    regiment = {
+        name = "4th Artillery Regiment"
+        type = artillery
+        home = "126"
+    }
+    regiment = {
+        name = "4th Engineer Battalion"
+        type = engineer
+        home = "123"
+    }
+}
+
+army = {
+    name = "5th Infantry Division"
+    leader = {
+        name = "Terry de la Mesa Allen"
+        date = "1936.1.1"
+        type = land
+        personality = audacious
+        background = adventurer
+        prestige = 0.010
+    }
+    location = "243"
+    regiment = {
+        name = "10th Infantry Regiment"
+        type = infantry
+        home = "243"
+    }
+    regiment = {
+        name = "11th Infantry Regiment"
+        type = infantry
+        home = "242"
+    }
+    regiment = {
+        name = "12th Infantry Regiment"
+        type = infantry
+        home = "241"
+    }
+    regiment = {
+        name = "5th Artillery Regiment"
+        type = artillery
+        home = "248"
+    }
+    regiment = {
+        name = "5th Engineer Battalion"
+        type = engineer
+        home = "247"
+    }
+}
+
+army = {
+    name = "6th Infantry Division"
+    leader = {
+        name = "Joseph Stilwell"
+        date = "1936.1.1"
+        type = land
+        personality = sharp
+        background = school_of_firepower
+        prestige = 0.010
+    }
+    location = "78"
+    regiment = {
+        name = "1st Infantry Regiment"
+        type = infantry
+        home = "78"
+    }
+    regiment = {
+        name = "20th Infantry Regiment"
+        type = infantry
+        home = "81"
+    }
+    regiment = {
+        name = "63rd Infantry Regiment"
+        type = infantry
+        home = "91"
+    }
+    regiment = {
+        name = "6th Artillery Regiment"
+        type = artillery
+        home = "113"
+    }
+    regiment = {
+        name = "6th Engineer Battalion"
+        type = engineer
+        home = "117"
+    }
+}
+
+army = {
+    name = "7th Infantry Division"
+    leader = {
+        name = "Lloyd Fredendall"
+        date = "1936.1.1"
+        type = land
+        personality = resourceful
+        background = drillmaster
+        prestige = 0.09
+    }
+    location = "89"
+    regiment = {
+        name = "17th Infantry Regiment"
+        type = infantry
+        home = "89"
+    }
+    regiment = {
+        name = "32nd Infantry Regiment"
+        type = infantry
+        home = "94"
+    }
+    regiment = {
+        name = "184th Infantry Regiment"
+        type = infantry
+        home = "102"
+    }
+    regiment = {
+        name = "7th Artillery Regiment"
+        type = artillery
+        home = "81"
+    }
+    regiment = {
+        name = "7th Engineer Battalion"
+        type = engineer
+        home = "97"
+    }
+}
+
+army = {
+    name = "8th Infantry Division"
+    leader = {
+        name = "Walter Krueger"
+        date = "1936.1.1"
+        type = land
+        personality = steadfast
+        background = bureaucrat_speed
+        prestige = 0.08
+    }
+    location = "232"
+    regiment = {
+        name = "13th Infantry Regiment"
+        type = infantry
+        home = "232"
+    }
+    regiment = {
+        name = "28th Infantry Regiment"
+        type = infantry
+        home = "226"
+    }
+    regiment = {
+        name = "121st Infantry Regiment"
+        type = infantry
+        home = "230"
+    }
+    regiment = {
+        name = "8th Artillery Regiment"
+        type = artillery
+        home = "222"
+    }
+    regiment = {
+        name = "8th Engineer Battalion"
+        type = engineer
+        home = "220"
+    }
+}
+
+
+army = {
+    name = "1st Cavalry Division"
+    leader = {
+        name = "Jonathan Wainwright"
+        date = "1936.1.1"
+        type = land
+        personality = bold
+        background = cavalry_school
+        prestige = 0.08
+    }
+    location = "132"
+    regiment = {
+        name = "7th Cavalry Regiment"
+        type = cavalry
+        home = "132"
+    }
+    regiment = {
+        name = "8th Cavalry Regiment"
+        type = cavalry
+        home = "131"
+    }
+    regiment = {
+        name = "1st Horse Artillery Regiment"
+        type = artillery
+        home = "102"
+    }
+}
+
+navy = {
+    name = "Atlantic Fleet"
+    location = 214
+    leader = {
+        name = "Ernest King"
+        date = 1936.1.1
+        type = sea
+        personality = disciplined
+        background = war_college
+        prestige = 0.05
+    }
+    ship = {
+        name = "USS New York"
+        type = manowar
+    }
+    ship = {
+        name = "USS Texas"
+        type = manowar
+    }
+    ship = {
+        name = "USS Idaho"
+        type = manowar
+    }
+    ship = {
+        name = "USS Nevada"
+        type = manowar
+    }
+    ship = {
+        name = "USS Oklahoma"
+        type = manowar
+    }
+    ship = {
+        name = "USS Arkansas"
+        type = manowar
+    }
+    ship = {
+        name = "USS California"
+        type = manowar
+    }
+    ship = {
+        name = "USS Colorado"
+        type = manowar
+    }
+    ship = {
+        name = "USS Saratoga"
+        type = monitor
+    }
+    ship = {
+        name = "USS Ranger"
+        type = monitor
+    }
+    ship = {
+        name = "USS Lexington"
+        type = monitor
+    }
+    ship = {
+        name = "USS Wasp"
+        type = monitor
+    }
+    ship = {
+        name = "USS Yorktown"
+        type = monitor
+    }
+    ship = {
+        name = "USS Hornet"
+        type = monitor
+    }
+    ship = {
+        name = "USS Bunker Hill"
+        type = monitor
+    }
+    ship = {
+        name = "USS Essex"
+        type = monitor
+    }
+    ship = {
+        name = "USS Independence"
+        type = monitor
+    }
+    ship = {
+        name = "USS Enterprise"
+        type = monitor
+    }
+    ship = {
+        name = "USS Pensacola"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Baltimore"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Houston"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Nashville"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Cleveland"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Brooklyn"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Atlanta"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS St. Louis"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Detroit"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS New Orleans"
+        type = steam_transport
+    }
+}
+
+navy = {
+    name = "Pacific Fleet"
+    location = 658
+    leader = {
+        name = "James O. Richardson"
+        date = 1936.1.1
+        type = sea
+        personality = intelligent
+        background = gifted_administrator
+        prestige = 0.05
+    }
+    ship = {
+        name = "USS California"
+        type = commerce_raider
+    }
+    ship = {
+        name = "USS Colorado"
+        type = commerce_raider
+    }
+    ship = {
+        name = "USS Arizona"
+        type = commerce_raider
+    }
+    ship = {
+        name = "USS Saratoga"
+        type = monitor
+    }
+    ship = {
+        name = "USS Lexington"
+        type = monitor
+    }
+    ship = {
+        name = "USS Dolphin"
+        type = manowar
+    }
+    ship = {
+        name = "USS Nautilus"
+        type = manowar
+    }
+    ship = {
+        name = "USS Argonaut"
+        type = manowar
+    }
+    ship = {
+        name = "USS Nevada"
+        type = manowar
+    }
+    ship = {
+        name = "USS Tennessee"
+        type = manowar
+    }
+    ship = {
+        name = "USS West Virginia"
+        type = manowar
+    }
+    ship = {
+        name = "USS North Carolina"
+        type = manowar
+    }
+    ship = {
+        name = "USS Washington"
+        type = manowar
+    }
+    ship = {
+        name = "USS Ranger"
+        type = monitor
+    }
+    ship = {
+        name = "USS Yorktown"
+        type = monitor
+    }
+    ship = {
+        name = "USS Enterprise"
+        type = monitor
+    }
+    ship = {
+        name = "USS Wasp"
+        type = monitor
+    }
+    ship = {
+        name = "USS Hornet"
+        type = monitor
+    }
+    ship = {
+        name = "USS Essex"
+        type = monitor
+    }
+    ship = {
+        name = "USS Independence"
+        type = monitor
+    }
+    ship = {
+        name = "USS Belleau Wood"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Langley"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Lexington"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Midway"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Alaska"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Hawaii"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Chicago"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS St. Louis"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Birmingham"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Cleveland"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Columbia"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Augusta"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Brooklyn"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Helena"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Salt Lake City"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Atlanta"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS San Diego"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS San Francisco"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Detroit"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Pensacola"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS New Orleans"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Charleston"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Tampa"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Minneapolis"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Denver"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Cleveland"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Memphis"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Omaha"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Detroit"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Richmond"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Honolulu"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Wilmington"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Albany"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS New York"
+        type = manowar
+    }
+    ship = {
+        name = "USS Idaho"
+        type = manowar
+    }
+    ship = {
+        name = "USS North Dakota"
+        type = manowar
+    }
+    ship = {
+        name = "USS Kansas"
+        type = manowar
+    }
+    ship = {
+        name = "USS Nevada"
+        type = manowar
+    }
+    ship = {
+        name = "USS Oklahoma"
+        type = manowar
+    }
+    ship = {
+        name = "USS Pennsylvania"
+        type = manowar
+    }
+    ship = {
+        name = "USS Tennessee"
+        type = manowar
+    }
+    ship = {
+        name = "USS West Virginia"
+        type = manowar
+    }
+    ship = {
+        name = "USS South Dakota"
+        type = manowar
+    }
+    ship = {
+        name = "USS Alabama"
+        type = manowar
+    }
+    ship = {
+        name = "USS Montana"
+        type = manowar
+    }
+    ship = {
+        name = "USS Iowa"
+        type = manowar
+    }
+    ship = {
+        name = "USS Wisconsin"
+        type = manowar
+    }
+    ship = {
+        name = "USS Missouri"
+        type = manowar
+    }
+    ship = {
+        name = "USS Maine"
+        type = manowar
+    }
+    ship = {
+        name = "USS Arizona"
+        type = manowar
+    }
+    ship = {
+        name = "USS Nevada"
+        type = manowar
+    }
+    ship = {
+        name = "USS Utah"
+        type = manowar
+    }
+    ship = {
+        name = "USS Oklahoma"
+        type = manowar
+    }
+    ship = {
+        name = "USS Arkansas"
+        type = manowar
+    }
+    ship = {
+        name = "USS Mississippi"
+        type = manowar
+    }
+    ship = {
+        name = "USS Connecticut"
+        type = manowar
+    }
+}
+
+navy = {
+    name = "Panama Channel Fleet"
+    location = 1723
+    leader = {
+        name = "Louis Mountbatten"
+        date = 1936.1.1
+        type = sea
+        personality = brilliant
+        background = war_college
+        prestige = 0.05
+    }
+    ship = {
+        name = "USS Brooklyn"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Chicago"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Salt Lake City"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Northampton"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS New Orleans"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Philadelphia"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Boise"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Boise"
+        type = commerce_raider
+    }
+    ship = {
+        name = "USS Cleveland"
+        type = commerce_raider
+    }
+    ship = {
+        name = "USS Helena"
+        type = commerce_raider
+    }
+    ship = {
+        name = "USS Montpelier"
+        type = commerce_raider
+    }
+    ship = {
+        name = "USS Mobile"
+        type = commerce_raider
+    }
+    ship = {
+        name = "USS Savannah"
+        type = commerce_raider
+    }
+    ship = {
+        name = "USS Omaha"
+        type = commerce_raider
+    }
+    ship = {
+        name = "USS St. Louis"
+        type = commerce_raider
+    }
+    ship = {
+        name = "USS Detroit"
+        type = commerce_raider
+    }
+    ship = {
+        name = "USS Asheville"
+        type = commerce_raider
+    }
+    ship = {
+        name = "USS Pensacola"
+        type = steam_transport
+    }
+}
+
+navy = {
+    name = "West Coast Fleet"
+    location = 90
+    leader = {
+        name = "William D. Leahy"
+        date = 1936.1.1
+        type = sea
+        personality = careful
+        background = war_college
+        prestige = 0.05
+    }
+    ship = {
+        name = "USS Oklahoma"
+        type = manowar
+    }
+    ship = {
+        name = "USS Nevada"
+        type = manowar
+    }
+    ship = {
+        name = "USS Texas"
+        type = manowar
+    }
+    ship = {
+        name = "USS Arkansas"
+        type = manowar
+    }
+    ship = {
+        name = "USS New York"
+        type = manowar
+    }
+    ship = {
+        name = "USS California"
+        type = manowar
+    }
+    ship = {
+        name = "USS Colorado"
+        type = manowar
+    }
+    ship = {
+        name = "USS Utah"
+        type = manowar
+    }
+    ship = {
+        name = "USS Langley"
+        type = monitor
+    }
+    ship = {
+        name = "USS Lexington"
+        type = monitor
+    }
+    ship = {
+        name = "USS Yorktown"
+        type = monitor
+    }
+    ship = {
+        name = "USS Saratoga"
+        type = monitor
+    }
+    ship = {
+        name = "USS Enterprise"
+        type = monitor
+    }
+    ship = {
+        name = "USS Hornet"
+        type = monitor
+    }
+    ship = {
+        name = "USS Wasp"
+        type = monitor
+    }
+    ship = {
+        name = "USS Independence"
+        type = monitor
+    }
+    ship = {
+        name = "USS Essex"
+        type = monitor
+    }
+    ship = {
+        name = "USS Bunker Hill"
+        type = monitor
+    }
+    ship = {
+        name = "USS Vincennes"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Nashville"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Pensacola"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Baltimore"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Honolulu"
+        type = steam_transport
+    }
+    ship = {
+        name = "USS Houston"
+        type = steam_transport
+    }
+}
+
+
+
+
+
+

@@ -1,0 +1,36 @@
+owner = DEN
+controller = DEN
+add_core = DEN
+add_core = SCH
+add_core = GER
+add_core = SCA
+trade_goods = cattle
+life_rating = 35
+1867.4.16 = {
+	owner = NGF
+	controller = NGF
+	add_core = NGF
+}
+1871.1.18 = {
+	remove_core = NGF
+	owner = GER
+	controller = GER
+}
+1912.10.7 = {
+        railroad = 4
+	fort = 5
+}
+1920.5.5 = {
+	owner = DEN
+	controller = DEN
+	remove_core = GER
+        railroad = 4
+	fort = 5
+}
+1936.1.1 = {
+state_building = {
+	level = 1
+	building = canned_food_factory
+	upgrade = yes
+}
+}

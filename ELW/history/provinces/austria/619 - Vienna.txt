@@ -1,0 +1,57 @@
+owner = AUS
+controller = AUS
+add_core = AUS
+trade_goods = grain
+life_rating = 35
+terrain = urban_vienna
+fort = 1
+#state_building = {
+#	level = 1
+#	building = regular_clothes_factory
+#	upgrade = yes
+#}
+#state_building = {
+#	level = 1
+#	building = small_arms_factory
+#	upgrade = yes
+#}
+1861.1.1 = { railroad = 2 }
+1861.1.1 = {
+	state_building = {
+		level = 1
+		building = glass_factory
+		upgrade = yes
+	}
+	state_building = {
+		level = 1
+		building = fabric_factory
+		upgrade = yes
+	}
+}
+1867.3.30 = {
+	owner = KUK
+        add_core = KUK
+	controller = KUK
+        railroad = 5
+	fort = 5
+}
+1920.5.5 = {
+        owner = AUS
+	controller = AUS
+	remove_core = KUK
+state_building = {
+	level = 1
+	building = small_arms_factory
+	upgrade = yes
+}
+}
+1938.3.12 = {
+        owner = GER
+	controller = GER
+	add_core = GER
+}
+1946.1.1 = {
+	owner = RUS
+	controller = RUS
+	remove_core = GER
+}

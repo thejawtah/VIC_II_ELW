@@ -1,0 +1,9 @@
+owner = NAG
+controller = NAG
+add_core = NAG
+add_core = HND
+trade_goods = dye
+life_rating = 32
+1861.1.1 = { owner = ENG controller = ENG } 
+1912.10.7 = { owner = HND controller = HND colonial = 0 } 
+1936.1.1 = { owner = BRJ controller = BRJ add_core = BRJ }

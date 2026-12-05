@@ -1,0 +1,136 @@
+army = {
+    name = "1st Army - Harbin Defense Force"
+    leader = {
+        name = "Zhang Jinghui"
+        date = "1936.1.1"
+        type = land
+        personality = disciplined
+        background = aristocrat
+        prestige = 0.4
+    }
+    location = 1552 # Qiqihar
+    regiment = {
+        name = "1st Harbin Infantry"
+        type = infantry
+        home = 1552
+    }
+    regiment = {
+        name = "2nd Harbin Infantry"
+        type = infantry
+        home = 1552
+    }
+    regiment = {
+        name = "3rd Harbin Infantry"
+        type = infantry
+        home = 1552
+    }
+    regiment = {
+        name = "Harbin Cavalry"
+        type = cavalry
+        home = 1552
+    }
+    regiment = {
+        name = "Harbin Artillery"
+        type = artillery
+        home = 1552
+    }
+}
+
+army = {
+    name = "2nd Army - Mukden Garrison"
+    leader = {
+        name = "Xi Qia"
+        date = "1936.1.1"
+        type = land
+        personality = cautious
+        background = school_of_defense
+        prestige = 0.35
+    }
+    location = 1479 # Mukden
+    regiment = {
+        name = "1st Mukden Infantry"
+        type = infantry
+        home = 1479
+    }
+    regiment = {
+        name = "2nd Mukden Infantry"
+        type = infantry
+        home = 1479
+    }
+    regiment = {
+        name = "Mukden Cavalry"
+        type = cavalry
+        home = 1479
+    }
+    regiment = {
+        name = "Mukden Engineers"
+        type = engineer
+        home = 1479
+    }
+}
+
+army = {
+    name = "3rd Army - Korean Border Force"
+    leader = {
+        name = "Yu Zhishan"
+        date = "1936.1.1"
+        type = land
+        personality = aggressive
+        background = innovative_tactician
+        prestige = 0.3
+    }
+    location = 1555 # Jilin
+    regiment = {
+        name = "1st Border Infantry"
+        type = infantry
+        home = 1555
+    }
+    regiment = {
+        name = "2nd Border Infantry"
+        type = infantry
+        home = 1555
+    }
+    regiment = {
+        name = "Border Artillery"
+        type = artillery
+        home = 1555
+    }
+    regiment = {
+        name = "Irregular Border Troops"
+        type = irregular
+        home = 1555
+    }
+}
+
+army = {
+    name = "4th Army - Japanese Liaison Corps"
+    leader = {
+        name = "Zhang Haipeng"
+        date = "1936.1.1"
+        type = land
+        personality = disciplined
+        background = war_college
+        prestige = 0.5
+    }
+    location = 1533 # Jirim Chuulgan
+    regiment = {
+        name = "1st Liaison Infantry"
+        type = infantry
+        home = 1533
+    }
+    regiment = {
+        name = "2nd Liaison Infantry"
+        type = infantry
+        home = 1533
+    }
+    regiment = {
+        name = "Heavy Infantry Division"
+        type = guard
+        home = 1533
+    }
+    regiment = {
+        name = "Liaison Engineers"
+        type = engineer
+        home = 1533
+    }
+}

@@ -1,0 +1,125 @@
+
+army = {
+    name = "1º Exército"
+    location = "2447" #Rio de Janeiro
+
+    leader = {
+        name = "Eurico Gaspar Dutra"
+        date = "1936.1.1"
+        type = land
+        personality = disciplined
+        background = war_college
+        prestige = 0.03
+    }
+
+    regiment = {
+        name = "1º Regimento de Infantaria"
+        type = infantry
+        home = "2447"
+    }
+    regiment = {
+        name = "Batalhão de Artilharia de Costa"
+        type = artillery
+        home = "2447"
+    }
+    regiment = {
+        name = "Regimento de Cavalaria Mecanizada"
+        type = cavalry
+        home = "2441"
+    }
+}
+
+army = {
+    name = "2º Exército"
+    location = "2450" #São Paulo
+
+    leader = {
+        name = "Góis Monteiro"
+        date = "1936.1.1"
+        type = land
+        personality = efficient
+        background = war_college
+        prestige = 0.04
+    }
+
+    regiment = {
+        name = "2º Regimento de Infantaria"
+        type = infantry
+        home = "2450"
+    }
+    regiment = {
+        name = "4º Regimento de Infantaria"
+        type = infantry
+        home = "2450"
+    }
+    regiment = {
+        name = "Batalhão de Artilharia de Campanha"
+        type = artillery
+        home = "2450"
+    }
+}
+
+army = {
+    name = "3º Exército"
+    location = "2463" #Porto Alegre
+
+    leader = {
+        name = "João Baptista Mascarenhas de Moraes"
+        date = "1936.1.1"
+        type = land
+        personality = competent
+        background = school_of_offense
+        prestige = 0.03
+    }
+
+    regiment = {
+        name = "3º Regimento de Infantaria"
+        type = infantry
+        home = "2463"
+    }
+    regiment = {
+        name = "5º Regimento de Infantaria"
+        type = infantry
+        home = "Santa Catarina"
+    }
+    regiment = {
+        name = "6º Regimento de Infantaria"
+        type = infantry
+        home = "2461"
+    }
+    regiment = {
+        name = "Regimento de Cavalaria Montada"
+        type = cavalry
+        home = "2463"
+    }
+}
+
+army = {
+    name = "4º Exército"
+    location = "2432" #Recife
+
+    leader = {
+        name = "Pedro Aurélio de Góis Monteiro"
+        date = "1936.1.1"
+        type = land
+        personality = authoritarian
+        background = bureaucrat_speed
+        prestige = 0.03
+    }
+
+    regiment = {
+        name = "7º Regimento de Infantaria"
+        type = infantry
+        home = "2432"
+    }
+    regiment = {
+        name = "8º Regimento de Infantaria"
+        type = infantry
+        home = "2428"
+    }
+    regiment = {
+        name = "Batalhão de Engenharia de Combate"
+        type = engineer
+        home = "2432"
+    }
+}

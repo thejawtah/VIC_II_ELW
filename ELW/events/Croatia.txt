@@ -1,0 +1,22 @@
+#The Invasion was a sucess!
+country_event = {
+
+	id=3300074
+	title = "EVTNAME3300070" #Our armies had triumphed over Yuguslavia!
+	desc = "EVTDESC3300070"
+	picture = "1941_yuguslav_coup"
+	
+	is_triggered_only = yes
+	
+	option = {
+	
+		name = "EVT3300070OPTA" #Who can opose the great reich?!
+		
+		#Croatian Serbia
+		791 = {
+			secede_province = CRO
+		}
+		
+		ai_chance = {factor = 1}
+	}
+}

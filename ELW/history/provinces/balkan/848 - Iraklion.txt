@@ -1,0 +1,29 @@
+owner = EGY
+controller = EGY
+add_core = EGY
+add_core = GRE
+add_core = CRE
+trade_goods = fruit
+life_rating = 35
+
+1861.1.1 = {
+	controller = TUR 
+	owner = TUR
+}
+1912.10.7 = {
+	owner = GRE
+	controller = GRE
+	remove_core = EGY
+	fort = 1
+}
+1920.5.5 = {
+	remove_core = TUR
+        naval_base = 1
+}
+1936.1.1 = {
+state_building = {
+	level = 1
+	building = winery
+	upgrade = yes
+}
+}

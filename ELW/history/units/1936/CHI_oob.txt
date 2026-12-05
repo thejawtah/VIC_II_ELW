@@ -1,0 +1,427 @@
+SXI = {
+	value = 75		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+GXI = {
+	value = 50		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+YNN = {
+	value = 40		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+XBI = {
+	value = 20		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+XIN = {
+	value = -100		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+# Central Army
+army = {
+    name = "Central Army"
+    leader = {
+        name = "Chiang Kai-shek"
+        date = "1936.1.1"
+        type = land
+        personality = resolute
+        background = school_of_offense
+        prestige = 0.20
+    }
+    location = "2221"
+    regiment = {
+        name = "1st Central Infantry Division"
+        type = infantry
+        home = "1542"
+    }
+    regiment = {
+        name = "2nd Central Infantry Division"
+        type = infantry
+        home = "1532"
+    }
+    regiment = {
+        name = "3rd Central Infantry Division"
+        type = infantry
+        home = "1476"
+    }
+    regiment = {
+        name = "4th Central Infantry Division"
+        type = infantry
+        home = "1543"
+    }
+    regiment = {
+        name = "5th Central Infantry Division"
+        type = infantry
+        home = "1551"
+    }
+    regiment = {
+        name = "6th Central Infantry Division"
+        type = infantry
+        home = "1518"
+    }
+    regiment = {
+        name = "7th Central Infantry Division"
+        type = infantry
+        home = "1538"
+    }
+    regiment = {
+        name = "8th Central Infantry Division"
+        type = infantry
+        home = "1528"
+    }
+    regiment = {
+        name = "9th Central Infantry Division"
+        type = infantry
+        home = "1544"
+    }
+    regiment = {
+        name = "10th Central Infantry Division"
+        type = infantry
+        home = "1605"
+    }
+    regiment = {
+        name = "11th Central Infantry Division"
+        type = infantry
+        home = "1565"
+    }
+    regiment = {
+        name = "12th Central Infantry Division"
+        type = infantry
+        home = "1538"
+    }
+    regiment = {
+        name = "13th Central Infantry Division"
+        type = infantry
+        home = "1516"
+    }
+    regiment = {
+        name = "14th Central Infantry Division"
+        type = infantry
+        home = "1528"
+    }
+    regiment = {
+        name = "15th Central Infantry Division"
+        type = infantry
+        home = "1549"
+    }
+    regiment = {
+        name = "16th Central Infantry Division"
+        type = infantry
+        home = "1516"
+    }
+    regiment = {
+        name = "17th Central Infantry Division"
+        type = infantry
+        home = "1536"
+    }
+    regiment = {
+        name = "18th Central Infantry Division"
+        type = infantry
+        home = "1605"
+    }
+    regiment = {
+        name = "19th Central Infantry Division"
+        type = infantry
+        home = "1549"
+    }
+    regiment = {
+        name = "20th Central Infantry Division"
+        type = infantry
+        home = "1538"
+    }
+    regiment = {
+        name = "1st Central Artillery Brigade"
+        type = artillery
+        home = "1605"
+    }
+    regiment = {
+        name = "2nd Central Artillery Brigade"
+        type = artillery
+        home = "1538"
+    }
+    regiment = {
+        name = "3rd Central Artillery Brigade"
+        type = artillery
+        home = "1549"
+    }
+    regiment = {
+        name = "4th Central Artillery Brigade"
+        type = artillery
+        home = "1536"
+    }
+    regiment = {
+        name = "5th Central Artillery Brigade"
+        type = artillery
+        home = "1565"
+    }
+    regiment = {
+        name = "1st Central Cavalry Division"
+        type = cavalry
+        home = "1475"
+    }
+    regiment = {
+        name = "2nd Central Cavalry Division"
+        type = cavalry
+        home = "1538"
+    }
+    regiment = {
+        name = "3rd Central Cavalry Division"
+        type = cavalry
+        home = "1536"
+    }
+    regiment = {
+        name = "4th Central Cavalry Division"
+        type = cavalry
+        home = "1536"
+    }
+    regiment = {
+        name = "5th Central Cavalry Division"
+        type = cavalry
+        home = "1565"
+    }
+    regiment = {
+        name = "Central Armored Unit"
+        type = tank
+        home = "1538"
+    }
+}
+
+# Northern Regional Army
+army = {
+    name = "Northern Regional Army"
+    leader = {
+        name = "Yan Xishan"
+        date = "1936.1.1"
+        type = land
+        personality = cautious
+        background = aristocrat
+        prestige = 0.10
+    }
+    location = "1572"
+    regiment = {
+        name = "1st Shanxi Infantry Division"
+        type = infantry
+        home = "1562"
+    }
+    regiment = {
+        name = "2nd Shanxi Infantry Division"
+        type = infantry
+        home = "1562"
+    }
+    regiment = {
+        name = "3rd Shanxi Infantry Division"
+        type = infantry
+        home = "1562"
+    }
+    regiment = {
+        name = "4th Shanxi Infantry Division"
+        type = infantry
+        home = "1562"
+    }
+    regiment = {
+        name = "5th Shanxi Infantry Division"
+        type = infantry
+        home = "1532"
+    }
+    regiment = {
+        name = "6th Shanxi Infantry Division"
+        type = infantry
+        home = "1562"
+    }
+    regiment = {
+        name = "7th Shanxi Infantry Division"
+        type = infantry
+        home = "1562"
+    }
+    regiment = {
+        name = "8th Shanxi Infantry Division"
+        type = infantry
+        home = "1562"
+    }
+    regiment = {
+        name = "9th Shanxi Infantry Division"
+        type = infantry
+        home = "1562"
+    }
+    regiment = {
+        name = "10th Shanxi Infantry Division"
+        type = infantry
+        home = "1562"
+    }
+    regiment = {
+        name = "11th Shanxi Infantry Division"
+        type = infantry
+        home = "1562"
+    }
+    regiment = {
+        name = "12th Shanxi Infantry Division"
+        type = infantry
+        home = "1562"
+    }
+    regiment = {
+        name = "13th Shanxi Infantry Division"
+        type = infantry
+        home = "1562"
+    }
+    regiment = {
+        name = "14th Shanxi Infantry Division"
+        type = infantry
+        home = "1562"
+    }
+    regiment = {
+        name = "1st Shanxi Artillery Brigade"
+        type = artillery
+        home = "1562"
+    }
+    regiment = {
+        name = "2nd Shanxi Artillery Brigade"
+        type = artillery
+        home = "1562"
+    }
+    regiment = {
+        name = "1st Shanxi Cavalry Division"
+        type = cavalry
+        home = "1562"
+    }
+    regiment = {
+        name = "2nd Shanxi Cavalry Division"
+        type = cavalry
+        home = "1562"
+    }
+}
+
+# Southern Regional Army
+army = {
+    name = "Southern Regional Army"
+    leader = {
+        name = "Chen Jitang"
+        date = "1936.1.1"
+        type = land
+        personality = diplomatic
+        background = politician
+        prestige = 0.15
+    }
+    location = "1530"
+    regiment = {
+        name = "1st Guangdong Infantry Division"
+        type = infantry
+        home = "1530"
+    }
+    regiment = {
+        name = "2nd Guangdong Infantry Division"
+        type = infantry
+        home = "1530"
+    }
+    regiment = {
+        name = "3rd Guangdong Infantry Division"
+        type = infantry
+        home = "1527"
+    }
+    regiment = {
+        name = "4th Guangdong Infantry Division"
+        type = infantry
+        home = "1527"
+    }
+    regiment = {
+        name = "5th Guangdong Infantry Division"
+        type = infantry
+        home = "1527"
+    }
+    regiment = {
+        name = "6th Guangdong Infantry Division"
+        type = infantry
+        home = "1550"
+    }
+    regiment = {
+        name = "1st Guangdong Artillery Unit"
+        type = artillery
+        home = "1550"
+    }
+    regiment = {
+        name = "2nd Guangdong Artillery Unit"
+        type = artillery
+        home = "1550"
+    }
+    regiment = {
+        name = "1st Guangdong Cavalry Brigade"
+        type = cavalry
+        home = "1487"
+    }
+    regiment = {
+        name = "2nd Guangdong Cavalry Brigade"
+        type = cavalry
+        home = "1487"
+    }
+    regiment = {
+        name = "1st Guangdong Armored Unit"
+        type = tank
+        home = "1487"
+    }
+}
+
+# Southwestern Army
+army = {
+    name = "Southwestern Army"
+    leader = {
+        name = "Zhou Fohai"
+        date = "1936.1.1"
+        type = land
+        personality = reserved
+        background = diplomat
+        prestige = 0.12
+    }
+    location = "1577"
+    regiment = {
+        name = "1st Sichuan Infantry Division"
+        type = infantry
+        home = "1577"
+    }
+    regiment = {
+        name = "2nd Sichuan Infantry Division"
+        type = infantry
+        home = "1577"
+    }
+    regiment = {
+        name = "3rd Sichuan Infantry Division"
+        type = infantry
+        home = "1577"
+    }
+    regiment = {
+        name = "4th Sichuan Infantry Division"
+        type = infantry
+        home = "1577"
+    }
+    regiment = {
+        name = "5th Sichuan Infantry Division"
+        type = infantry
+        home = "1577"
+    }
+    regiment = {
+        name = "1st Sichuan Artillery Brigade"
+        type = artillery
+        home = "1577"
+    }
+    regiment = {
+        name = "2nd Sichuan Artillery Brigade"
+        type = artillery
+        home = "1577"
+    }
+    regiment = {
+        name = "1st Sichuan Cavalry Division"
+        type = cavalry
+        home = "1577"
+    }
+}
+
+# Further divisions and regional armies can be added to achieve desired unit count.

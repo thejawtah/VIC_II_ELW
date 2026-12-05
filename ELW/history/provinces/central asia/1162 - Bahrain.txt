@@ -1,0 +1,22 @@
+owner = ABU
+controller = ABU
+add_core = BHR
+add_core = ABU
+trade_goods = grain
+life_rating = 35
+terrain = urban_manama
+1900.1.1 = {
+	trade_goods = precious_goods
+}
+1912.10.7 = {
+	owner = ENG
+	controller = ENG
+	remove_core = ABU
+}
+1920.5.5 = {
+state_building = {
+	level = 1
+	building = canned_food_factory
+	upgrade = yes
+}
+}

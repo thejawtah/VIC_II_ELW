@@ -1,0 +1,26 @@
+owner = SWI
+controller = SWI
+add_core = SWI
+trade_goods = iron
+life_rating = 40
+terrain = urban_bern
+fort = 1
+1861.1.1 = { railroad = 1 }
+1912.1.1 = {
+        railroad = 5
+	fort = 3
+}
+
+
+1920.5.5 = {
+state_building = {
+	level = 2
+	building = steel_factory
+	upgrade = yes
+}
+state_building = {
+	level = 1
+	building = regular_clothes_factory 
+	upgrade = yes
+}
+}

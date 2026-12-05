@@ -1,0 +1,8 @@
+owner = TIB
+controller = TIB
+add_core = TIB
+add_core = HND
+trade_goods = cattle
+life_rating = 30
+1912.10.7 = { owner = HND controller = HND } 
+1936.1.1 = { owner = BRJ controller = BRJ add_core = BRJ }

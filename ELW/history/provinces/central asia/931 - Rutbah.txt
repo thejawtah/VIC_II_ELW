@@ -1,0 +1,16 @@
+owner = TUR
+controller = TUR
+add_core = TUR
+add_core = IRQ
+trade_goods = sulphur
+life_rating = 35
+
+1912.1.1 = {
+	fort = 1
+}
+
+1920.5.5 = {
+	controller = IRQ
+	owner = IRQ
+	remove_core = TUR
+}

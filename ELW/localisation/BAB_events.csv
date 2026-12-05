@@ -1,0 +1,291 @@
+;;;;;;;;;;;;;;;;;;x;;;;;;;;;;;;;;;;;;;;;;x;;;;
+EVTNAME330017;The Blitzkrieg;;;;;;;;;;X
+EVTDESC330017;"Blitzkrieg", or in english: Thunder War, is a tatic that consists in a huge and fast attack of air and land superiority, with the intentin of incapacitating the enemy defences.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT330017OPTA;Deutschland ist die uber alles!.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300041;The Polish Refused our Ultimatum!;;;;;;;;;;X
+EVTDESC3300041;On September 1, 1939, Germany issued an ultimatum to Poland, demanding the return of the Free City of Danzig to German control and the permission for a road and rail corridor through the Polish Corridor to connect East Prussia with the rest of Germany. Poland's refusal to comply with these demands led to Germany's invasion of Poland.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300041OPTA;Poland has sealed its fate.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300041OPTB;Let diplomacy prevail.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3400042;The Germans Invades Poland;;;;;;;;;;X
+EVTDESC3400042;With the recent invasion of the Poland by the Wehrmarcht,our strategists are thinking: Should we assert our position and reclaim our lost lands? or just stay to avoid more war?;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3400042OPTA;The Red Army is Marching!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3400042OPTB;We don't need war.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300043;The Germans Invades Poland;;;;;;;;;;X
+EVTDESC3300043;With the recent invasion of the Poland by the Wehrmarcht,our strategists think that intervention is necessary, since Germany is debalancing the power in Europe, but others thinks that war has to be avoided at all cost, what should we do?;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300043OPTA;We must restore the order in Europe;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300043OPTB;We don't need war.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300044;The Reich Turns West;;;;;;;;;;X
+EVTDESC3300044;Once ours armies had marched into Poland, it's time to advance into west! trepassing the Maginot Line, we'll do what the Kaiser couldn't do.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300044OPTA;The French will crumble!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300045;Ask for peace with the germans ;;;;;;;;;;X
+EVTDESC3300045;The Wehrmarcht had occupied $CAPITAL$, our mainland in Europe fell into Nazi hands, it's time to move to our colonies.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300045OPTA;We will be back in $CAPITAL$ soon;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300046;The $FROMCOUNTRY_ADJ$ Accepted the Peace;;;;;;;;;;X
+EVTDESC3300046;After our glorious victory over the Netherlands, the dutch people asked for peace, total subjulgation of its european territories.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300046OPTA;They have made the right decision;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300047;We have capture the Enemy's Capital!;;;;;;;;;;X
+EVTDESC3300047;Our mighty armies had ocuppied the enemy's capital, now, thir government sent a letter communicating its incondicional surrender to the german forces.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300047OPTA;They have done the right thing;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300049;The Japanese Are Asking for Acess in Indochina;;;;;;;;;;X
+EVTDESC3300049;On the other side of the world, the Empire of Japan is asking to pass troops through our colony of Indochina, possibly to invade China by South.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300049OPTA;There's nothing wrong with that, let's do it!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300049OPTB;Not today;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300050;The Matsuoka-Henry Pact was a Sucess!;;;;;;;;;;X
+EVTDESC3300050;The French Government accepted, now we gain a huge advantage in Southeast Asia.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300050OPTA;Banzai!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300051;$FROMCOUNTRY$ Joined the Axis!;;;;;;;;;;X
+EVTDESC3300051;After a negociation with the diplomats of $FROMCOUNTRY$, our interests were incredibly close, and so, it was certain that a union between our nations would be good for everyone.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300051OPTA;Good Call!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300052;It's the end;;;;;;;;;;X
+EVTDESC3300052;Since the german and russian barbarians had began to invade our great nation, we have suffered a lot of defeats, and the allies did not came in our help, we think it is time to end this war.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300052OPTA;It's for the good of our people;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300052OPTB;The polish people never surrender! We will fight until the end!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300053;The German Ocuppation of Poland;;;;;;;;;;X
+EVTDESC3300053;Our first great objective in this war, liberate the old german territories stripped from us by the polish, has been a sucess, and now, our armies can turn back to the the enemies on the other side.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300053OPTA;Deutschland ist die uber alles!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3400054;The Soviet Ocuppation of Poland;;;;;;;;;;X
+EVTDESC3400054;Once again, the Red Army had triumphed against those polish peasants! and we've recovered our lands back!.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3400054OPTA;Onward comradres!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3400055;Vilnius to the Lithuanians;;;;;;;;;;X
+EVTDESC3400055;After the recent defeat of the polish armies, we have received the province of Vilnius.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3400055OPTA;That's good;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300056;Sovietic Liberation of the Baltic States;;;;;;;;;;X
+EVTDESC3300056;The baltic states are a strategic location to the Baltic Sea, and its countries broke free from our Russian protectorate after 1918, it's time to liberate those countries from its opressors!.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300056OPTA;The eagle spreads its wings again;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300057;Dissolution of the Balkan Pact;;;;;;;;;;X
+EVTDESC3300057;The Balkan Pact, an alliance formed in 1934 between Greece, Romania, Turkey, and Yugoslavia to maintain the status quo in the Balkans and counter external threats, has dissolved. Growing tensions and shifting alliances in Europe have led to the breakdown of this regional coalition.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300057OPTA;The pact is no more.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300057OPTB;Attempt to revive the pact.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300058;Dissolution of the Little Entente;;;;;;;;;;X
+EVTDESC3300058;The Little Entente, an alliance formed in the 1920s between Czechoslovakia, Romania, and Yugoslavia to counter Hungarian and German influence, has dissolved. As tensions rise in Europe, the member states have shifted their foreign policies, leaving the alliance effectively defunct.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300058OPTA;The alliance is no more.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300058OPTB;Attempt to revive the alliance.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3400060;The Russian Demands in our Border;;;;;;;;;;X
+EVTDESC3400060;In a tense diplomatic move, the Soviet Union has presented a set of demands to the Finnish government. These demands include significant territorial concessions, most notably the cession of the Karelian Isthmus and the fortification of the Gulf of Finland. The Finnish government now faces a critical decision: to comply with these demands and avoid a potential conflict or to resist and defend their sovereignty. The eyes of the world are on Finland as it navigates this geopolitical crisis.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3400060OPTA;We will not yield to their demands!.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3400060OPTB;We must negotiate and find a compromise.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3400061;Finland had refused our Terms!;;;;;;;;;;X
+EVTDESC3400061;The Finnish government has rejected the Soviet Union's demands for territorial concessions and military access. This refusal has escalated tensions between the two nations, pushing the Soviet Union to consider military action to secure its strategic interests. The Soviet leadership must now decide on the next steps in this critical situation, as the prospect of conflict looms ever closer.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3400061OPTA;Prepare for military action!.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3400061OPTB;Attempt one last round of diplomacy.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3400063;Peace Treaty of Moscow 1940;;;;;;;;;;X
+EVTDESC3400063;After months of fierce fighting, the Soviet Union and Finland have signed the Peace Treaty of Moscow, bringing an end to the Winter War. The treaty has resulted in significant territorial concessions by Finland, ceding key regions to the Soviet Union. Although Finland retains its independence, the nation has suffered heavy losses, and the scars of the conflict will linger for years to come. The world watches as the balance of power in the region shifts, with both sides reflecting on the cost of war.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3400063OPTA;The treaty is signed.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300064;The German Operation in the North;;;;;;;;;;X
+EVTDESC3300064;The German army is aproaching our borders, they want to stablish a client state in our nation, and they will do it, we wanting our not. The German engineering is absurdly advanced, some people in our country think that war is not the better option.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300064OPTA;It's better to collaborate.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300064OPTB;We will fight until the end!.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300065;Defend the Skies;;;;;;;;;;X
+EVTDESC3300065;The RAF is preparing to defend against the Luftwaffe's relentless air raids. Strategic decisions must be made on how to best utilize our limited resources.;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300065OPTA;Let'em come!.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300066;Choosing the Next Target;;;;;;;;;;X
+EVTDESC3300066;To give our plan to invade Britain going, we need to have air superiority against the British RAF, and besides it, bombing major cities would cause terror and will facilitates our war efforts.;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300066OPTA;Bomb London.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300066OPTB;Bomb Liverpool.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300066OPTC;Bomb Manchester.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300066OPTD;Bomb Birmingham.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300066OPTE;Bomb Coventry.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300067;German Pressure to Join the Axis;;;;;;;;;;X
+EVTDESC3300067;Some of our neighors had seced to the German pression and had joined its factions, our worse enemies like Bulgaria, Hungary, and our once ally Romania. But on the other side, we have the Balkan Entent, but its members had showed total inefficiency in maintainng the order in the Balkan, for example, the invasion of Albania and Greece. What should we do?.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300067OPTA;We will stand with the Germans.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300067OPTB;We will stand with the Balkans.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300068;Yuguslav Coup of 1941;;;;;;;;;;X
+EVTDESC3300068;Today, a group of officials, mostly serbs, had overthrow the government because of the alignment with the Axis powers. This new government is pro-Allied and it's expected the german response to this.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300068OPTA;Better the grave than a slave!.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300069;The Regent Government in Yugoslavia;;;;;;;;;;X
+EVTDESC3300069;After many efforts of our diplomats, the Yuguslav government had finally joined the Axis, but just some days later, this government was overthrow to give place to a pro-allied. This is not just a provocation to our sovereignty, it's a clear menace, some our our strategists says that a invasion would solve it all.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300069OPTA;To Arms! Ein,Dwei,Drei!.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300069OPTB;We don't need more enemies.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300070;The Invasion was a Sucess!;;;;;;;;;;X
+EVTDESC3300070;Our glorious forces had sucessfully overwellmed the Yuguslavs, with the help our allies, now, we will occupy this country to avoid them to escape again.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300070OPTA;Who can opose the great forces of $COUNTRY$?.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300071;The Italians had invaded Greece;;;;;;;;;;X
+EVTDESC3300071;We have received the news that the Italian Army is marching against our ally Greece, we are receving a lot of pressure from both the Axis and the Allied government, and we are not entirelly sure what is the best thing to do.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300071OPTA;It's better to do not be involved.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300071OPTB;We will stand with our ally.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300072;The Fate of the Balkan Entente;;;;;;;;;;X
+EVTDESC3300072;One of the last formal integrants of the Balkan Entente, and its more powerful member, Yuguslavia, is being pressured by the Axis Powers, that are our allies too, which side will we be with, Yuguslavia or the Axis?.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300072OPTA;Not stand with Yuguslavia.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300072OPTB;Stand with Yuguslavia.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300076;The Axis Helps Italy;;;;;;;;;;X
+EVTDESC3300076;After launch its invasion in Greece, the Italian armies had found much resistance and had not advanced very much, well, it has passed the time to show them how it's done.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300076OPTA;Ownwards Wehrmarcht!.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300080;Our Mission was a Huge Sucess!;;;;;;;;;;X
+EVTDESC3300080;Our bombers report complete devastation. The enemy's defenses crumbled under our might, and the target lies in ruins. This is a victory that will be felt across the enemy's homeland. .;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300080OPTA;Our bombers have laid waste to the enemy! Victory is within our Reich!.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300081;Our Mission was Sucessful;;;;;;;;;;X
+EVTDESC3300081;The attack was a success. Significant damage has been inflicted, and the enemy is reeling. Our forces have struck a critical blow.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300081OPTA;A strong blow has been dealt! The enemy falters under our might!.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300082;Our Mission Caused some Damage;;;;;;;;;;X
+EVTDESC3300082;The bombing was moderately successful. While not all objectives were achieved, the damage is notable, and our efforts have weakened the enemy.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300082OPTA;The strike was felt, but our mission continues. The enemy still stands.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300083;Our Mission was Failed;;;;;;;;;;X
+EVTDESC3300083;The mission has failed. Our forces returned with heavy losses, and the enemy remains unshaken..;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300083OPTA;We'll be back...;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300084;Luftwaffe Attacks in Britain;;;;;;;;;;X
+EVTDESC3300084;A new wave of Luftwaffe bombers has been spotted heading toward one of our key provinces. The Germans are intent on breaking our spirit by devastating our cities and infrastructure. We must decide on our response quickly. Should we make a significant investment in defense, hoping to thwart the attack entirely? Or perhaps a more moderate approach would suffice? We could also choose a minimal response, or even take the risk of doing nothing at all. Each choice carries its own risks and costs, but the safety of our nation and its people is at stake..;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300084OPTA;High Defense Spending.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300084OPTB;Medium Defense Spending.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300084OPTC;Small Defense Spending.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300084OPTD;None Defense Spending.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300085;Choose the Next Port;;;;;;;;;;X
+EVTDESC3300085;Our next bombing target must be selected. Choose one of the major British ports to focus our efforts on. Each option presents a different strategic advantage and potential impact on the enemy’s capabilities.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300085OPTA;Southampton.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300085OPTB;Liverpool.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300085OPTC;Plymouth.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300085OPTD;Ipswich.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300085OPTE;Cardiff.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300086;Our Mission Was a Huge Success!;;;;;;;;;;X
+EVTDESC3300086;The bombing was a complete success. The enemy's port has been heavily damaged, with significant reductions in both population and infrastructure. This major blow will severely impact the enemy's capabilities.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300086OPTA;Our bombers have laid waste to the enemy! Victory is within our Reich.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300087;Our Mission Caused Some Damage;;;;;;;;;;X
+EVTDESC3300087;The bombing was moderately successful. While not all objectives were achieved, the damage is notable, and our efforts have weakened the enemy.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300087OPTA;The strike was felt, but our mission continues. The enemy still stands.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300088;The Bombing Was Partially Effective;;;;;;;;;;X
+EVTDESC3300088;The bombing raid achieved some success, causing moderate damage to the port. However, the overall impact was less than anticipated. The enemy has suffered, but their port remains operational.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300088OPTA;The raid had a noticeable effect, but more work is needed to break the enemy's strength.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300089;The Mission Achieved Minimal Impact;;;;;;;;;;X
+EVTDESC3300089;The bombing mission achieved only minimal results. The damage inflicted was minimal, and the port remains largely intact. Our efforts have not significantly affected the enemy's operations.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300089OPTA;The mission had only a slight impact. Further actions may be required to achieve our goals.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300090;Luftwaffe Attacks Our Ports;;;;;;;;;;X
+EVTDESC3300090;The Luftwaffe has launched a series of bombing raids on our ports, targeting key strategic locations. We must decide how much we are willing to invest in our defense to mitigate the impact of these attacks.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300090OPTA;High Defense Spend;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300090OPTB;Medium Defense Spend;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300090OPTC;Small Defense Spend;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300090OPTD;No Defense Spend;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300091;Choose the Next Province;;;;;;;;;;X
+EVTDESC3300091;Our bombing campaign continues, and we need to select the next target. Each province has its strategic importance. Choose wisely to maximize the impact on the enemy.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300091OPTA;London;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300091OPTB;Southampton;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300091OPTC;Plymouth;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300091OPTD;Ipswich;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300091OPTE;Edinburgh;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300092;Our Mission Was a Huge Success!;;;;;;;;;;X
+EVTDESC3300092;Our bombers have laid waste to the enemy’s defenses! Victory is within our reach, and the damage inflicted will have a lasting impact on their war effort.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300092OPTA;Our bombers have laid waste to the enemy! Victory is within our Reich!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300093;Our Mission Was Successful!;;;;;;;;;;X
+EVTDESC3300093;The bombing was successful and has weakened the enemy. While we have not achieved complete destruction, the damage inflicted will aid our cause.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300093OPTA;Our bombers have laid waste to the enemy! Victory is within our Reich!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300094;Our Mission Caused Some Damage;;;;;;;;;;X
+EVTDESC3300094;The bombing caused some damage but was not as impactful as hoped. The enemy’s defenses remain strong, but we have made a small dent in their capabilities.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300094OPTA;Our bombers have laid waste to the enemy! Victory is within our Reich!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300095;Our Mission Failed!;;;;;;;;;;X
+EVTDESC3300095;The bombing mission was a failure. We were unable to inflict significant damage on the enemy, and our efforts have been largely in vain. The enemy's defenses remain intact.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300095OPTA;Our bombers have laid waste to the enemy! Victory is within our Reich!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300096;Luftwaffe Attacks Our Infrastructure;;;;;;;;;;X
+EVTDESC3300096;The Luftwaffe has launched a series of bombing raids on our military bases, railways and industries, targeting key strategic locations. We must decide how much we are willing to invest in our defense to mitigate the impact of these attacks.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300096OPTA;High Defense Spend;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300096OPTB;Medium Defense Spend;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300096OPTC;Small Defense Spend;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300096OPTD;No Defense Spend;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300097;Our Invasion Was a Huge Success!;;;;;;;;;;X
+EVTDESC3300097;After our great war efforts, we have occupied some of the enemy territory, the rising sun is expanding all over Asia!.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300097OPTA;For the emperor, Banzai!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300099;The Central Government Needs Help;;;;;;;;;;X
+EVTDESC3300099;The Japanese armies are entering the gates of our cities, their ships are blocking our ports, and the central government of China is asking for help, otherwise, the existence of our nation will be in serious danger.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300099OPTA;Besides all our differences, we are all brothers, onward!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300099OPTB;They are by their own;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300100;The Wehrmacht Aproches;;;;;;;;;;X
+EVTDESC3300100;The German armies are entering our borders, probably wanting to trepass the Maginot-Line, will we fight, or seek colaboration with the Germans?.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300100OPTA;We will fight until the end!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300100OPTB;Let's get to the table;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300103;The Invasion was a sucess!;;;;;;;;;;X
+EVTDESC3300103;After helping out our German brothers in its glorious invasion of the Balkan slavs, we have received a province of slovenia, maybe, the start of a new Austro-Hungarian mandate?.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300103OPTA;We haven't lost our pride in Versailles after all;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3400105;Launching of the Operation in the USSR;;;;;;;;;;X
+EVTDESC3400105;Besides all the operations that the german army had faced, France, Belgium, Denmark, Poland, no one can match the challenge that is to invade the Russians, but the Wehrmarcht showed itself capable of doing so, our aryan nation will prevail over them! .;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3400105OPTA;Drei Hurrah Fur Deutschland!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3400056;The Germans declared war!;;;;;;;;;;X
+EVTDESC3400056;Completly ignoring the Ribentrop-Molotov Pact, Germany invaded Russia in 1941 with a tremendous force with the intention of a fast victory, as in the other countries. The main intention of this operation, was to secure the Russian resources, as the oil in Caucasus and the fertile lands of Ukraine, as well with the stablishment of a "vital space" for the german people to live.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3400056OPTA;The motherland will never fall!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300051;$FROMCOUNTRY$ Joined the Axis!;;;;;;;;;;X
+EVTDESC3300051;After a negociation with the diplomats of $FROMCOUNTRY$, our interests were incredibly close, and so, it was certain that a union between our nations would be good for everyone.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300051OPTA;Good Call!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3600000;Japanese invade indonesia;;;;;;;;;;X
+EVTDESC3600000;Our government have been holding the rich lands of indonesia, and with the japanese forces becoming incresingly becoming stronger and more agressive towards other colonial forces in Asia, today, we have reports that japanese armies had crossed launched a invasion in indonesia. Should we take up arms and fight, or rush to the diplomatic table?;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3600000OPTA;We will fight until the end!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3600000OPTB;Let's get to the table;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3600001;The $FROMCOUNTRY$ Fights Back!;;;;;;;;;;X
+EVTDESC3600001;With the recent start of our occupation campaign in indonesia, the colonial agressor that hold those rightful asiatic lands had mobilized its forces and fought back against our armies. Our strategists recommended a full scalation to a war;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3600001OPTA;They have made the wrong choice!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3300106;The Option Agreement;;;;;;;;;;X
+EVTDESC3300106;Our agreement with the italian government have succedeed, and now, in exchange of our claims in South Tirol, the majoritary percentage of the german speakers of the province have returned to the reich.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300106OPTA;You are welcome, dear germans!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3700000;The Option Agreement;;;;;;;;;;X
+EVTDESC3700000;German diplomats have approach our government seaking for an agreement to put down the tensions between our governments regarding the situation in South Tirol, that have a big german population, they want to realocate a great portion of those german speakers, and that is of our interess, since we had been trying to integrate those germans a long ago, should we accept their offer?.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3700000OPTA;We Accept the offer;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3700000OPTB;We politely reject;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3600002;Pearl Harbor Attack;;;;;;;;;;X
+EVTDESC3600002;At dawn, without a formal declaration of war, the Imperial Japanese Navy has launched a devastating surprise attack on American forces in the Pacific. The strike has crippled the U.S. fleet and ignited a firestorm of anger across the United States. Japan has now committed itself to war against a formidable enemy, one whose response will shape the future of the world.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3600002OPTA;Tenno Heika Banzai!;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3600003;Hawaii Bombed by Japanese Planes;;;;;;;;;;X
+EVTDESC3600003;In a shocking and unprovoked assault, the Empire of Japan has launched a surprise attack against American military installations in the Pacific. Early reports indicate that the U.S. naval base at Pearl Harbor suffered severe damage, with battleships and aircraft destroyed in the onslaught. Casualties are expected to be high, and the full extent of the devastation remains unknown.President Roosevelt has addressed the nation, condemning this "sudden and deliberate attack" and calling for a decisive response. A formal declaration of war against Japan is now imminent, with Congress expected to act swiftly. Across the United States, the American people stand united in shock, anger, and resolve. The Pacific is now at war..;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3600003OPTA;This day will live in infamy;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVTNAME3400056;The Trial of Marshal Tukhachevsky;;;;;;;;;;X  
+EVTDESC3400056;Marshal Mikhail Tukhachevsky, once a rising star of the Red Army and a key advocate for modern military strategy, has been accused of treason. Evidence—some say fabricated—links him to an alleged conspiracy against the Soviet government. As paranoia grips the nation, Stalin has decided that a swift and brutal example must be made. His fate is all but sealed, and the purge of the Red Army’s high command has begun.;;;;;;;;;;;;x  
+EVT3400056OPTA;Eliminate the traitor!;;;;;;;;;;;;x  
+EVT3400056OPTB;Perhaps we should reconsider...;;;;;;;;;;;;x  
+EVTNAME3300200;Rising Discontent in Iraq;;;;;;;;;;X
+EVTDESC3300200;Nationalist elements within the Iraqi military, increasingly dissatisfied with British influence and inspired by Axis successes, are stirring unrest. A secretive faction, known as the Golden Square, is rumored to be planning a coup.;;;;;;;;;;;;x
+EVT3300200OPTA;Monitor the situation closely.;;;;;;;;;;;;x
+EVT3300200OPTB;Purge the disloyal officers immediately.;;;;;;;;;;;;x
+EVTNAME3300201;The Rashid Ali Coup;;;;;;;;;;X
+EVTDESC3300201;The Golden Square, with support from nationalist politicians, has overthrown the pro-British government. Rashid Ali al-Gaylani proclaims a new regime aligned with the Axis. The United Kingdom is furious.;;;;;;;;;;;;x
+EVT3300201OPTA;Long live free Iraq!;;;;;;;;;;;;x
+EVT3300201OPTB;We must maintain neutrality.;;;;;;;;;;;;x
+EVTNAME3300202;German Military Mission Arrives;;;;;;;;;;X
+EVTDESC3300202;Germany has dispatched a limited mission to assist our military training and boost the effectiveness of our forces. The Axis supports our independence from British imperialism.;;;;;;;;;;;;x
+EVT3300202OPTA;We welcome them.;;;;;;;;;;;;x
+EVTNAME3400001;The German Mission to Iraq;;;;;;;;;;X
+EVTDESC3400001;A German military mission has arrived in Baghdad to assist the new regime.;;;;;;;;;;X
+EVT3400001OPTA;Welcome the advisors.;;;;;;;;;;X
+EVTNAME3400002;The Golden Square's Ambitions;;;;;;;;;;X
+EVTDESC3400002;The ruling military clique envisions a new fascist Arab order.;;;;;;;;;;X
+EVT3400002OPTA;Push forward.;;;;;;;;;;X
+EVTNAME3400003;British Ultimatum;;;;;;;;;;X
+EVTDESC3400003;Britain demands the dismissal of Rashid Ali and the restoration of the monarchy.;;;;;;;;;;X
+EVT3400003OPTA;We will comply.;;;;;;;;;;X
+EVT3400003OPTB;Never!;;;;;;;;;;X
+EVTNAME3400005;Rashid Ali in Exile;;;;;;;;;;X
+EVTDESC3400005;With the war lost, Rashid Ali flees the country. The monarchy is restored.;;;;;;;;;;X
+EVT3400005OPTA;A return to order.;;;;;;;;;;X
+EVTNAME3401001;An European Conflict;;;;;;;;;;X
+EVTDESC3401001;As war breaks out in Europe, Persia finds itself once again at a crossroads. Memories of past foreign interventions linger, and the government must decide whether to maintain strict neutrality or quietly open channels with the rising power in Europe-Nazi Germany.;;;;;;;;;;X
+EVT3401001OPTA;We must remain neutral.;;;;;;;;;;X
+EVT3401001OPTB;Begin discreet talks with Germany.;;;;;;;;;;X
+EVTNAME3300061;German Influence on the Rise;;;;;;;;;;X
+EVTDESC3300061;Despite our neutrality, German trade and advisors are increasingly present in Persia. Our infrastructure, industry, and military benefit from their expertise, but British and Soviet officials are growing wary. They fear we may tilt toward the Axis. Pressure is mounting—should we limit German activities, or continue reaping the benefits?;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300061OPTA;Maintain close ties with Germany.;;;;;;;;;;;;x
+EVT3300061OPTB;Limit their influence to ease Allied tensions.;;;;;;;;;;;;x
+EVTNAME3300062;Anglo-Soviet Ultimatum;;;;;;;;;;X
+EVTDESC3300062;Following months of growing German influence in Persia, Britain and the Soviet Union have issued a joint ultimatum: expel all German advisors and sever Axis ties, or face military intervention. The decision will determine our fate—will we submit to their demands, or stand firm and risk invasion?;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
+EVT3300062OPTA;Comply with Allied demands.;;;;;;;;;;;;x
+EVT3300062OPTB;Refuse! Persia will not be bullied.;;;;;;;;;;;;x
+EVTNAME3400064;The Great Patriotic War;;;;;;;;;;X
+EVTDESC3400064;The German invasion has shattered the peace of our motherland. Now, every Soviet citizen must rise to defend our homeland from the fascist threat. Factories are mobilized, cities are fortified, and the Red Army prepares for a struggle that will decide the fate of our nation. The Great Patriotic War has begun, and our resolve will be tested as never before.;;;;;;;;;;X
+EVT3400064OPTA;For the Motherland!;;;;;;;;;;X
+EVTNAME3400107;Operation Barbarossa Stalls;;;;;;;;;;X
+EVTDESC3400107;The rapid advance of our forces into Soviet territory has slowed dramatically. Harsh weather, fierce resistance, and logistical challenges have brought the offensive to a standstill. High command must now reconsider its strategy as the prospect of a quick victory fades.;;;;;;;;;;X
+EVT3400107OPTA;The mission drags on...;;;;;;;;;;
+EVTNAME3400108;Russian Winter;;;;;;;;;;X
+EVTDESC3400108;As winter descends upon the Eastern Front, our troops face freezing temperatures, dwindling supplies, and relentless Soviet resistance. The harsh Russian climate threatens to halt our advance and sap the strength of our forces. High command must decide how to respond to these dire conditions.;;;;;;;;;;X
+EVT3400108OPTA;We shall surpass Marshal Winter!.;;;;;;;;;;X
+EVTNAME3700001;The Cassibile Armistice ($YEAR$);;;;;;;;;;X
+EVTDESC3700001;After relentless fighting all over the world have been installed, Italy seems to be in a terrible position, being invaded by its enemies, that are now all over the nation. Our people is tired of fighting, and in a turn of events, the Grand Council of Fascism along with King Emanuelle III arrested Prime Minister Benito Mussolini and stripped its position from him. Peace talks with the allies had also taken place;;;;;;;;;;X
+EVT3700001OPTA;Peace at Last.;;;;;;;;;;X
+EVTNAME3900000;Peace Talks;;;;;;;;;;X
+EVTDESC3900000;The British Isles have fallen to the great might of the german combined arms, and now, we are free to enforce our demands into them.;;;;;;;;;;X
+EVT3900000OPTA;We just want them out.;;;;;;;;;;X
+EVT3900000OPTB;Change the king and make a more friendly government.;;;;;;;;;;X
+EVT3900000OPTC;Conquer the empire.;;;;;;;;;;X
+EVTDESC3900001;After an enemy invasion in the empire's capital, the island has fell, and the terms of the invaders are the total submition of the british dominions, should we accept it and embrace our new overlord, or should we stay the fight in the name of the crown?;;;;;;;;;;X
+EVT3900001OPTA;We submit.;;;;;;;;;;X
+EVT3900001OPTB;For the king and for the country we will fight!.;;;;;;;;;;X
+EVTNAME4000001;Reports from Poland;;;;;;;;;;X
+EVTDESC4000001;We have receieved recent reports from Poland that some german soldiers have been targeting jewish settlements, destroying them and causing great preocupation amongst the jewish people in the region.;;;;;;;;;;X
+EVTOPTA4000001;Let them do it;;;;;;;;;;X
+EVTOPTB4000002;That's not what they are there for;;;;;;;;;;X
+EVTNAME3700002;The Fall of the Italian Regime;;;;;;;;;;X
+EVTDESC3700002;With the signing of the armistice with the allies, the italian government had fallen, representing one of the main Axis members to fall, and now, it is being considered to restore Mussolini to power by the Reich, but that would demand to open another front.;;;;;;;;;;X
+EVT3700002OPTA;We must restore the fascist regime.;;;;;;;;;;X
+EVT3700002OPTB;Let them be, we have enough fronts already.;;;;;;;;;;X

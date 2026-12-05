@@ -1,0 +1,20 @@
+army = { 
+
+name = "Chinese Workers" location = 1561
+
+leader = {
+	name = "Mao Zedong"
+	date = "1920.1.1"
+        prestige = 0.2
+	type = land
+	personality = daring
+	background = brownnoser
+  }
+
+regiment = { name = "1. Rebels" type = irregular home = 1532 } 
+regiment = { name = "2. Rebels" type = irregular home = 1561 } 
+regiment = { name = "3. Rebels" type = cavalry home = 2062 } 
+regiment = { name = "1. Rebels" type = infantry home = 1532 }
+regiment = { name = "2. Rebels" type = infantry home = 1561 } 
+regiment = { name = "3. Rebels" type = cavalry home = 2062 } 
+}

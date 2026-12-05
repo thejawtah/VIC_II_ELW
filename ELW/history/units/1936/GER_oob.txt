@@ -1,0 +1,1159 @@
+BUL = {
+        value = 150
+}
+FIN = {
+        value = 50
+}
+SWE = {
+    value = 75
+	level = 3
+}
+ROM = {
+        value = 100
+}
+PER = {
+    value = 50
+	level = 3
+}
+JAP = {
+        value = 75
+}
+HUN = {
+        value = 150
+	level = 5
+	influence_value = 50
+}
+POL = {
+    value = -50
+	level = 1
+}
+AUS = {
+	value = 150		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+CZH = {
+	value = 0		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+leader = {
+    name = "Walther Model"
+    date = 1936.1.1
+    type = land
+    personality = relentless
+    background = school_of_defense
+    prestige = 0.11
+	picture = "european_general_67"
+}
+
+leader = {
+    name = "Heinz Guderian"
+    date = 1936.1.1
+    type = land
+    personality = brilliant
+    background = school_of_offense
+    prestige = 0.14
+	picture = "european_general_19"
+}
+
+
+leader = {
+    name = "Ewald von Kleist"
+    date = 1936.1.1
+    type = land
+    personality = bold
+    background = school_of_offense
+    prestige = 0.1
+	picture = "european_general_66"
+}
+
+leader = {
+    name = "Georg von Küchler"
+    date = 1936.1.1
+    type = land
+    personality = cautious
+    background = war_college
+    prestige = 0.09
+	picture = "GER_kuchler"
+}
+
+leader = {
+    name = "Hasso-Eccard von Manteuffel"
+    date = 1936.1.1
+    type = land
+    personality = audacious
+    background = school_of_offense
+    prestige = 0.12
+	picture = "GER_manteufel"
+}
+
+
+leader = {
+    name = "Friedrich von Hohenberg"
+    date = 1936.1.1
+    type = land
+    personality = daring
+    background = innovative_tactician
+    prestige = 0.068
+}
+
+leader = {
+    name = "Wilhelm von Reinhardt"
+    date = 1936.1.1
+    type = land
+    personality = expert_raider
+    background = old_school
+    prestige = 0.077
+}
+
+leader = {
+    name = "Otto von Zieten"
+    date = 1936.1.1
+    type = land
+    personality = reserved
+    background = war_college
+    prestige = 0.063
+}
+
+leader = {
+    name = "Jorgen von Sennheim"
+    date = 1936.1.1
+    type = land
+    personality = balanced
+    background = natural_born_leader
+    prestige = 0.074
+}
+
+leader = {
+    name = "Ludwig von Ernst"
+    date = 1936.1.1
+    type = land
+    personality = cautious
+    background = bureaucrat
+    prestige = 0.062
+}
+
+leader = {
+    name = "Siegfried von Hohenlohe"
+    date = 1936.1.1
+    type = land
+    personality = gallant
+    background = old_school
+    prestige = 0.071
+}
+
+leader = {
+    name = "Heinrich von Albrecht"
+    date = 1936.1.1
+    type = land
+    personality = daring
+    background = war_college
+    prestige = 0.069
+}
+
+leader = {  
+    name = "Erwin Rommel"  
+    date = 1936.1.1  
+    type = land  
+    personality = brilliant  
+    background = school_of_offense  
+    prestige = 0.03
+	picture = "european_general_16"	
+}
+
+leader = {
+    name = "Anton von Lutzow"
+    date = 1936.1.1
+    type = land
+    personality = soft
+    background = natural_born_leader
+    prestige = 0.06
+}
+
+leader = {
+    name = "Wolfgang von Eichhorn"
+    date = 1936.1.1
+    type = land
+    personality = expert_raider
+    background = bureaucrat
+    prestige = 0.067
+}
+
+leader = {
+    name = "Fritz von Hohenstein"
+    date = 1936.1.1
+    type = land
+    personality = aggressive
+    background = innovative_tactician
+    prestige = 0.073
+}
+leader = {
+    name = "Karl Donitz"
+    date = 1936.1.1
+    type = sea
+    personality = brilliant
+    background = school_of_firepower
+    prestige = 0.2
+	picture = "european_admiral_4"
+}
+
+army = {
+	name = "Die Sudost Armee"
+	leader = {
+        name = "Wilhelm von Leeb"
+        date = 1936.1.1
+        type = land
+        personality = cautious
+        background = elderly
+        prestige = 0.085
+		picture = "european_general_64"
+    }
+	location = 688
+	regiment = {
+		name= "Engineer Regiment"
+		type = engineer
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Artillery Regiment"
+		type = artillery
+	}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+}
+
+army = {
+	name = "Die Nordostlichen Armee"
+	 leader = {
+        name = "Fedor von Bock"
+        date = 1936.1.1
+        type = land
+        personality = brilliant
+        background = school_of_offense
+        prestige = 0.062
+		picture = "european_general_65"
+    }
+	location = 681
+	regiment = {
+		name= "Engineer Regiment"
+		type = engineer
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Engineer Regiment"
+		type = engineer
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Artillery Regiment"
+		type = artillery
+	}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+}
+army = {
+	name = "Der Nordwestliche Armee"
+	leader = {
+        name = "Gerd von Rundstedt"
+        date = 1936.1.1
+        type = land
+        personality = reserved
+        background = war_college
+        prestige = 0.076
+		picture = "european_general_40"
+    }
+	location = 534
+	regiment = {
+		name= "Engineer Regiment"
+		type = engineer
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Artillery Regiment"
+		type = artillery
+	}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+}
+
+army = {
+	name = "Der Sudwestliche Armee"
+	leader = {
+        name = "Erich von Manstein"
+        date = 1936.1.1
+        type = land
+        personality = bold
+        background = expert_raider
+        prestige = 0.15
+		picture = "european_general_1"
+    }
+	location = 573
+	regiment = {
+		name= "Engineer Regiment"
+		type = engineer
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Fighters Squadron"
+		type = plane
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Panzer Regiment"
+		type = tank
+	}
+	regiment = {
+		name= "Artillery Regiment"
+		type = artillery
+	}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+	regiment = {
+		name = "Infantry Regiment"
+		type = infantry
+			}
+}
+
+army = {
+    name = "Armeegruppe Westpreussen"
+    leader = {
+        name = "Johannes Blaskowitz"
+        date = "1936.1.1"
+        type = land
+        personality = cautious
+        background = war_college
+        prestige = 0.1
+    }
+    location = 697
+    regiment = {
+        name = "1st Infantry Brigade"
+        type = infantry
+    }
+    regiment = {
+        name = "2nd Infantry Brigade"
+        type = infantry
+        home = 687
+    }
+    regiment = {
+        name = "3rd Infantry Brigade"
+        type = infantry
+        home = 639
+    }
+    regiment = {
+        name = "4th Infantry Brigade"
+        type = infantry
+        home = 639
+    }
+    regiment = {
+        name = "5th Infantry Brigade"
+        type = infantry
+        home = 639
+    }
+    regiment = {
+        name = "6th Infantry Brigade"
+        type = infantry
+        home = 639
+    }
+    regiment = {
+        name = "7th Infantry Brigade"
+        type = infantry
+        home = 639
+    }
+    regiment = {
+        name = "8th Infantry Brigade"
+        type = infantry
+        home = 639
+    }
+    regiment = {
+        name = "9th Infantry Brigade"
+        type = infantry
+        home = 585
+    }
+    regiment = {
+        name = "10th Infantry Brigade"
+        type = infantry
+        home = 580
+    }
+    regiment = {
+        name = "11th Tank Brigade"
+        type = tank
+        home = 580
+    }
+    regiment = {
+        name = "12th Tank Brigade"
+        type = tank
+        home = 580
+    }
+    regiment = {
+        name = "13th Artillery Brigade"
+        type = artillery
+        home = 580
+    }
+    regiment = {
+        name = "14th Artillery Brigade"
+        type = artillery
+        home = 580
+    }
+    regiment = {
+        name = "15th Infantry Brigade"
+        type = infantry
+        home = 580
+    }
+    regiment = {
+        name = "16th Infantry Brigade"
+        type = infantry
+        home = 580
+    }
+    regiment = {
+        name = "17th Infantry Brigade"
+        type = infantry
+        home = 595
+    }
+    regiment = {
+        name = "18th Infantry Brigade"
+        type = infantry
+        home = 595
+    }
+    regiment = {
+        name = "19th Infantry Brigade"
+        type = infantry
+        home = 595
+    }
+    regiment = {
+        name = "20th Infantry Brigade"
+        type = infantry
+        home = 595
+    }
+    regiment = {
+        name = "21st Infantry Brigade"
+        type = infantry
+        home = 595
+    }
+    regiment = {
+        name = "22nd Infantry Brigade"
+        type = infantry
+        home = 595
+    }
+    regiment = {
+        name = "23rd Infantry Brigade"
+        type = infantry
+        home = 595
+    }
+    regiment = {
+        name = "24th Infantry Brigade"
+        type = infantry
+        home = 595
+    }
+    regiment = {
+        name = "25th Infantry Brigade"
+        type = infantry
+        home = 590
+    }
+    regiment = {
+        name = "26th Infantry Brigade"
+        type = infantry
+        home = 592
+    }
+    regiment = {
+        name = "27th Infantry Brigade"
+        type = infantry
+        home = 601
+    }
+    regiment = {
+        name = "28th Infantry Brigade"
+        type = infantry
+        home = 600
+    }
+    regiment = {
+        name = "29th Infantry Brigade"
+        type = infantry
+        home = 602
+    }
+    regiment = {
+        name = "30th Infantry Brigade"
+        type = infantry
+        home = 566
+    }
+}
+
+
+
+
+navy = {
+
+name = "Kriegsmarine"
+location = 369
+
+leader = {
+    name = "Erich Raeder"
+    date = 1936.1.1
+    type = sea
+    personality = disciplined
+    background = war_college
+    prestige = 0.2
+	picture = "european_admiral_2"
+}
+
+    ship = { 
+        name = "Deutschland" 
+        type = manowar 
+    }
+    ship = { 
+        name = "Admiral Scheer" 
+        type = manowar 
+    }
+    ship = { 
+        name = "Admiral Graf Spee" 
+        type = manowar 
+    }
+    ship = { 
+        name = "Scharnhorst" 
+        type = manowar 
+    }
+    ship = { 
+        name = "Gneisenau" 
+        type = manowar 
+    }
+
+    ship = { 
+        name = "Königsberg" 
+        type = cruiser 
+    }
+    ship = { 
+        name = "Karlsruhe" 
+        type = cruiser 
+    }
+    ship = { 
+        name = "Köln" 
+        type = cruiser 
+    }
+    ship = { 
+        name = "Leipzig" 
+        type = cruiser 
+    }
+    ship = { 
+        name = "Nürnberg" 
+        type = cruiser 
+    }
+    ship = { 
+        name = "Emden" 
+        type = cruiser 
+    }
+
+    ship = { 
+        name = "Leberecht Maass" 
+        type = ironclad 
+    }
+    ship = { 
+        name = "Georg Thiele" 
+        type = ironclad 
+    }
+    ship = { 
+        name = "Max Schultz" 
+        type = ironclad 
+    }
+    ship = { 
+        name = "Richard Beitzen" 
+        type = ironclad 
+    }
+    ship = { 
+        name = "Friedrich Ihn" 
+        type = ironclad 
+    }
+    ship = { 
+        name = "Erich Giese" 
+        type = ironclad 
+    }
+    ship = { 
+        name = "Bruno Heinemann" 
+        type = ironclad 
+    }
+    ship = { 
+        name = "Hans Lody" 
+        type = ironclad 
+    }
+    ship = { 
+        name = "Hermann Schoemann" 
+        type = ironclad 
+    }
+    ship = { 
+        name = "Z1 Leberecht Maass" 
+        type = ironclad 
+    }
+    ship = { 
+        name = "Z2 Georg Thiele" 
+        type = ironclad 
+    }
+    ship = { 
+        name = "Z3 Max Schultz" 
+        type = ironclad 
+    }
+    ship = { 
+        name = "Z4 Richard Beitzen" 
+        type = ironclad 
+    }
+
+    ship = { 
+        name = "U-1" 
+        type = battleship 
+    }
+    ship = { 
+        name = "U-2" 
+        type = battleship 
+    }
+    ship = { 
+        name = "U-3" 
+        type = battleship 
+    }
+    ship = { 
+        name = "U-4" 
+        type = battleship 
+    }
+    ship = { 
+        name = "U-5" 
+        type = battleship 
+    }
+    ship = { 
+        name = "U-6" 
+        type = battleship 
+    }
+    ship = { 
+        name = "U-7" 
+        type = battleship 
+    }
+    ship = { 
+        name = "U-8" 
+        type = battleship 
+    }
+    ship = { 
+        name = "U-9" 
+        type = battleship 
+    }
+    ship = { 
+        name = "U-10" 
+        type = battleship 
+    }
+    ship = { 
+        name = "U-11" 
+        type = battleship 
+    }
+    ship = { 
+        name = "U-12" 
+        type = battleship 
+    }
+    ship = { 
+        name = "U-13" 
+        type = battleship 
+    }
+    ship = { 
+        name = "U-14" 
+        type = battleship 
+    }
+    ship = { 
+        name = "U-15" 
+        type = battleship 
+    }
+
+    ship = { 
+        name = "SS Gneisenau" 
+        type = steam_transport 
+    }
+    ship = { 
+        name = "SS Potsdam" 
+        type = steam_transport 
+    }
+    ship = { 
+        name = "SS Stuttgart" 
+        type = steam_transport 
+    }
+    ship = { 
+        name = "SS Oceana" 
+        type = steam_transport 
+    }
+    ship = { 
+        name = "SS Derfflinger" 
+        type = steam_transport 
+    }
+    ship = { 
+        name = "SS Pretoria" 
+        type = steam_transport 
+    }
+    ship = { 
+        name = "SS Seydlitz" 
+        type = steam_transport 
+    }
+    ship = { 
+        name = "SS Ubena" 
+        type = steam_transport 
+    }
+    ship = { 
+        name = "SS Angeln" 
+        type = steam_transport 
+    }
+    ship = { 
+        name = "SS Europa" 
+        type = steam_transport 
+    }
+    ship = { 
+        name = "SS Hamburg" 
+        type = steam_transport 
+    }
+    ship = { 
+        name = "SS Bremen" 
+        type = steam_transport 
+    }
+    ship = { 
+        name = "SS Berlin" 
+        type = steam_transport 
+    }
+    ship = { 
+        name = "SS Cap Arcona" 
+        type = steam_transport 
+    }
+    ship = { 
+        name = "SS Wilhelm Gustloff" 
+        type = steam_transport 
+    }
+}
+
+	

@@ -1,0 +1,10 @@
+owner = ENG
+controller = ENG
+add_core = MUG
+add_core = HND
+trade_goods = grain
+life_rating = 32
+terrain = urban_agra
+fort = 1
+1912.10.7 = { owner = HND controller = HND } 
+1936.1.1 = { owner = BRJ controller = BRJ add_core = BRJ }

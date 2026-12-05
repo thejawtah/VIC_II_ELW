@@ -1,0 +1,634 @@
+song = {
+	name = "thecoronation_titletheme.mp3"
+	chance = {
+		factor = 0
+	}
+}
+
+#### General Songs ####
+
+song = {
+	name = "theblacksea.mp3"
+
+	chance = {	
+		factor = 1
+
+	}
+
+}
+
+song = {
+	name = "General 1.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 2.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 3.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 4.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 5.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 6.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 7.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 8.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 9.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 10.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 11.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 12.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 13.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 14.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 15.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 16.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 17.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 18.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 19.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 20.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 21.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "General 22.mp3"
+
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+#### Calm Songs ####
+
+song = {
+	name = "Calm 1.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "Calm 2.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "Calm 3.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "Calm 4.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "Calm 5.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "Calm 6.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "Calm 7.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "Calm 8.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "Calm 9.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "Calm 10.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "Calm 11.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "Calm 12.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "Calm 13.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "Calm 14.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+song = {
+	name = "Calm 15.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = yes
+		}
+	}
+
+}
+
+#### Battle Songs ####
+
+song = {
+	name = "Battle 1.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = no
+		}
+	}
+
+}
+
+song = {
+	name = "Battle 2.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = no
+		}
+	}
+
+}
+
+song = {
+	name = "Battle 3.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = no
+		}
+	}
+
+}
+
+song = {
+	name = "Battle 4.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = no
+		}
+	}
+
+}
+
+song = {
+	name = "Battle 5.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = no
+		}
+	}
+
+}
+
+song = {
+	name = "Battle 6.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = no
+		}
+	}
+
+}
+
+song = {
+	name = "Battle 7.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = no
+		}
+	}
+
+}
+
+song = {
+	name = "Battle 8.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = no
+		}
+	}
+
+}
+
+song = {
+	name = "Battle 9.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = no
+		}
+	}
+
+}
+
+song = {
+	name = "Battle 10.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = no
+		}
+	}
+
+}
+
+song = {
+	name = "Battle 11.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = no
+		}
+	}
+
+}
+
+song = {
+	name = "Battle 12.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = no
+		}
+	}
+
+}
+
+song = {
+	name = "Battle 13.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = no
+		}
+	}
+
+}
+
+song = {
+	name = "Battle 14.mp3"
+	
+	chance = {
+		modifier = {
+			factor = -1
+			war = no
+		}
+	}
+
+}

@@ -1,0 +1,733 @@
+#Maastricht Treaty
+country_event = {
+	id = 443052
+	title = "EVTNAME443052"
+	desc = "EVTDESC443052"
+	picture = "maastricht_treaty"
+	major = yes
+
+	trigger = {
+		year = 1993
+		tag = NET
+		has_global_flag = eec_foundation
+		NOT = { has_global_flag = maastricht_treaty }
+			
+	}
+
+	mean_time_to_happen = { months = 1 }
+
+	option = {
+		name = "Great!"
+		set_global_flag = maastricht_treaty
+		prestige = 50
+		all_core = { add_core = XEU }
+		any_country = { 
+			limit = { has_country_flag = xeu_ambition
+			} 
+			all_core = { add_core = XEU }
+		}
+		ai_chance = { factor = 1 }
+  }
+
+}
+
+#The EU recommends us to change our European geopolitics
+country_event = {
+	id = 600100
+	title = "The EU recommends us to change our European geopolitics"
+	desc = "EVTDESC600100"
+	picture = "eu_commission"
+
+	trigger = {
+    		AND = {
+			has_country_modifier = xeu_member
+			has_global_flag = maastricht_treaty
+		}
+		any_owned_province = { 
+			is_capital = no
+			is_core = XEU
+			NOT = { is_core = THIS } 
+			is_colonial = no
+		}
+		is_vassal = no
+ 		war = no
+		NOT = { has_country_flag = xeu_member_compliance }
+  	}
+
+
+  	mean_time_to_happen = { months = 10 }
+
+	option = {
+		name = "We will comply with the EU recommendations."
+		prestige = 75
+		badboy = -10
+		set_country_flag = xeu_member_compliance
+		ai_chance = { 
+			factor = 1 
+			modifier = { factor = 0 NOT = { OR = { ruling_party_ideology = liberal ruling_party_ideology = socialist } } }
+		}
+	}
+
+	option = {
+		name = "We fought for these lands! We will not give in so easily."
+		prestige = -25
+		badboy = 1.2
+		ai_chance = { 
+			factor = 1 
+			modifier = { factor = 0 OR = { ruling_party_ideology = liberal ruling_party_ideology = socialist } }
+		}
+	}
+
+}
+
+#Return of  EU member's Territories Giver
+country_event = {
+	id = 600101
+	title = "Return of $FROMCOUNTRY$'s former territories?"
+	desc = "EVTDESC1412160"
+	picture = "eu_commission"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Return the territories!"
+		prestige = 0.1
+		badboy = -10
+		relation = { who = FROM value = 100 }
+		diplomatic_influence = { who = FROM value = 100 }
+		any_owned = { limit = { is_core = FROM	NOT = { is_core = THIS } } secede_province = FROM }
+		FROM = { country_event = 600102 }
+		clr_country_flag = xeu_member_compliance
+		ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "Hold onto the territories!"
+		prestige = -100
+		badboy = 15
+		relation = { who = FROM value = -100 }
+		FROM = { country_event = 600103 }
+		clr_country_flag = xeu_member_compliance
+		ai_chance = { factor = 0 }
+	}
+
+}
+
+#Return of Territories Success
+country_event = {
+	id = 600102
+	title = "$FROMCOUNTRY$ Returns $COUNTRY_ADJ$ Lands"
+	desc = "EVTDESC1412161"
+	picture = "territorial_negotiations"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Excellent!"
+		prestige = 2
+		any_pop = { militancy = -5 }
+	}
+}
+
+#Return of Territories Failure
+country_event = {
+	id = 600103
+	title = "$FROMCOUNTRY$ Refuses to Return $COUNTRY_ADJ$ Lands"
+	desc = "EVTDESC1412162"
+	picture = "territorial_negotiations"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Terrible!"
+		ai_chance = { factor = 1 modifier = { factor = 0 stronger_army_than = FROM } }
+	}
+
+}
+
+#The Council of the European Union demands an end to hostilities between EU Member States
+country_event = {
+	id = 600104
+	title = "The Council of the European Union demands an end to hostilities between EU Member States"
+	desc = "EVTDESC600104"
+	picture = "eu_council"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Our goals are above the common European interest."
+		prestige = -100
+		badboy = 5
+		ai_chance = { factor = 1 modifier = { factor = 0 NOT = { war_policy = jingoism } } }
+	}
+
+	option = {
+		name = "We promise that we will try to end the war soon..."
+		prestige = -50
+		ai_chance = { factor = 1 modifier = { factor = 0 NOT = { war_policy = pro_military } } }
+	}
+
+	option = {
+		name = "We will accept the demands of the Council of the European Union."
+		prestige = 50
+		badboy = -5
+		end_war = FROM
+		ai_chance = { 
+			factor = 0 
+			modifier = { factor = 1 OR = { war_policy = anti_military war_policy = pacifism } }
+		}
+	}
+
+}
+
+#European Union summit
+country_event = {
+
+	id = 600105
+	title = "EVTNAME600105"
+	desc = "EVTDESC600105"
+	picture = "eu_summit"
+
+	trigger = {
+		tag = BEL
+		has_country_modifier = xeu_member
+		has_global_flag = maastricht_treaty
+		war = no
+	}
+
+	mean_time_to_happen = {
+		months = 6
+	}
+
+	option = {
+		name = "Call for the summit."
+		any_country = {
+			limit = {
+				has_country_modifier = xeu_member
+			}
+			relation = { who = THIS value = 25 }
+			country_event = 600106
+		}				
+		ai_chance = {
+			factor = 1
+		}
+	}
+	option = {
+		name = "We are not interested."
+		prestige = -50
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+country_event = {
+	
+	id = 600106
+	title = "EVTNAME600105"
+	desc = "EVTDESC600105"
+	picture = "eu_summit"
+
+	is_triggered_only = yes
+
+
+	option = {
+		name = "We are eager to attend the summit."
+		any_country = {
+			limit = { has_country_modifier = xeu_member }
+			relation = { who = THIS value = 25 }
+		}
+		ai_chance = {
+			factor = 1
+		}
+	}
+	option = {
+		name = "We're not interested right now."
+		prestige = -50
+		any_country = {
+			limit = { has_country_modifier = xeu_member }
+			relation = { who = THIS value = -50 }
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+country_event = {
+	
+	id = 600107
+	title = "Invitation to join the EEC"
+	desc = "The EEC invite us to join the community"
+	picture = "treaty_rome_1957"
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = DEN
+		has_global_flag = eec_foundation
+		is_vassal = no
+		year = 1973
+		OR = {
+			government = democracy
+			government = hms_government
+		}
+		NOT = { has_global_flag = maastricht_treaty }
+		NOT = { has_country_flag = xeu_denmark_invited }
+		NOT = { has_country_flag = xeu_ambition }
+	}
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	option = {
+		name = "Join the EEC."
+		set_country_flag = xeu_denmark_invited
+		set_country_flag = xeu_ambition
+		prestige = 5
+		any_pop = {
+			scaled_militancy = {
+				issue = protectionism
+				factor = 3
+			}
+			scaled_consciousness = {
+				issue = protectionism
+				factor = 3
+			}
+		}
+		add_country_modifier = { name = xeu_member duration = -1 }
+		add_country_modifier = { name = eec duration = -1 }	
+		ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "Better not."
+		set_country_flag = xeu_denmark_invited
+		prestige = -5
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	
+	id = 600108
+	title = "Invitation to join the EEC"
+	desc = "The EEC invite us to join the community"
+	picture = "treaty_rome_1957"
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = IRE
+		has_global_flag = eec_foundation
+		is_vassal = no
+		year = 1973
+		OR = {
+			government = democracy
+			government = hms_government
+		}
+		NOT = { has_global_flag = maastricht_treaty }
+		NOT = { has_country_flag = xeu_ireland_invited }
+		NOT = { has_country_flag = xeu_ambition }
+	}
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	option = {
+		name = "Join the EEC."
+		set_country_flag = xeu_ireland_invited
+		set_country_flag = xeu_ambition
+		prestige = 5
+		any_pop = {
+			scaled_militancy = {
+				issue = protectionism
+				factor = 3
+			}
+			scaled_consciousness = {
+				issue = protectionism
+				factor = 3
+			}
+		}
+		add_country_modifier = { name = xeu_member duration = -1 }
+		add_country_modifier = { name = eec duration = -1 }	
+		ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "Better not."
+		set_country_flag = xeu_ireland_invited
+		prestige = -5
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	
+	id = 600109
+	title = "Invitation to join the EEC"
+	desc = "The EEC invite us to join the community"
+	picture = "treaty_rome_1957"
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = ENG
+		has_global_flag = eec_foundation
+		is_vassal = no
+		year = 1973
+		OR = {
+			government = democracy
+			government = hms_government
+		}
+		NOT = { has_global_flag = maastricht_treaty }
+		NOT = { has_country_flag = xeu_uk_invited }
+		NOT = { has_country_flag = xeu_ambition }
+	}
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	option = {
+		name = "Join the EEC."
+		set_country_flag = xeu_uk_invited
+		set_country_flag = xeu_ambition
+		prestige = 5
+		any_pop = {
+			scaled_militancy = {
+				issue = protectionism
+				factor = 3
+			}
+			scaled_consciousness = {
+				issue = protectionism
+				factor = 3
+			}
+		}
+		add_country_modifier = { name = xeu_member duration = -1 }
+		add_country_modifier = { name = eec duration = -1 }	
+		ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "Better not."
+		set_country_flag = xeu_uk_invited
+		prestige = -5
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	
+	id = 600110
+	title = "Invitation to join the EEC"
+	desc = "The EEC invite us to join the community"
+	picture = "treaty_rome_1957"
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = GRE
+		has_global_flag = eec_foundation
+		is_vassal = no
+		year = 1981
+		OR = {
+			government = democracy
+			government = hms_government
+		}
+		NOT = { has_global_flag = maastricht_treaty }
+		NOT = { has_country_flag = xeu_greece_invited }
+		NOT = { has_country_flag = xeu_ambition }
+	}
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	option = {
+		name = "Join the EEC."
+		set_country_flag = xeu_greece_invited
+		set_country_flag = xeu_ambition
+		prestige = 5
+		any_pop = {
+			scaled_militancy = {
+				issue = protectionism
+				factor = 3
+			}
+			scaled_consciousness = {
+				issue = protectionism
+				factor = 3
+			}
+		}
+		add_country_modifier = { name = xeu_member duration = -1 }
+		add_country_modifier = { name = eec duration = -1 }	
+		ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "Better not."
+		set_country_flag = xeu_greece_invited
+		prestige = -5
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	
+	id = 600111
+	title = "Invitation to join the EEC"
+	desc = "The EEC invite us to join the community"
+	picture = "treaty_rome_1957"
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = POR
+		has_global_flag = eec_foundation
+		is_vassal = no
+		year = 1986
+		OR = {
+			government = democracy
+			government = hms_government
+		}
+		NOT = { has_global_flag = maastricht_treaty }
+		NOT = { has_country_flag = xeu_portugal_invited }
+		NOT = { has_country_flag = xeu_ambition }
+	}
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	option = {
+		name = "Join the EEC."
+		set_country_flag = xeu_portugal_invited
+		set_country_flag = xeu_ambition
+		prestige = 5
+		any_pop = {
+			scaled_militancy = {
+				issue = protectionism
+				factor = 3
+			}
+			scaled_consciousness = {
+				issue = protectionism
+				factor = 3
+			}
+		}
+		add_country_modifier = { name = xeu_member duration = -1 }
+		add_country_modifier = { name = eec duration = -1 }	
+		ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "Better not."
+		set_country_flag = xeu_portugal_invited
+		prestige = -5
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	
+	id = 600112
+	title = "Invitation to join the EEC"
+	desc = "The EEC invite us to join the community"
+	picture = "treaty_rome_1957"
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SPA
+		has_global_flag = eec_foundation
+		is_vassal = no
+		year = 1986
+		owns = 487
+		OR = {
+			government = democracy
+			government = hms_government
+		}
+		NOT = { has_global_flag = maastricht_treaty }
+		NOT = { has_country_flag = xeu_spain_invited }
+		NOT = { has_country_flag = xeu_ambition }
+	}
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	option = {
+		name = "Join the EEC."
+		set_country_flag = xeu_spain_invited
+		set_country_flag = xeu_ambition
+		prestige = 5
+		any_pop = {
+			scaled_militancy = {
+				issue = protectionism
+				factor = 3
+			}
+			scaled_consciousness = {
+				issue = protectionism
+				factor = 3
+			}
+		}
+		add_country_modifier = { name = xeu_member duration = -1 }
+		add_country_modifier = { name = eec duration = -1 }	
+		ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "Better not."
+		set_country_flag = xeu_spain_invited
+		prestige = -5
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	
+	id = 600113
+	title = "Invitation to join the EEC"
+	desc = "The EEC invite us to join the community"
+	picture = "treaty_rome_1957"
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SPC
+		has_global_flag = eec_foundation
+		is_vassal = no
+		year = 1986
+		owns = 487
+		OR = {
+			government = democracy
+			government = hms_government
+		}
+		NOT = { has_global_flag = maastricht_treaty }
+		NOT = { has_country_flag = xeu_espana_invited }
+		NOT = { has_country_flag = xeu_ambition }
+	}
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	option = {
+		name = "Join the EEC."
+		set_country_flag = xeu_espana_invited
+		set_country_flag = xeu_ambition
+		prestige = 5
+		any_pop = {
+			scaled_militancy = {
+				issue = protectionism
+				factor = 3
+			}
+			scaled_consciousness = {
+				issue = protectionism
+				factor = 3
+			}
+		}
+		add_country_modifier = { name = xeu_member duration = -1 }
+		add_country_modifier = { name = eec duration = -1 }	
+		ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "Better not."
+		set_country_flag = xeu_espana_invited
+		prestige = -5
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	
+	id = 600114
+	title = "Invitation to join the European Union"
+	desc = "The EU invite us again to join the community"
+	picture = "maastricht_treaty"
+
+	trigger = {
+		has_country_flag = xeu_ambition_founders
+		has_global_flag = maastricht_treaty
+		OR = {
+			government = democracy
+			government = hms_government
+		}
+		NOT = { badboy = 1 }
+		NOT = { has_country_flag = xeu_ambition }
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = "Join the European Union."
+		set_country_flag = xeu_ambition
+		prestige = 10
+		all_core = { add_core = XEU }
+		any_pop = {
+			scaled_militancy = {
+				issue = protectionism
+				factor = 3
+			}
+			scaled_consciousness = {
+				issue = protectionism
+				factor = 3
+			}
+		}
+		add_country_modifier = { name = xeu_member duration = -1 }
+		add_country_modifier = { name = eec duration = -1 }	
+		ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "Better not."
+		prestige = -20
+		ai_chance = { factor = 0 }
+	}
+}
+
+country_event = {
+	
+	id = 600115
+	title = "The European Council excluded our country from the EU"
+	desc = "The institutions of the EU unanimously decided to expel our country from the Union because it no longer complies with the ideals and values of the Union."
+	picture = "eu_leaders"
+
+	trigger = {
+		has_country_flag = xeu_ambition
+		has_global_flag = maastricht_treaty
+		badboy = 1
+	}
+
+	mean_time_to_happen = {
+		days = 10
+	}
+
+	option = {
+		name = "Unfortunately we can not do anything for this."
+		clr_country_flag = xeu_ambition
+		remove_country_modifier = xeu_member
+		remove_country_modifier = eec
+		any_owned = {
+			limit = {
+				is_core = THIS
+			}
+			remove_core = XEU
+		}
+		any_pop = {
+			scaled_militancy = {
+				issue = free_trade
+				factor = 3
+			}
+			scaled_consciousness = {
+				issue = free_trade
+				factor = 3
+			}
+		}
+		ai_chance = { factor = 1 }
+	}
+}

@@ -1,0 +1,16 @@
+owner = VNZ
+controller = VNZ
+add_core = VNZ
+add_core = GCO
+trade_goods = coffee
+life_rating = 30
+1910.1.1 = {
+	trade_goods = oil
+}
+1936.1.1 = {
+	state_building = {
+	level = 3
+	building = fuel_refinery
+	upgrade = yes
+}
+}

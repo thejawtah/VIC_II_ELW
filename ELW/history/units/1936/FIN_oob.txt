@@ -1,0 +1,154 @@
+SWE = {
+        value = 125
+}
+
+army = {
+    name = "Finnish Eastern Army"
+    leader = {
+        name = "Carl Gustaf Emil Mannerheim"
+        date = 1936.1.1
+        type = land
+        personality = brilliant
+        background = war_college
+        prestige = 25
+    }
+    location = 343
+    regiment = {
+        name = "1st Infantry Division"
+        type = infantry
+        home = 343
+    }
+    regiment = {
+        name = "2nd Infantry Division"
+        type = infantry
+        home = 343
+    }
+    regiment = {
+        name = "1st Artillery Brigade"
+        type = artillery
+        home = 343
+    }
+}
+
+army = {
+    name = "Finnish Northern Army"
+    leader = {
+        name = "Aksel Airo"
+        date = 1936.1.1
+        type = land
+        personality = cautious
+        background = engineer
+        prestige = 15
+    }
+    location = 336
+    regiment = {
+        name = "3rd Infantry Division"
+        type = infantry
+        home = 336
+    }
+    regiment = {
+        name = "4th Infantry Division"
+        type = infantry
+        home = 336
+    }
+    regiment = {
+        name = "2nd Artillery Brigade"
+        type = artillery
+        home = 336
+    }
+}
+
+army = {
+    name = "Finnish Coastal Defense"
+    leader = {
+        name = "Hugo Österman"
+        date = 1936.1.1
+        type = land
+        personality = disciplined
+        background = school_of_defense
+        prestige = 20
+    }
+    location = 345
+    regiment = {
+        name = "5th Infantry Division"
+        type = infantry
+        home = 345
+    }
+    regiment = {
+        name = "1st Coastal Artillery Regiment"
+        type = artillery
+        home = 345
+    }
+}
+
+army = {
+    name = "Finnish Reserve Corps"
+    leader = {
+        name = "Erik Heinrichs"
+        date = 1936.1.1
+        type = land
+        personality = strategic
+        background = adventurer
+        prestige = 10
+    }
+    location = 339
+    regiment = {
+        name = "6th Infantry Division"
+        type = infantry
+        home = 339
+    }
+    regiment = {
+        name = "3rd Artillery Brigade"
+        type = artillery
+        home = 339
+    }
+}
+
+navy = {
+    name = "Finnish Navy"
+    location = 343
+    ship = {
+        name = "FNS Ilmarinen"
+        type = manowar
+    }
+    ship = {
+        name = "FNS Väinämöinen"
+        type = manowar
+    }
+    ship = {
+        name = "FNS Vesikko"
+        type = battleship
+    }
+    ship = {
+        name = "FNS Vetehinen"
+        type = battleship
+    }
+    ship = {
+        name = "FNS Vesihiisi"
+        type = battleship
+    }
+    ship = {
+        name = "FNS Iku-Turso"
+        type = battleship
+    }
+    ship = {
+        name = "FNS Riilahti"
+        type = frigate
+    }
+    ship = {
+        name = "FNS Ruotsinsalmi"
+        type = frigate
+    }
+    ship = {
+        name = "FNS Patrol 1"
+        type = frigate
+    }
+    ship = {
+        name = "FNS Patrol 2"
+        type = frigate
+    }
+}
+
+
+
+
