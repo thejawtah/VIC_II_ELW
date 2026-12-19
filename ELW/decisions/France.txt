@@ -969,3 +969,38 @@ devil_island = {
 
 }
 
+######################## NEW ERA DECISIONS ########################
+
+north_france = {
+	picture = north_france
+	potential = { 
+		tag = VFR
+		exists = GMA
+		NOT = { has_country_flag = northern_france_annexed }	
+	}
+
+	allow = {
+		GER = {
+			NOT = {
+				war_with = ENG
+			}
+		}
+		GMA = {
+			exists = yes
+			vassal_of = GER
+			owns = 425 #Paris
+		}
+	}
+
+	effect = {
+		GER = {
+			country_event = 4100000 
+		}
+		
+	}
+
+	ai_will_do = {
+		factor = { factor = 1 }
+	}
+}
+

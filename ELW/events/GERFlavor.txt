@@ -3282,8 +3282,7 @@ option = {
 
 #Capitulation of the British Empire
 country_event = {
-
-	id=3900000
+	id = 3900000
 	title = "EVTNAME3900000" #Peace Talks
 	desc = "EVTDESC3900000"
 	picture = "capital_capitulation"
@@ -3765,9 +3764,7 @@ country_event = {
 	}	
 }
 
-############################################# GERMAN CLEANSING ##################################################
-
-#Invasion of USSR
+#Invasion of Italy
 country_event = {
 
 	id = 4000001
@@ -3809,6 +3806,71 @@ country_event = {
 		ai_chance = {factor = 1}
 	}	
 }
+
+#Vichy asks for northern France
+country_event = {
+	id = 4100000
+	title = "EVTNAME4100000"
+	desc = "EVTDESC4100000"
+	picture = "petain_hitler"
+	is_triggered_only = yes
+	
+	option = {
+		name = "EVTOPTA4100000" #We will not give you anything!
+		prestige = -10
+		GMA = {
+			any_pop = {
+				limit = {
+					culture = french
+				}
+				militancy = 5
+				consciousness = 5
+			}
+		}
+		VFR = { country_event = 4100001 }
+	}
+	
+	option = {
+		name = "EVTOPTB4100000" #Northern France will be better under Vichy administration
+
+		VFR = { country_event = 4100002 }
+		
+	}
+	
+}
+
+#The German Reich refuses the transfer of Northern France to Vichy
+country_event = {
+	id = 4100001
+	title = "EVTNAME4100001"
+	desc = "EVTDESC4100001"
+	picture = petain_hitler
+	is_triggered_only = yes
+	
+	option = {
+		name = "EVTOPTA4100001" #We will not give you anything!
+		
+	}
+}
+
+#The German Reich transfers Northern France to Vichy
+country_event = {
+	id = 4100002
+	title = "EVTNAME4100002"
+	desc = "EVTDESC4100002"
+	picture = petain_hitler
+	is_triggered_only = yes
+	
+	option = {
+		name = "EVTOPTA4100002" #Northern France will be better under Vichy administration
+		prestige = 10
+		VFR = {
+			inherit = GMA
+		}
+	}
+}
+
+############################################# GERMAN CLEANSING ##################################################
 
 #Destroyed Province
 country_event = {

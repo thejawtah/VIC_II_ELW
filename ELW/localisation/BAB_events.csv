@@ -289,3 +289,13 @@ EVTNAME3700002;The Fall of the Italian Regime;;;;;;;;;;X
 EVTDESC3700002;With the signing of the armistice with the allies, the italian government had fallen, representing one of the main Axis members to fall, and now, it is being considered to restore Mussolini to power by the Reich, but that would demand to open another front.;;;;;;;;;;X
 EVT3700002OPTA;We must restore the fascist regime.;;;;;;;;;;X
 EVT3700002OPTB;Let them be, we have enough fronts already.;;;;;;;;;;X
+EVTNAME4100000;The French State asks for Northern France;;;;;;;;;;X
+EVTDESC4100000;The French State, under the leadership of Marshal Pétain, has formally requested the return of Northern France to its control. This region, currently under German occupation. This occupation was meant to secure the coast for the capitulation of the British Empire, and since they are no longer at war with the French, we could potentially negotiate a return of those lands.;;;;;;;;;;X
+EVTOPTA4100000;We refuse to return the lands.;;;;;;;;;;X
+EVTOPTB4100001;We will return the lands to France.;;;;;;;;;;X
+EVTNAME4100001;The German Reich Refused to Return Northern France;;;;;;;;;;X
+EVTDESC4100001;After negotiations with the German Reich, we have been informed that Northern France will remain under German control.;;;;;;;;;;X
+EVTOPTA4100001;It's final. For now...;;;;;;;;;;X
+EVTNAME4100002;The German Reich Agreed to Return Northern France;;;;;;;;;;X
+EVTDESC4100002;After negotiations with the German Reich, we have been informed that Northern France will be returned to the French State. With this, the French State now is fully restored.;;;;;;;;;;X
+EVTOPTA4100002;Vive la France!;;;;;;;;;;X
