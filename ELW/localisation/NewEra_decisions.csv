@@ -661,7 +661,7 @@ withdrawal_of_our_claims_in_france_desc;Nationalists no longer exist in governme
 establish_vichy_france_title;Establishment of Vichy France;;;;;;;;;;X;;;;;;;
 establish_vichy_france_desc;Vichy France headed by Marshal Philippe Petain during World War II. The regime was authoritarian, xenophobic, antisemitic, corporatist and traditionalist in nature. Officially independent, it adopted a policy of collaboration with Nazi Germany, which occupied its northern and western portions before occupying the remainder of Metropolitan France in November 1942. Though Paris was ostensibly its capital, the Vichy government established itself in the resort town of Vichy in the unoccupied "Free Zone", where it remained responsible for the civil administration of France as well as its colonies.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
 annex_northern_france_title;Annexation of Northern France;;;;;;;;;;X;;;;;;;
-annex_northern_france_desc;Vichy France will annex Northern french provinces after the fall of the German Reich.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+annex_northern_france_desc;Vichy France will annex Northern french provinces, since they're no longer under the direct control of the German Reich.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
 european_geopolitical_intervention_title;Request the European Council to intervene in the current war with an EU member state;;;;;;;;;;X;;;;;;;
 european_geopolitical_intervention_desc;The European Council can demand that EU countries at war with us end hostilities within the EU members.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
 reclaim_viipuri_title;Reclaim Viipuri;;;;;;;;;;X;;;;;;;
@@ -746,3 +746,5 @@ organize_ggp_title;Organize the General Government of Poland;;;;;;;;;;;;x
 organize_ggp_desc;With the recent conquest of polish lands, a new form of government is being sugested to manage those lands, the general government, a puppet state that will be under our control, but with some degree of autonomy.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
 north_france_title;Ask for Northern France;;;;;;;;;;;;x
 north_france_desc;The peace treaty signed between the French and the German gave the Germans the right to occupy the northern provinces of France, mainly to secure the coast for the capitulation of the British Empire, now that the German Reich is at peace again, we could possibly negotiate a return of those lands to the French State.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,
+fight_free_france_title;Fight Free France;;;;;;;;;;;;x
+fight_free_france_desc;The Free French Forces are a rebellious group of soldiers led by Charles de Gaulle, that have not accepted the surrender of France and do not recognize the Vichy government, they hold french territory in Africa and are a threat to the rightfull government of France, we must fight them to secure the French State.;;;;;;;;;;;;x,,,,,,,,,,,,,,,,

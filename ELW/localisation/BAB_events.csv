@@ -290,7 +290,7 @@ EVTDESC3700002;With the signing of the armistice with the allies, the italian go
 EVT3700002OPTA;We must restore the fascist regime.;;;;;;;;;;X
 EVT3700002OPTB;Let them be, we have enough fronts already.;;;;;;;;;;X
 EVTNAME4100000;The French State asks for Northern France;;;;;;;;;;X
-EVTDESC4100000;The French State, under the leadership of Marshal Pétain, has formally requested the return of Northern France to its control. This region, currently under German occupation. This occupation was meant to secure the coast for the capitulation of the British Empire, and since they are no longer at war with the French, we could potentially negotiate a return of those lands.;;;;;;;;;;X
+EVTDESC4100000;The French State, under the leadership of Marshal Petain, has formally requested the return of Northern France to its control. This region, currently under German occupation. This occupation was meant to secure the coast for the capitulation of the British Empire, and since they are no longer at war with the French, we could potentially negotiate a return of those lands.;;;;;;;;;;X
 EVTOPTA4100000;We refuse to return the lands.;;;;;;;;;;X
 EVTOPTB4100001;We will return the lands to France.;;;;;;;;;;X
 EVTNAME4100001;The German Reich Refused to Return Northern France;;;;;;;;;;X
@@ -299,3 +299,6 @@ EVTOPTA4100001;It's final. For now...;;;;;;;;;;X
 EVTNAME4100002;The German Reich Agreed to Return Northern France;;;;;;;;;;X
 EVTDESC4100002;After negotiations with the German Reich, we have been informed that Northern France will be returned to the French State. With this, the French State now is fully restored.;;;;;;;;;;X
 EVTOPTA4100002;Vive la France!;;;;;;;;;;X
+EVTNAME4100003;The Vichy Unification;;;;;;;;;X
+EVTDESC4100003;With the return of Northern France, the French State is now fully unified under the leadership of Marshal Petain. Without the rebels under the Gaulle mining the government's credibility, and now fully integrated with the northern part, the French State is stronger than ever.;;;;;;;;;;X
+EVTOPTA4100003;Vive la France!;;;;;;;;;;X

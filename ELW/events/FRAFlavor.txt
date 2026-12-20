@@ -2012,6 +2012,37 @@ country_event = {
 
 }
 
+#Vichy unification of France
+country_event = {
+	id = 4100003
+	title = "EVTNAME4100003"
+	desc = "EVTDESC4100003"
+	picture = Picture
+	major = yes
+	
+	trigger = {
+		tag = VFR
+		FFR = { exists = no }
+		FRA = { exists = no }
+		owns = 425 #Paris
+	}
+	
+	mean_time_to_happen = {
+		days = 30
+	}
+	option = {
+		name = "EVTOPTA4100003"
+		prestige = 40
+		clr_global_flag = german_vichy_france
+		change_tag = FRA
+		country_event = 60080
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+
 #The Germans invaded Poland
 country_event = {
 

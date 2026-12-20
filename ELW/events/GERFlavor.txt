@@ -3828,13 +3828,16 @@ country_event = {
 			}
 		}
 		VFR = { country_event = 4100001 }
+
+		ai_chance = {factor = 1}
 	}
 	
 	option = {
 		name = "EVTOPTB4100000" #Northern France will be better under Vichy administration
 
 		VFR = { country_event = 4100002 }
-		
+
+		ai_chance = {factor = 0}
 	}
 	
 }
@@ -3903,6 +3906,7 @@ country_event = {
 				reduce_pop = 0.99
 			}
 		}
+		ai_chance = {factor = 1}
 	}	
 	
 	option = {
@@ -3915,5 +3919,6 @@ country_event = {
 			militancy = 4
 			consciousness = 6
 		}
+		ai_chance = {factor = 0}
 	}
 }

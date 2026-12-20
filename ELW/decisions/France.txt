@@ -967,16 +967,14 @@ devil_island = {
 	}
 }
 
-}
-
 ######################## NEW ERA DECISIONS ########################
 
 north_france = {
-	picture = north_france
+	picture = northern_france
 	potential = { 
 		tag = VFR
-		exists = GMA
-		NOT = { has_country_flag = northern_france_annexed }	
+		GMA = { exists = yes }
+		NOT = { has_country_flag = ask_for_northern_france }	
 	}
 
 	allow = {
@@ -996,11 +994,50 @@ north_france = {
 		GER = {
 			country_event = 4100000 
 		}
-		
+		set_country_flag = ask_for_northern_france
 	}
 
 	ai_will_do = {
-		factor = { factor = 1 }
+		factor = 1 
 	}
 }
 
+fight_free_france = {
+	picture = free_france
+	potential = { 
+		tag = VFR
+		FFR = { exists = yes }
+	}
+
+	allow = {
+		tag = VFR
+		FFR = { exists = yes }
+		NOT = { war_with = FFR }
+	}
+
+	effect = {
+		#Vichy Invasion of Free France
+		casus_belli = {
+			target = FFR
+			type = unification_annex_casus_belli
+			months = 20
+		}
+
+		war = {
+			target = FFR
+			attacker_goal = {
+				casus_belli = unification_annex_casus_belli
+			}
+			
+			defender_goal = {
+				casus_belli = unification_annex_casus_belli
+			}
+		}
+	}
+
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+}
