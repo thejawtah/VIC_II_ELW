@@ -73,7 +73,7 @@ KUK = {
 
 
 army = {
-    name = "Arm�e du Nord"
+    name = "Armee du Nord"
     leader = {
         name = "Charles De Gaulle"
         date = 1936.1.1
@@ -86,34 +86,34 @@ army = {
     location = 399  #Lillie
 
     regiment = {
-        name = "1�re Division d'Infanterie"
+        name = "1ere Division d'Infanterie"
         type = infantry
         home = 425
     }
     regiment = {
-        name = "1�re Division d'Artillerie"
+        name = "1ere Division d'Artillerie"
         type = artillery
         home = 425
     }
     regiment = {
-        name = "1�re Division d'Ing�nieurs"
+        name = "1ere Division d'Ingenieurs"
         type = engineer
         home = 425
     }
     regiment = {
-        name = "1�re Division de Cavalerie"
+        name = "1ere Division de Cavalerie"
         type = cavalry
         home = 425
     }
 	regiment = {
-        name = "1�re Division Blind�e"
+        name = "1ere Division Blindee"
         type = tank
         home = 404
     }
 }
 
 army = {
-    name = "Arm�e de l'Est"
+    name = "Armee de l'Est"
     leader = {
         name = "Maxime Weygand"
         date = 1936.1.1
@@ -126,44 +126,44 @@ army = {
     location = 409  #Strasbourg
 
     regiment = {
-        name = "2�me Division d'Infanterie"
+        name = "2eme Division d'Infanterie"
         type = infantry
         home = 409
     }
     regiment = {
-        name = "2�me Division d'Artillerie"
+        name = "2eme Division d'Artillerie"
         type = artillery
         home = 411
     }
 	regiment = {
-        name = "2�me Division d'Artillerie"
+        name = "2eme Division d'Artillerie"
         type = artillery
         home = 412
     }
     regiment = {
-        name = "2�me Division d'Ing�nieurs"
+        name = "2eme Division d'Ingenieurs"
         type = engineer
         home = 432
     }
 	 regiment = {
-        name = "2�me Division d'Ing�nieurs"
+        name = "2eme Division d'Ingenieurs"
         type = engineer
         home = 432
     }
     regiment = {
-        name = "2�me Division de Cavalerie"
+        name = "2eme Division de Cavalerie"
         type = cavalry
         home = 480
     }
 	regiment = {
-        name = "2�me Division Blind�e"
+        name = "2eme Division Blindee"
         type = tank
         home = 409
     }
 }
 
 army = {
-    name = "Arm�e du Sud"
+    name = "Armee du Sud"
     leader = {
         name = "Jean-Baptiste Estienne"
         date = 1936.1.1
@@ -176,51 +176,51 @@ army = {
     location = 467  #Marseille
 
     regiment = {
-        name = "3�me Division d'Infanterie"
+        name = "3eme Division d'Infanterie"
         type = infantry
         home = 461
     }
 	 regiment = {
-        name = "3�me Division d'Infanterie"
+        name = "3eme Division d'Infanterie"
         type = infantry
         home = 467
     }
     regiment = {
-        name = "3�me Division d'Artillerie"
+        name = "3eme Division d'Artillerie"
         type = artillery
         home = 467
     }
 	regiment = {
-        name = "3�me Division d'Artillerie"
+        name = "3eme Division d'Artillerie"
         type = artillery
         home = 467
     }
     regiment = {
-        name = "3�me Division d'Ing�nieurs"
+        name = "3eme Division d'Ingenieurs"
         type = engineer
         home = 470
     }
 	regiment = {
-        name = "3�me Division d'Ing�nieurs"
+        name = "3eme Division d'Ingenieurs"
         type = engineer
         home = 467
     }
     regiment = {
-        name = "3�me Division de Cavalerie"
+        name = "3eme Division de Cavalerie"
         type = cavalry
         home = 500
     }
 	regiment = {
-        name = "2�me Division Blind�e"
+        name = "2eme Division Blindee"
         type = tank
         home = 472
     }
 }
 
 army = {
-    name = "Arm�e de l'Ouest"
+    name = "Armee de l'Ouest"
     leader = {
-        name = "Louis Franchet d'Esp�rey"
+        name = "Louis Franchet d'Esperey"
         date = 1936.1.1
         type = land
         personality = balanced
@@ -231,32 +231,32 @@ army = {
     location = 424  #Rennes
 
     regiment = {
-        name = "4�me Division d'Infanterie"
+        name = "4eme Division d'Infanterie"
         type = infantry
         home = 420
     }
 	regiment = {
-        name = "4�me Division d'Infanterie"
+        name = "4eme Division d'Infanterie"
         type = infantry
         home = 421
     }
     regiment = {
-        name = "4�me Division d'Artillerie"
+        name = "4eme Division d'Artillerie"
         type = artillery
         home = 421
     }
 	regiment = {
-        name = "4�me Division d'Artillerie"
+        name = "4eme Division d'Artillerie"
         type = artillery
         home = 424
     }
     regiment = {
-        name = "4�me Division d'Ing�nieurs"
+        name = "4eme Division d'Ingenieurs"
         type = engineer
         home = 422
     }
 	regiment = {
-        name = "4�me Division d'Ing�nieurs"
+        name = "4eme Division d'Ingenieurs"
         type = engineer
         home = 424
     }
@@ -273,72 +273,63 @@ army = {
 }
 
 army = {
-    name = "Arm�e du Centre"
-    leader = {
-        name = "Joseph Joffre"
-        date = 1936.1.1
-        type = land
-        personality = calm
-        background = old_school
-        prestige = 0.1
-		picture = "european_general_63"
-    }
+    name = "Armee du Centre"
     location = 448  # Clermont-Ferrand
 
     regiment = {
-        name = "5�me Division d'Infanterie"
+        name = "5eme Division d'Infanterie"
         type = infantry
         home = 425
     }
 	regiment = {
-        name = "5�me Division d'Infanterie"
+        name = "5eme Division d'Infanterie"
         type = infantry
         home = 448
     }
 	regiment = {
-        name = "5�me Division d'Infanterie"
+        name = "5eme Division d'Infanterie"
         type = infantry
         home = 451
     }
 	regiment = {
-        name = "5�me Division d'Infanterie"
+        name = "5eme Division d'Infanterie"
         type = infantry
         home = 451
     }
 	regiment = {
-        name = "5�me Division d'Infanterie"
+        name = "5eme Division d'Infanterie"
         type = infantry
         home = 451
     }
     regiment = {
-        name = "5�me Division d'Artillerie"
+        name = "5eme Division d'Artillerie"
         type = artillery
         home = 451
     }
 	regiment = {
-        name = "5�me Division d'Artillerie"
+        name = "5eme Division d'Artillerie"
         type = artillery
         home = 458
     }
 	regiment = {
-        name = "5�me Division d'Artillerie"
+        name = "5eme Division d'Artillerie"
         type = artillery
         home = 455
     }
     regiment = {
-        name = "5�me Division d'Ing�nieurs"
+        name = "5eme Division d'Ingenieurs"
         type = engineer
         home = 454
     }
 	regiment = {
-        name = "5�me Division d'Ing�nieurs"
+        name = "5eme Division d'Ingenieurs"
         type = engineer
         home = 459
     }
 }
 
 army = {
-    name = "Arm�e de Paris"
+    name = "Armee de Paris"
      leader = {
         name = "Maurice Gamelin"
         date = 1936.1.1
@@ -351,57 +342,57 @@ army = {
     location = 425  #Paris
 
     regiment = {
-        name = "6�me Division d'Infanterie"
+        name = "6eme Division d'Infanterie"
         type = infantry
         home = 425
     }
 	regiment = {
-        name = "5�me Division d'Infanterie"
+        name = "5eme Division d'Infanterie"
         type = infantry
         home = 425
     }
 	regiment = {
-        name = "5�me Division d'Infanterie"
+        name = "5eme Division d'Infanterie"
         type = infantry
         home = 425
     }
     regiment = {
-        name = "6�me Division d'Artillerie"
+        name = "6eme Division d'Artillerie"
         type = artillery
         home = 425
     }
 	regiment = {
-        name = "5�me Division d'Artillerie"
+        name = "5eme Division d'Artillerie"
         type = artillery
         home = 425
     }
     regiment = {
-        name = "6�me Division d'Ing�nieurs"
+        name = "6eme Division d'Ingenieurs"
         type = engineer
         home = 425
     }
 	regiment = {
-        name = "5�me Division d'Ing�nieurs"
+        name = "5eme Division d'Ingenieurs"
         type = engineer
         home = 425
     }
 	regiment = {
-        name = "2�me Groupe de Chasse"
+        name = "2eme Groupe de Chasse"
         type = plane
         home = 425
     }
 	regiment = {
-        name = "2�me Groupe de Chasse"
+        name = "2eme Groupe de Chasse"
         type = plane
         home = 425
     }
 	regiment = {
-        name = "3�me Division Blind�e"
+        name = "3eme Division Blindee"
         type = tank
         home = 425
     }
 	regiment = {
-        name = "3�me Division Blind�e"
+        name = "3eme Division Blindee"
         type = tank
         home = 425
     }
@@ -429,19 +420,19 @@ army = {
 	}
 
 	regiment = {
-		name= "1.1�re Division  d'Afrique"
+		name= "1.1ere Division  d'Afrique"
 		type = infantry
 		home = 1700
 	}
 
 	regiment = {
-		name= "2.1�re Division  d'Afrique"
+		name= "2.1ere Division  d'Afrique"
 		type = infantry
 		home = 1709
 	}
 
 	regiment = {
-		name= "3.1�re Division  d'Afrique"
+		name= "3.1ere Division  d'Afrique"
 		type = infantry
 		home = 1705
 	}
@@ -452,37 +443,37 @@ army = {
 	name = "Troupes d'Indochine"
 	location = 1380
 	regiment = {
-		name= "1.11�me Division d'Infanterie"
+		name= "1.11eme Division d'Infanterie"
 		type = infantry
 		home = 399
 	}
 
 	regiment = {
-		name= "2.11�me Division d'Infanterie"
+		name= "2.11eme Division d'Infanterie"
 		type = infantry
 		home = 399
 	}
 
 	regiment = {
-		name= "3.11�me Division d'Infanterie"
+		name= "3.11eme Division d'Infanterie"
 		type = infantry
 		home = 399
 	}
 
 	regiment = {
-		name= "1.12�me Division d'Infanterie"
+		name= "1.12eme Division d'Infanterie"
 		type = infantry
 		home = 401
 	}
 
 	regiment = {
-		name= "2.12�me Division d'Infanterie"
+		name= "2.12eme Division d'Infanterie"
 		type = infantry
 		home = 401
 	}
 
 	regiment = {
-		name= "3.12�me Division d'Infanterie"
+		name= "3.12eme Division d'Infanterie"
 		type = engineer
 		home = 401
 	}
@@ -498,12 +489,12 @@ navy = {
 	}
 	
 	ship = {
-		name = "Renomm�e"
+		name = "Renommee"
 		type = commerce_raider
 	}
 
 	ship = {
-		name = "Imp�ratrice Eug�nie"
+		name = "Imperatrice Eugenie"
 		type = commerce_raider
 	}
 	
@@ -523,7 +514,7 @@ navy = {
 	}
 
 	ship = {
-		name = "Imp�tueuse"
+		name = "Impetueuse"
 		type = commerce_raider
 	}
 
@@ -533,7 +524,7 @@ navy = {
 	}
 	
 	ship = {
-		name = "Alg�siras"
+		name = "Algesiras"
 		type = manowar
 	}
 
@@ -543,7 +534,7 @@ navy = {
 	}
 	
 	ship = {
-		name = "Imp�rial"
+		name = "Imperial"
 		type = manowar
 	}
 
@@ -600,7 +591,7 @@ navy = {
 }
 
 navy = {
-	name = "Escadre de la M�diterran�e"
+	name = "Escadre de la Mediterranee"
 	location = 470	
 	ship = {
 		name = "Saint Louis"
@@ -638,17 +629,17 @@ navy = {
 	}
 
 	ship = {
-		name = "Guerri�re "
+		name = "Guerriere "
 		type = commerce_raider
 	}
 
 	ship = {
-		name = "Dana�"
+		name = "Danae"
 		type = commerce_raider
 	}
 	
 	ship = {
-		name = "Z�nobie"
+		name = "Zenobie"
 		type = commerce_raider
 	}
 
@@ -668,7 +659,7 @@ navy = {
 	}
 
 	ship = {
-		name = "P�n�lope"
+		name = "Penelope"
 		type = frigate
 	}
 	
@@ -680,7 +671,7 @@ navy = {
 }
 
 navy = {
-	name = "Flotte de r�serve"
+	name = "Flotte de reserve"
 	location = 418
 	ship = {
 		name = "Souverain"
@@ -718,7 +709,7 @@ navy = {
 	}
 	
 	ship = {
-		name = "Prince J�r�me"
+		name = "Prince Jereme"
 		type = manowar
 	}
 
@@ -748,7 +739,7 @@ navy = {
 	}
 	
 	ship = {
-		name = "Napol�on"
+		name = "Napoleon"
 		type = manowar
 	}
 
@@ -758,7 +749,7 @@ navy = {
 	}
 
 	ship = {
-		name = "Pers�v�rante"
+		name = "Perseverante"
 		type = frigate
 	}
 
@@ -768,12 +759,12 @@ navy = {
 	}
 
 	ship = {
-		name = "N�reide"
+		name = "Nereide"
 		type = frigate
 	}
 	
 	ship = {
-		name = "Cl�op�tre"
+		name = "Cleopetre"
 		type = frigate
 	}
 	
@@ -788,7 +779,7 @@ navy = {
 	}
 
 	ship = {
-		name = "N�m�sis"
+		name = "Nemesis"
 		type = frigate
 	}
 
@@ -834,7 +825,7 @@ navy = {
 	}
 	
 	ship = {
-		name= "Europ�en"
+		name= "Europeen"
 		type = steam_transport
 	}
 
@@ -863,7 +854,7 @@ navy = {
 	}
 
 	ship = {
-		name= "Eg�rie"
+		name= "Egerie"
 		type = clipper_transport
 	}
 	
@@ -880,7 +871,7 @@ navy = {
 }
 
 navy = {
-	name = "Exp�dition d'Indochine"
+	name = "Expedition d'Indochine"
 	location = 1380
 	ship = {
 		name = "Junon"
@@ -888,7 +879,7 @@ navy = {
 	}
 	
 	ship = {
-		name = "Astr�e"
+		name = "Astree"
 		type = commerce_raider
 	}
 
@@ -908,7 +899,7 @@ navy = {
 	}
 
 	ship = {
-		name= "H�liopolis"
+		name= "Heliopolis"
 		type = frigate
 	}
 
@@ -918,7 +909,7 @@ navy = {
 	}
 	
 	ship = {
-		name= "Alg�rie"
+		name= "Algerie"
 		type = frigate
 	}
 	
@@ -928,7 +919,7 @@ navy = {
 	}
 
 	ship = {
-		name= "Proven�ale"
+		name= "Proveneale"
 		type = clipper_transport
 	}
 

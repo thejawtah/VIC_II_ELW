@@ -1,0 +1,113 @@
+army = {
+    name = "Forces francaises libres"
+    leader = {
+        name = "Charles De Gaulle"
+        date = 1936.1.1
+        type = land
+        personality = disciplined
+        background = elderly
+        prestige = 0.15
+		picture = "european_general_26"
+    }
+    location = 300  #London
+
+    regiment = {
+        name = "1ere Division d'Infanterie"
+        type = infantry
+        home = 425
+    }
+}
+
+army = {
+    name = "Bataillon de marche n°1"
+    leader = {
+        name = "Raymond Delange"
+        date = 1936.1.1
+        type = land
+        personality = disciplined
+        background = elderly
+        prestige = 0.05
+    }
+    location = 300  #London
+
+    regiment = {
+        name = "1ere Division d'Infanterie"
+        type = infantry
+        home = 425
+    }
+}
+
+army = {
+    name = "Bataillon de marche n°2"
+    leader = {
+        name = "Robert de Roux"
+        date = 1936.1.1
+        type = land
+        personality = disciplined
+        background = elderly
+        prestige = 0.05
+    }
+    location = 300  #London
+
+    regiment = {
+        name = "1ere Division d'Infanterie"
+        type = infantry
+        home = 425
+    }
+}
+
+army = {
+    name = "Bataillon de marche n°3"
+    leader = {
+        name = "Pierre Garbay"
+        date = 1936.1.1
+        type = land
+        personality = disciplined
+        background = elderly
+        prestige = 0.05
+    }
+    location = 300  #London
+
+    regiment = {
+        name = "1ere Division d'Infanterie"
+        type = infantry
+        home = 425
+    }
+}
+
+army = {
+    name = "Bataillon de marche n°4"
+    leader = {
+        name = "Roger Bouillon"
+        date = 1936.1.1
+        type = land
+        personality = disciplined
+        background = elderly
+        prestige = 0.05
+    }
+    location = 300  #London
+
+    regiment = {
+        name = "1ere Division d'Infanterie"
+        type = infantry
+        home = 425
+    }
+}
+
+leader = {
+        name = "Edgard de Larminat"
+        date = 1936.1.1
+        type = land
+        personality = stalwart
+        background = gifted_administrator
+        prestige = 0.05
+}
+
+leader = {
+        name = "Philippe Leclerc de Hauteclocque"
+        date = 1936.1.1
+        type = land
+        personality = stalwart
+        background = gifted_administrator
+        prestige = 0.05
+}

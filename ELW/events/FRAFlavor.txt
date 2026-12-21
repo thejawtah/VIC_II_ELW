@@ -1651,17 +1651,9 @@ country_event = {
 
 	option = {
 		name = "We will return to Paris soon..."
-		prestige = -100
-		change_tag = FFR
-		government = presidential_dictatorship
-		ruling_party_ideology = reactionary
-		political_reform = none_voting
-		political_reform = party_appointed
-		political_reform = state_press
-		political_reform = underground_parties
-		political_reform = no_trade_unions
-		country_event = 800050
-		capital = 1700
+		change_tag = VFR
+		government = fascist_dictatorship
+		capital = 430
 
 		#German Military Administration of France
 
@@ -1677,6 +1669,143 @@ country_event = {
 		FRA_442 = { secede_province = GMA }
 		FRA_458 = { secede_province = GMA }
 		429 = { secede_province = GMA }
+
+		kill_leader = 4665 #Charles de Gaulle
+
+		#Savoie to Italy
+		465 = { secede_province = ITA }
+		466 = { secede_province = ITA }
+		472 = { secede_province = ITA }
+		
+		any_country = {
+			limit = {
+				war_with = THIS
+			}
+			end_war = THIS
+		}
+
+		#Free French Territories
+		ENG_1825 = { secede_province = FFR } #Chad
+		ENG_1818 = { secede_province = FFR } #Waddai
+		FRA_1965 = { secede_province = FFR } #Central Africa
+		SOK_1963 = { secede_province = FFR } #Adamawa
+		ENG_1956 = { secede_province = FFR } #Cameroon
+		FRA_1978 = { secede_province = FFR } #Congo
+		1097 = { secede_province = FFR } #New Caledonia
+		2632 = { secede_province = FFR } #Kwangchowan 
+		1312 = { secede_province = FFR } #Madras
+
+		FFR = {
+		government = presidential_dictatorship
+		ruling_party_ideology = reactionary
+		political_reform = none_voting
+		political_reform = party_appointed
+		political_reform = state_press
+		political_reform = underground_parties
+		political_reform = no_trade_unions
+		country_event = 800050
+		capital = 1977
+
+			define_general = {
+				name = "Charles De Gaulle"
+				personality = disciplined
+				background = elderly
+				prestige = 0.15
+				picture = "european_general_26"
+			}
+			define_admiral = {
+				name = "Georges Thierry d'Argenlieu"
+				personality = openminded
+				background = school_of_defense
+				prestige = 0.15
+			}
+			define_general = {
+				name = "Philippe Leclerc de Hauteclocque"
+				personality = au_fait
+				background = innovative_tactician
+				prestige = 0.10
+			}
+			define_general = {
+				name = "Edgard de Larminat"
+				personality = stalwart
+				background = gifted_administrator
+				prestige = 0.10
+			}
+			define_general = {
+				name = "Raymond Delange"
+				personality = resolute
+				background = colonial_b
+				prestige = 0.10
+			}
+			define_general = {
+				name = "Pierre Marchand"
+				personality = stalwart
+				background = gifted_administrator
+				prestige = 0.10
+			}
+			define_general = {
+				name = "Robert de Roux"
+				personality = audacious
+				background = adventurer
+				prestige = 0.10
+			}
+			define_general = {
+				name = "Pierre Garbay"
+				personality = stout
+				background = war_college
+				prestige = 0.10
+			}
+			define_general = {
+				name = "Roger Bouillon"
+				personality = competent
+				background = generals_aide
+				prestige = 0.10
+			}
+		}
+		
+		change_tag_no_core_switch = FFR
+
+		GER = {
+			create_vassal = GMA
+			relation = {
+				who = GMA
+				value = 400
+			}
+			diplomatic_influence = {
+				who = GMA
+				value = 400
+			}
+		}
+		
+		
+		
+
+		ai_chance = { factor = 1 }
+	}
+
+	option = {
+		name = "We stay with the rightful government in Vichy"
+
+		change_tag = VFR
+		government = fascist_dictatorship
+		capital = 430
+
+		#German Military Administration of France
+
+		FRA_412 = { secede_province = GER }
+		FRA_411 = { secede_province = GMA }
+		FRA_399 = { secede_province = GMA }
+		FRA_404 = { secede_province = GMA }
+		FRA_418 = { secede_province = GMA }
+		FRA_420 = { secede_province = GMA }
+		FRA_425 = { secede_province = GMA }
+		FRA_435 = { secede_province = GMA }
+		FRA_438 = { secede_province = GMA }
+		FRA_442 = { secede_province = GMA }
+		FRA_458 = { secede_province = GMA }
+		429 = { secede_province = GMA }
+
+		kill_leader = 4665 #Charles de Gaulle
 
 		GER = {
 			create_vassal = GMA
@@ -1695,230 +1824,93 @@ country_event = {
 		466 = { secede_province = ITA }
 		472 = { secede_province = ITA }
 		
-		#Vichy France
+		#Free French Territories
+		ENG_1825 = { secede_province = FFR } #Chad
+		ENG_1818 = { secede_province = FFR } #Waddai
+		FRA_1965 = { secede_province = FFR } #Central Africa
+		SOK_1963 = { secede_province = FFR } #Adamawa
+		ENG_1956 = { secede_province = FFR } #Cameroon
+		FRA_1978 = { secede_province = FFR } #Congo
+		1097 = { secede_province = FFR } #New Caledonia
+		2632 = { secede_province = FFR } #Kwangchowan 
+		1312 = { secede_province = FFR } #Madras
 
-		FRA_445 = { secede_province = VFR }
-		FRA_448 = { secede_province = VFR }
-		FRA_451 = { secede_province = VFR }
-		FRA_455 = { secede_province = VFR }
-		FRA_461 = { secede_province = VFR }
-		SAR_466 = { secede_province = VFR }
-		FRA_467 = { secede_province = VFR }
-		428 = { secede_province = VFR }
-		430 = { secede_province = VFR }
-		431 = { secede_province = VFR }
-		433 = { secede_province = VFR }
-		473 = { secede_province = VFR }
-		
-		#African Colonies
-		1680 = { secede_province = VFR }
-		1681 = { secede_province = VFR }
-		1682 = { secede_province = VFR }
-		1683 = { secede_province = VFR }
-		1684 = { secede_province = VFR }
-		1685 = { secede_province = VFR }
-		1690 = { secede_province = VFR }
-		1691 = { secede_province = VFR }
-		1692 = { secede_province = VFR }
-		1693 = { secede_province = VFR }
-		1694 = { secede_province = VFR }
-		1695 = { secede_province = VFR }
-		1696 = { secede_province = VFR }
-		1697 = { secede_province = VFR }
-		1698 = { secede_province = VFR }
-		1699 = { secede_province = VFR }
-		1700 = { secede_province = VFR }
-		1701 = { secede_province = VFR }
-		1702 = { secede_province = VFR }
-		1703 = { secede_province = VFR }
-		1704 = { secede_province = VFR }
-		1705 = { secede_province = VFR }
-		1706 = { secede_province = VFR }
-		1707 = { secede_province = VFR }
-		1708 = { secede_province = VFR }
-		1709 = { secede_province = VFR }
-		1710 = { secede_province = VFR }
-		1711 = { secede_province = VFR }
-		1712 = { secede_province = VFR }
-		1713 = { secede_province = VFR }
-		1714 = { secede_province = VFR }
-		1715 = { secede_province = VFR }
-		1716 = { secede_province = VFR }
-		1717 = { secede_province = VFR }
-		1718 = { secede_province = VFR }
-		1719 = { secede_province = VFR }
-		1720 = { secede_province = VFR }
-		1721 = { secede_province = VFR }
-		1722 = { secede_province = VFR }
-		1724 = { secede_province = VFR }
-		1725 = { secede_province = VFR }
-		1726 = { secede_province = VFR }
-		1727 = { secede_province = VFR }
-		1728 = { secede_province = VFR }
-		1729 = { secede_province = VFR }
-		1730 = { secede_province = VFR }
-		1773 = { secede_province = VFR }
-		1774 = { secede_province = VFR }
-		1775 = { secede_province = VFR }
-		1776 = { secede_province = VFR }
-		1777 = { secede_province = VFR }
-		1778 = { secede_province = VFR }
-		1779 = { secede_province = VFR }
-		1780 = { secede_province = VFR }
-		1781 = { secede_province = VFR }
-		1782 = { secede_province = VFR }
-		1783 = { secede_province = VFR }
-		1784 = { secede_province = VFR }
-		1786 = { secede_province = VFR }
-		1787 = { secede_province = VFR }
-		1788 = { secede_province = VFR }
-		1789 = { secede_province = VFR }
-		1790 = { secede_province = VFR }
-		1791 = { secede_province = VFR }
-		1792 = { secede_province = VFR }
-		1793 = { secede_province = VFR }
-		1794 = { secede_province = VFR }
-		1795 = { secede_province = VFR }
-		1796 = { secede_province = VFR }
-		1797 = { secede_province = VFR }
-		1798 = { secede_province = VFR }
-		1799 = { secede_province = VFR }
-		1800 = { secede_province = VFR }
-		1801 = { secede_province = VFR }
-		1802 = { secede_province = VFR }
-		1803 = { secede_province = VFR }
-		1804 = { secede_province = VFR }
-		1805 = { secede_province = VFR }
-		1806 = { secede_province = VFR }
-		1807 = { secede_province = VFR }
-		1808 = { secede_province = VFR }
-		1809 = { secede_province = VFR }
-		1810 = { secede_province = VFR }
-		1811 = { secede_province = VFR }
-		1812 = { secede_province = VFR }
-		1813 = { secede_province = VFR }
-		1814 = { secede_province = VFR }
-		1815 = { secede_province = VFR }
-		1816 = { secede_province = VFR }
-		1817 = { secede_province = VFR }
-		1879 = { secede_province = VFR }
-		1880 = { secede_province = VFR }
-		1881 = { secede_province = VFR }
-		1882 = { secede_province = VFR }
-		1883 = { secede_province = VFR }
-		
-		1892 = { secede_province = VFR }
-		1893 = { secede_province = VFR }
-		1894 = { secede_province = VFR }
-		1895 = { secede_province = VFR }
-		1896 = { secede_province = VFR }
-		1897 = { secede_province = VFR }
-		
-		1898 = { secede_province = VFR }
-		1899 = { secede_province = VFR }
-		1900 = { secede_province = VFR }
-		1901 = { secede_province = VFR }
-		1902 = { secede_province = VFR }
-		1903 = { secede_province = VFR }
-		1904 = { secede_province = VFR }
-		1905 = { secede_province = VFR }
-		1906 = { secede_province = VFR }
-		1914 = { secede_province = VFR }
-		1917 = { secede_province = VFR }
-		1918 = { secede_province = VFR }
-		1919 = { secede_province = VFR }
-		1920 = { secede_province = VFR }
-		1921 = { secede_province = VFR }
-		1922 = { secede_province = VFR }
-		
-		1956 = { secede_province = VFR }
-		1957 = { secede_province = VFR }
-		1958 = { secede_province = VFR }
-		1959 = { secede_province = VFR }
-		
-		1960 = { secede_province = VFR }
-		1961 = { secede_province = VFR }
-		1962 = { secede_province = VFR }
-		1963 = { secede_province = VFR }
-		1964 = { secede_province = VFR }
-		
-		1972 = { secede_province = VFR }
-		1973 = { secede_province = VFR }
-		1974 = { secede_province = VFR }
-		1975 = { secede_province = VFR }
-		1976 = { secede_province = VFR }
-		1977 = { secede_province = VFR }
-		1978 = { secede_province = VFR }
-		1980 = { secede_province = VFR }
-		1981 = { secede_province = VFR }
-		
-		#French Guyana
-		2241 = { secede_province = VFR }
-		2246 = { secede_province = VFR }
-		
-		#Big Numbered Colonies Africa
-		2563 = { secede_province = VFR }
-		2573 = { secede_province = VFR }
-		2609 = { secede_province = VFR }
-		2664 = { secede_province = VFR }
-		
-		#Indochina
-		1356 = { secede_province = VFR }
-		1357 = { secede_province = VFR }
-		1360 = { secede_province = VFR }
-		1361 = { secede_province = VFR }
-		1362 = { secede_province = VFR }
-		1363 = { secede_province = VFR }
-		1364 = { secede_province = VFR }
-		1366 = { secede_province = VFR }
-		1367 = { secede_province = VFR }
-		1368 = { secede_province = VFR }
-		1369 = { secede_province = VFR }
-		1370 = { secede_province = VFR }
-		1371 = { secede_province = VFR }
-		1372 = { secede_province = VFR }
-		1373 = { secede_province = VFR }
-		1374 = { secede_province = VFR }
-		1375 = { secede_province = VFR }
-		1376 = { secede_province = VFR }
-		1377 = { secede_province = VFR }
-		1378 = { secede_province = VFR }
-		1379 = { secede_province = VFR }
-		1380 = { secede_province = VFR }
-		1381 = { secede_province = VFR }
-		1382 = { secede_province = VFR }
-		1383 = { secede_province = VFR }
-	
-		VFR = { 
-			government = fascist_dictatorship
-			capital = 430
+		FFR = {
+			government = presidential_dictatorship
+			ruling_party_ideology = reactionary
+			political_reform = none_voting
+			political_reform = party_appointed
+			political_reform = state_press
+			political_reform = underground_parties
+			political_reform = no_trade_unions
+			country_event = 800050
+			capital = 1977
+
+			define_general = {
+				name = "Charles De Gaulle"
+				personality = disciplined
+				background = elderly
+				prestige = 0.15
+				picture = "european_general_26"
+			}
+			define_admiral = {
+				name = "Georges Thierry d'Argenlieu"
+				personality = openminded
+				background = school_of_defense
+				prestige = 0.15
+			}
+			define_general = {
+				name = "Philippe Leclerc de Hauteclocque"
+				personality = au_fait
+				background = innovative_tactician
+				prestige = 0.10
+			}
+			define_general = {
+				name = "Edgard de Larminat"
+				personality = stalwart
+				background = gifted_administrator
+				prestige = 0.10
+			}
+			define_general = {
+				name = "Raymond Delange"
+				personality = resolute
+				background = colonial_b
+				prestige = 0.10
+			}
+			define_general = {
+				name = "Pierre Marchand"
+				personality = stalwart
+				background = gifted_administrator
+				prestige = 0.10
+			}
+			define_general = {
+				name = "Robert de Roux"
+				personality = audacious
+				background = adventurer
+				prestige = 0.10
+			}
+			define_general = {
+				name = "Pierre Garbay"
+				personality = stout
+				background = war_college
+				prestige = 0.10
+			}
+			define_general = {
+				name = "Roger Bouillon"
+				personality = competent
+				background = generals_aide
+				prestige = 0.10
+			}
+
+			
 		}
 
-		GER = {
-			relation = {
-				who = GMA
-				value = 400
+		any_country = {
+			limit = {
+				war_with = THIS
 			}
-			create_alliance = GMA
-			diplomatic_influence = {
-				who = GMA
-				value = 400
-			}
+			end_war = THIS
 		}
-		
-		GER = {
-			relation = {
-				who = VFR
-				value = 400
-			}
-			create_alliance = VFR
-			diplomatic_influence = {
-				who = VFR
-				value = 400
-			}
-		}
-		
-
 		ai_chance = { factor = 1 }
 	}
 

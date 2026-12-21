@@ -197,7 +197,7 @@ prestige = 130
 }
 
 1936.1.1 = {
-	oob = "/1936/FRA_oob.txt"
+	oob = "/1936/FFR_oob.txt"
 
 # Technologies
 
